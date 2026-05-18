@@ -1,0 +1,1 @@
+Study workflow smoke test fact: visible workflow progress should be stored in workflow_jobs and workflow_logs, not only shown transiently in the UI.
