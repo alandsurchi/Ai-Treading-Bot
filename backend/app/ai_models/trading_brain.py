@@ -57,7 +57,7 @@ async def evaluate_symbol(
     )
 
     strategy_signal = evaluate_ma_rsi(prices, strat_cfg)
-    decision = await decide(strategy_signal, cfg.strategy_min_confidence, symbol, timeframe)
+    decision = await decide(db, strategy_signal, cfg.strategy_min_confidence, symbol, timeframe)
 
     knowledge_hits = await search_knowledge(
         db, f"{symbol} {timeframe} {decision.action} {strategy_signal.rationale}", limit=3

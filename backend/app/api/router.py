@@ -10,6 +10,7 @@ from .routes import (
 	health,
 	ingestion,
 	knowledge,
+		skills,
 	learning_hub,
 	market_data,
 	research,
@@ -35,6 +36,8 @@ api_router.include_router(audit_logs.router, tags=["audit-logs"])
 api_router.include_router(settings.router, tags=["settings"])
 api_router.include_router(backtests.router, tags=["backtests"])
 api_router.include_router(knowledge.router, tags=["knowledge"])
+api_router.include_router(skills.router, tags=["skills"])
 api_router.include_router(research.router, tags=["research"])
 api_router.include_router(command_center.router, tags=["command-center"])
 api_router.include_router(learning_hub.router, tags=["learning-hub"])
+api_router.include_router(__import__(".routes.public", fromlist=["router"]).router, tags=["public"])

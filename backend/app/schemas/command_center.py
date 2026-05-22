@@ -44,6 +44,7 @@ class CommandStatusPayload(BaseModel):
     knowledge_documents: int
     github_repos_analyzed: int
     strategies_available: int
+    backtests_completed: int
     signals_generated: int
     trades_executed: int
     closed_trades: int

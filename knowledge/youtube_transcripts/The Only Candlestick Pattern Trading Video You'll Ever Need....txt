@@ -1,0 +1,1187 @@
+00:00 in this ultimate video course you will learn everything you need to know about Candlestick patterns for trading stocks
+00:07 Forex crypto or any other Financial Market by watching the full course you
+00:12 will not only be able to trade Candlestick patterns like a pro but you will also gain the edge to profit in
+00:19 both Bull and bar markets so hello guys and welcome to
+00:25 this Candlestick pattern trading course this right here is going to be a pretty long video so make sure to you know grab
+00:33 a pen and paper perhaps grab a coffee as well and without further Ado let's get
+00:38 started here and let's begin here by super quickly taking a look at what you can expect to learn from this course we
+00:45 will start this course off by taking a look at both how to read but also how to
+00:51 understand candlesticks and Candlestick patterns we will take a look at the very Basics but we will also look at Concepts
+00:58 like Candlestick strength Candlestick momentum we will take a look at Wicks and much more after chapter one
+01:06 when we have a good understanding of the basics it's time for chapter 2 and in this chapter we will take a look at
+01:13 Candlestick pattern classifications in order to master Candlestick patterns it's of course very important to
+01:19 understand you know what type of Candlestick patterns you are trading what types do you want to focus on what
+01:26 types do you want to avoid and so on and so on so chapter 2 here is very important and this will be a quick
+01:32 chapter um because every single candas pattern has three different categories
+01:38 every pattern has a complexity level every pattern has a direction and a type
+01:45 and as I said don't worry if this sounds a little bit complicated right now it will be clear very very soon in chapter
+01:52 3 we are going to take a look at the best reversal Candlestick patterns and
+01:57 we will not only look at the patterns but we will also take a look at trading strategies for every single Candlestick
+02:03 pattern and reversal Candlestick patterns are one of the most effective Candlestick types and if you learn all
+02:10 of these patterns and even more importantly if you also learn about the trading strategies for these patterns
+02:17 I'm sure you will become a much better Trader and for example if you take a look at this image right here in the
+02:24 upper right corner this right here is an example of a reversal Candlestick pattern and we will take a look at that
+02:30 exact pattern and how to trade it later on in this video and so much more uh but
+02:36 now in chapter 4 it's time to take a look at the best continuation
+02:42 Candlestick patterns and we will of course also take a look at trading strategies for every single pattern
+02:47 understanding continuation patterns is something you pretty much can't do without as a Trader and in chapter 4 I
+02:55 will talk about multiple continuation patterns including one of my personal
+03:00 favorite patterns of all time so make sure to stay tuned for that and last but
+03:06 definitely not least we're going to take a look at the dogee and the spinning top
+03:11 candles and these are a specific family of Candlestick patterns that is super
+03:18 important uh to understand as a Trader these are patterns that happens all the time in the market and they can provide
+03:25 significant signals uh both warning signs but also ENT signals that we as
+03:31 Traders need to be able to utilize but all right guys let's get started here with chapter one all right so before we
+03:39 start looking at all the Candlestick patterns and you know everything you need to know about the actual
+03:45 candlesticks we of course have to start here with the basics and that is of
+03:50 course how do we read candlesticks and how do we read Candlestick charts well
+03:56 first things first we have two different types of candles we have a red candle which is also
+04:02 called a bearish candle and we have a green candle which is also called a
+04:09 bullish candle sometimes if you see a black and white chart it is the green
+04:14 candle that is white and the Black Candle is red and the difference between these candles is that during the red
+04:22 candle the price goes down and during the green candle the price goes up and
+04:29 each candle can represent different time periods so one Candlestick can be for
+04:35 example one day uh but one Candlestick can also represent for example 1 hour uh
+04:43 I'm sorry for my ugly writing here but I hope you can see uh and one candle can for example represent one minute and
+04:52 these different time periods right here is what we call time frames and when you are looking at the chart in for example
+04:58 trading view you can choose what type of time frame you want to trade so for
+05:04 example if you choose a daily time frame then every Candlestick on the chart will
+05:10 represent one day but if you choose a for example one minute time frame then
+05:16 every Candlestick you see on the chart will represent 1 minute and so on and so
+05:21 on but to make this example simple we can think about every Candlestick right here as representing one day and now and
+05:30 this is very important every single Candlestick has four different points we
+05:36 have a high we have a open we have a close and we have a low and for the red
+05:43 candle remember that during this candle the price Falls so the candle opens
+05:49 right here or in other words if this is a daily candle the open price is the price level at the start of the day the
+05:57 high right here is the highest point the price reached during the day so perhaps
+06:02 the price opened right here it went up all the way up here to the high then the
+06:08 next Point here is the low that is the lowest point the price reached during the day so as I said the price might
+06:14 start right here it went up to the high but then during the day the price went down all the way down here to the lowest
+06:22 point I hope you can see all the way down to the lowest point and then before the end of the day the price went up all
+06:29 the way way here to the close so during that red candle the price might have
+06:34 moved something like this right and when you understand the bearish Candlestick you will also very easily understand the
+06:41 bullish Candlestick this is basically the exact same thing but the opposite so in this case the price opens or starts
+06:49 all the way down here during the candle the price went down here to our lowest
+06:54 point all the way down here and during the day the price went up all all the
+06:60 way up here to a highest point all the way up here and before the day ended the
+07:06 price came down here to the closing price so this right here is basically how you read the candlesticks uh but we
+07:13 have a few important uh Concepts we also need to learn about the first concept is
+07:19 what we call a wick or a shadow and you can see that we have these both at the
+07:24 top or we can have them at the top and the bottom and the Wicks and the Shadows
+07:29 are simply these small lines right here that are either above or below the
+07:36 candles and these small points show us the highest and lowest point of the
+07:43 period or in other words the time frame uh last but not least we have something
+07:48 called the body uh this is also sometimes called the real body uh but in
+07:54 very simple terms the body is the wide part here of the candles and remember
+07:59 the wide parts of the candle determine the closing and the opening price and
+08:05 one last thing here I just want to mention is that these names open high
+08:10 low and close these points are for short called oh LC so if you ever stumble upon
+08:18 something called ohlc you know that this means open high
+08:23 low close and this is based on the candlesticks all right then so now when
+08:28 we have a basic understanding of how to read candlesticks now we are ready to talk about something called bullish and
+08:35 bearish strength and now I want you all to focus on this image right here and
+08:41 the first thing I want you guys to notice about these candles is that for all of these candles the highest points
+08:48 are at the exact same level right and we can also notice here that for all of these candles the lowest points so the
+08:56 low here are also at the exact same Lev level so the only difference between all
+09:02 of these candles is the body of the candles right and the bodies of the candles are very very important because
+09:10 they are one of the most important factors they're actually one of two factors that determines how bullish or
+09:18 bearish a Candlestick is so for example if we take a look at the Candlestick all the way to the to the left here we can
+09:25 see that the candle opens all the way down here and during the candle it pushed up to the highest point all the
+09:31 way up here so this basically represents a very strong movement here towards the upside but if you take a look at the
+09:37 candle all the way to the right here you can see that the opposite is true it open all the way up here and during the
+09:43 candle it pushed down all the way down here but now I want to talk about a very
+09:49 important thing here and that is that even if we see a Candlestick that looks for example like this candle right here
+09:56 this doesn't mean that the candle during the day fell in a straight line like
+10:02 this it could have moved something like this remember it might have open all the way up here and then during the candle
+10:09 it might have moved you know something like this something like a trend here towards the downside the only thing we
+10:15 know for certain about this candle is that it opened here it closed here and
+10:21 since we have no Wicks so we have no Wicks like this and like this we also know that the highest point during the
+10:27 day was this point and the lowest point during the day was this point but now if
+10:33 you take a look at for example this Candlestick right here instead we can still see that the highest point of the
+10:39 candle and the lowest point of the candle is at the exact same level but
+10:45 this candle right here tells us a very different story about the price because
+10:50 during this candle it opened right here and then we fell we fell all the way
+10:56 down here right but before the candle closed the Bulls manag to take control and
+11:03 actually reverse the price all the way up to this point so while this candle right here is very bearish and shows
+11:11 lots of bearish strength this candle this candle is actually much more
+11:17 bullish and this candle is actually almost something we call a hammer and
+11:23 that's actually a bullish reversal candle and we will talk more about the hammer and we will talk about a hammer
+11:29 trading strategy later on in this video but for now all you need to know here is that this candle is much more bullish
+11:36 but now let's actually focus on this candle right here you can see in this case we have a very very small body of
+11:44 the candle uh but at the same time we have very long Wicks you can see we have
+11:50 a long upper Wick and we have a long lower Wick so during this candle perhaps the price moved something like this it
+11:57 started here during the candle we went all all the way up here uh during the candle we also fell all the way down
+12:03 here right but before the candles to close we pretty much closed here at the
+12:08 exact same place where the candles stick started so these kind of candles when we
+12:14 have very small bodies and very long Wicks these candles are actually neutral
+12:21 so they don't really show any bullish or any bearish strength what they basically show us is something called indecision
+12:29 or in other words that neither the Bulls or the Bears are in control of the
+12:35 market and this specific handle is actually something we call a dogee candle and I will talk more about dogee
+12:42 candles and why they are so important later on in this course all right so now
+12:48 it's time to actually switch the attention here and take a look at something called candlestick Wick
+12:54 analysis and as you can see here on the screen we have two different candles but
+13:01 they are actually very similar if we look closely we can see that the high point here for all the candles are at
+13:07 the exact same level we can also see that the candle opened at the exact same
+13:13 price and the candles also closed at the exact same price so the only difference
+13:20 between these two candles is that for the candle to the left here we had a low
+13:26 Point all the way down here but for the Candlestick to the right right here we had a low Point down here and this
+13:33 difference here between the low points are actually more important than you
+13:38 might think so let's actually visualize these two candles so for the candle to the right uh we can imagine that the
+13:45 price opened right here uh but then during the candle we can see that the price reached a point all the way all
+13:53 the way down here and then it quickly pushed up all the way up to the highest
+13:58 point and before the candle closed we closed all the way down here uh but if you take a look at the candle to the
+14:04 right here we can see that it has a similar start but during the candle it went down to this point it went up to
+14:10 this point and then it went down so here for the Candlestick to the right you can
+14:15 see that the move we saw from the low to the high was much much longer compared
+14:24 to the move we saw here to the right you can see this move was only this far
+14:29 while the move to the left was much stronger and that means that this candle is actually more bullish compared to
+14:37 this candle because we need more bullish strength to push the price from all the way down here up to this point compared
+14:44 to the strength we need to push the price from this point to this point and when you look at the chart especially as
+14:49 a beginner you might feel like these two candles are basically the same thing but
+14:55 it is these sort of small differences like the Candlestick Wick right here
+14:60 that can really make a difference and especially let's say that we for example
+15:05 have a support area right here then these type of candles when the price
+15:11 Wicks below and then quickly pushes above the support this becomes even more
+15:17 important because this tells us that we actually found buying pressure coming in at the support level which is yet
+15:23 another bullish sign and now let's really quickly here take a look at another example this one is pretty
+15:29 similar as you can see we have the lowest point for both of these candles are at the
+15:34 exact same level uh we have the open here at the exact same level and we also
+15:40 have the close at the same level once again the difference between these two
+15:46 candles is that to the right we had a very long upper Wick right or upper
+15:53 Shadow and to the right here we have a very short uh upper shadow so now as an
+15:60 exercise I want you guys to drop a comment down below and tell me which of these candles are the most barish feel
+16:08 free to pause the video right now if you want to well the answer here is that the candle to the left is more bearish
+16:14 because during this candle the price open here during the candle we pushed all the way up to this point but the
+16:20 bars took full control here and managed to push the price all the way down to
+16:26 this point while in the other candle we we had a much sort of uh weaker movement
+16:32 this is still a bearish movement but the price moved something like this right
+16:37 and you can see that this movement right here is much more bearish compared to this movement right here and once again
+16:46 this becomes even more important if we for example have a resistance area right here because in this case the candle to
+16:52 the left confirms that the resistance is holding all right so now the time has
+16:58 come to take a look at one of the most important Concepts when it comes to
+17:04 candlesticks and Candlestick patterns and that is Candlestick momentum analysis and first of all we need to of
+17:11 course understand here what is momentum what does momentum mean when we talk about Candlestick patterns well in
+17:18 simple terms we can think about momentum as the speed or velocity of price
+17:25 movement or in other words we're talking about how sort of fast is the price
+17:31 moving compared to the previous candles so in this example you can see that the
+17:36 very first candle is a red one and it is a pretty strong red candle the next
+17:42 candle here is you know getting a little bit weaker and we can see that because
+17:48 the length of the real body of the candle is getting a bit smaller if we
+17:53 take a look at the third candle right here we can see that the real body is even smaller here and we also have some
+18:00 pretty long upper and lower wigs and you know from earlier in this course that
+18:06 when we have small real bodies and long Wicks here this basically signals
+18:12 uncertainty or in other words that neither the Bulls or the bars are in control and if we take a look at this
+18:17 last candle right here you can see that the real body is pretty much non-existent we have a very small real
+18:24 body the Candlestick opens and closes at the same level uh so this right here is
+18:30 a dogee candle so for this downtrend right here we can see that the momentum is decreasing and if you want a simple
+18:38 tip to determine the momentum of a candle I recommend to focus here on the
+18:44 real bodies the longer the real body the stronger the momentum in general you
+18:52 need to also consider the Wicks here it's also important but as a rule of thumb the longer real body we have the
+18:59 stronger than momentum so by looking at the real bodies here we can see that the momentum is decreasing and now I want
+19:07 you guys to learn a very important concept and that is something called
+19:12 momentum candle and what is a momentum candle well different Traders have some
+19:19 different definitions when it comes to momentum candles but I like to Define
+19:25 momentum candles as a Candlestick that is at at least two times larger compared
+19:33 to the previous candles so for example if we look at these three previous candles right here we can see that the
+19:40 real body of the green candle right here is more than twice the size of the
+19:48 previous candles so that's why I consider this right here as a momentum
+19:53 candle and momentum candles are very important because they can provide strong signals when we trade and I will
+20:00 talk more about momentum candles later on in this video but for now uh all you need to know is that momentum can be
+20:08 determined by the real bodies of the candle and momentum candles in general
+20:14 can be defined as a Candlestick that is at least two twice the size of the previous candle but preferably we want
+20:20 to see a candle that is you know maybe three times as large or even you know five times sometimes it can be even five
+20:28 times as large as the previous candles and then we are talking about a very
+20:33 strong momentum candle all right so at this point in the course you already have a you know pretty good
+20:40 understanding of how to read candlesticks you know about you know uh Wick analysis you know about momentum
+20:47 and strength so now we are very soon ready to start taking a look at our Candlestick patterns and also our
+20:54 Candlestick pattern trading strategies uh but real quick before we look look at that we need to learn about the
+21:02 classification of Candlestick patterns so first of all all candisc patterns has
+21:08 three different classifications the first classification is called complexity and a candles pattern can be
+21:15 either simple or complex and a simple Candlestick pattern is a Candlestick
+21:22 pattern that consist of only one candle so for example uh we have been talking
+21:28 about earlier about dogee candles that look something like this this right here is an example of a simple Candlestick
+21:34 pattern uh we also have a pattern that is called the hammer it looks something
+21:40 like this the hammer is another example of a simple Candlestick pattern another
+21:45 Candlestick pattern is the shooting star it looks something like this this is yet another example of a simple one but even
+21:51 for simple Candlestick patterns like right here if you just see a Candlestick pattern appearing randomly on the chart
+21:58 it doesn't actually mean a lot the context or in other words where on the
+22:04 chart the patterns appear is very important and we will talk about that later on and a complex Candlestick
+22:10 pattern is basically a Candlestick pattern that consists of two or more candlesticks sometimes it can be you
+22:16 know even five or more candlesticks but an example of a complex pattern is the
+22:22 barish engulfing pattern it looks something like this the first candle here is green the second candle here is
+22:30 red this is an example of a bearish reversal pattern so before this pattern up here we have an uptrend this pattern
+22:36 indicates then that the price will reverse to the downside so all patterns that are two or more Candlestick uh are
+22:44 complex patterns so for example here on the image you can see that all of these Candlestick patterns are one candle
+22:50 patterns so these are simple patterns and you can see that all of the two Candlestick patterns like all of these
+22:56 all of these three plus Candlestick patterns all of these are complex but now the next uh classification is the
+23:04 direction and here the direction can be either bullish bearish or neutral a
+23:11 bullish pattern indicates that the price will go up after the pattern a bearish
+23:16 pattern indicates that the price uh will go down after the pattern and a neutral pattern indicates that we don't really
+23:23 know here if the price will go up or down after the pattern however depending on the context of the neutral pattern
+23:30 these patterns can actually also tell us something about where the price will go
+23:36 next so for example remember that the dogee is a neutral pattern but if we have before the dogee let's say that we
+23:42 have a strong downtrend so this right here are red candles and then a doe pattern appears like this in this case
+23:50 even though this right here is a neutral pattern it can actually indicate a reversal to the upside especially if we
+23:57 have some sort of support right right here we perhaps have some sort of indicator that also confirms the bullish
+24:04 bias the third classification we have right here is the type and here we have
+24:10 reversal patterns and we have continuation patterns a reversal pattern
+24:15 basically means that if we have a downtrend and then the pattern appears
+24:21 so let's say that this is a random pattern then the goal of this pattern is to reverse the price so reverse the
+24:27 price in the opposite direction C while a continuation pattern means that let's once again say that we have a downtrend
+24:34 then the pattern appears the goal of a continuation pattern is to continue the price to the downside so for example
+24:42 this pattern right here is a bullish reversal pattern because it indicates a
+24:47 reversal to the upside and this right here is a bearish continuation pattern right
+24:55 because it indicates a continuation of the trend to the downside and we also of
+24:60 course have bearish reversal patterns and we also have bullish continuation
+25:05 patterns so we basically have four different combinations all right so now we are finally ready to start taking a
+25:12 look at Candlestick patterns and let's actually begin here by taking a look at the best reversal Candlestick patterns
+25:19 and first of all what is a reversal pattern well reversal patterns indicates
+25:25 a trend shift so either from bullish to bearish or from bearish to bullish so it
+25:35 can reverse the price from down to up or from up to down and reversal patterns
+25:41 can be either simple or complex and as you know simple patterns consist of one
+25:47 Candlestick complex pattern consist of two or more and here and this is super
+25:53 important the context for the patterns is very very important or in other words
+25:59 where on the chart the patterns appear is crucial when it comes to reversal
+26:05 patterns so with this three rules in mind now we are ready to take a look at our first pattern so the very first
+26:12 pattern we're going to take a look at is called the bullish engulfing pattern and as you can see here on the bottom and I
+26:18 will do this for every single pattern I list the complexity the direction and
+26:24 the type and in this case it's a complex pattern because it consists of more than one candle it's a bullish pattern
+26:31 because it indicates a move towards the upside and it's a reversal because it
+26:37 reverses the price from a downtrend to an uptrend so now then how do we
+26:42 identify a bullish engulfing pattern well step one here is that we need to see a downtrend and after the downtrend
+26:50 these two candles appear I hope you can see here that the candles before the pattern uh has a slightly different
+26:57 color and also the candle here here after the pattern has a slightly different color and I will do this for
+27:03 all patterns but the actual patterns are these two candles right here the first
+27:09 candle in this pattern is a red one and preferably we want the real body of the red one to be relatively small it
+27:17 doesn't have to be super small but it's often a good sign when we have a small real body as for the wigs here it
+27:23 doesn't matter too much these wigs can be longer or shorter it will not have a big big impact on the pattern the next
+27:30 candle of the pattern here is more important it's this green candle right here and in order to find a bullish
+27:37 engulfing we want the next candle to be a green one and it needs to open below
+27:44 the close of the red one so it needs to open below this point right here and the
+27:50 green candle needs to close above the open of the red candle and this is why
+27:56 it's called an engulfing pattern because the green candle is larger and engulfes
+28:02 the previous red candle if you're trading for example crypto where the closing and the open prices are at the
+28:08 same level it's enough to see a pattern that looks something like this let's say that this is the first red candle right
+28:15 here and this right here is the second candle in crypto and some other markets the next candle will open at the same
+28:22 place as where the previous candle closed so in these scenarios what you are looking out for to confirm bullish
+28:28 engulfing is simply to see a Candlestick that closes above the previous red one
+28:34 when the green candle closes then the pattern is confirmed and as I said the
+28:39 pattern indicates a reversal to the upside now let's take a look at the bullish engulfing pattern and how to
+28:45 trade it in a real Market all right so right here we have a chart and remember
+28:50 it doesn't really matter what time frame this chart is I think in this case it's a daily chart but you can use
+28:56 Candlestick patterns on any time frame and if you want to you can try to find the bullish engulfing pattern on your
+29:02 own so feel free to pause the video right now did you find the pattern well
+29:08 the bullish engulfing pattern at least the most obvious pattern is this one right here you can see that before the
+29:14 pattern appeared we had a strong movement to the downside we actually saw a little bounce but then we saw yet
+29:20 another push towards the downside the first candle is a small red one and the
+29:26 next candle the green candle oh opens below right and closes above the
+29:32 previous red candle the most common entry point is to enter when the candle
+29:38 closes so at the candle close of this green candle but where do we set our
+29:43 stop- loss well the most common level here is to set the stop loss just below
+29:48 the lowest point of the pattern so in this case the lowest point comes from this Wick right here but if the red
+29:55 candle has a lower Wick we usually set the stop loss below that Wick another
+30:00 important point to consider when you place your stop-loss is previous Market structure and what do I mean by this
+30:07 well in this case you can actually see that we had a low right here as well and
+30:13 you can pretty much see that we have a sort of double bottom looking structure here and when we have another low at the
+30:19 around same level what I like to do is to actually place the stop loss below
+30:25 the sort of support created by that level so this case you can see that these two lows are pretty much at the
+30:31 same level but if one low is slightly lower I like to place the stop loss
+30:36 below so in this case I would set the stop loss around here uh as you also can
+30:41 see I usually leave some wiggle room right here so if the price you know
+30:47 comes down to the support once again we have some room for the price to bounce
+30:53 here before we get stopped out but what about your target level well here you
+30:58 can keep it simple and use a risk to reward ratio a risk to reward ratio
+31:05 tells us how much do we gain compared to how much we lose when we take the trade
+31:11 so for example a risk reward ratio of 1 to2 means that we risk $1 for every $2
+31:19 in profit or in other words the distance here from the stop loss to our entry
+31:24 point should be half the length of the distance up to to the profit Target so
+31:30 in this case our profit Target would be around here now let's switch the
+31:35 attention here and take a look at the bearish engulfing pattern once again the bearish engulfing pattern is a complex
+31:40 pattern because it consists of two candlesticks uh the direction here is bearish because the goal of the pattern
+31:47 is to push the price down and this is yet again A reversal pattern so in this case before the pattern appears we need
+31:54 to see an uptrend then we see a green candle appearing here with a relatively
+32:00 small real body uh but in this case you can see that they actually chose to put the Wicks here you can see we have a
+32:07 wick all the way up here and a wick all the way down here the important thing about the first candle is that the real
+32:13 body is small and even more importantly what we want to see for the beish engulfing is that the red candle opens
+32:21 above the body of the green candle and closes below the body of the green
+32:28 candle so in this case even though the Wicks are above and below the real body
+32:33 of the red candle this is still a bearish Eng engulfing pattern and when the candle closes the pattern is
+32:39 confirmed and it indicates a reversal to the downside so now let's take a look at
+32:44 the barish engulfing trading strategy once again feel free to try to identify
+32:50 the pattern on your own in this case the pattern is pretty clearly visible on the
+32:55 chart so hopefully you can identify the pattern patter did you find it Well the
+32:60 bearish engulfing pattern is this one right here you can see that before the pattern appeared we had a strong move to
+33:07 the upside then we saw a small green candle and especially the candle had a
+33:13 small real body we had a pretty long lower Wick but the real body is small
+33:19 then the next massive candle came in here and opened far above the previous
+33:25 green candle and closed Far Below so this right here is a very clear bearish
+33:30 engulfing in this case however we did not have any resistance level so the
+33:36 optimal scenario is let's say that the high were all the way up here and perhaps we had a resistance uh like this
+33:44 this would be the optimal scenario the bearish engulfing pattern is more significant when it happens at a
+33:50 resistance level but you can still use the pattern on its own you can for example combine the pattern with other
+33:57 technical variables like indicators and Market structure but okay so what about
+34:02 the entry point well once again the most common entry for the barish Eng engulfing pattern is to enter at the
+34:08 candle close of the red candle the stop- loss we usually place above the highest
+34:15 point of the pattern and in this case we can see that the highest point is right here once again you can see that I leave
+34:21 uh some space here for some wiggle room and as I said remember to keep other Market structure in mind so for example
+34:27 if we have a resistance all the way up here you might want to set your stop- loss above that resistance as for your
+34:34 Target level to keep it simple we usually use a risk reward ratio a common risk a very common risk reward ratio is
+34:40 to use a 2 to one so we measure this length right here and our Target length
+34:46 should be twice as long uh from the entry so in this case our Target would
+34:51 be right around here another interesting thing to notice about this chart is let's actually take a look at this
+34:58 pattern right here well here we actually have a bullish engulfing because the first candle is a red one the second
+35:05 candle is a green one that opens below right opens below the body and closes
+35:10 above the body of the previous red candle and we can actually see that this bullish engulfing pattern marked the low
+35:17 of this down move and it actually reversed the price here to the upside all right so now the time has come to
+35:24 take a look at one of my personal favorite patterns and this right here is
+35:29 the hammer pattern this pattern is a simple pattern because it consists of only one Candlestick the direction here
+35:37 is bullish and the type is reversal so to identify a hammer pattern what we
+35:43 first need to see remember it's a reversal pattern so before the hammer appears we need to see a move towards
+35:50 the downside then the actual Hammer appears and that is this candle right here to find a valid Hammer pattern what
+35:57 we're looking out for is that we're looking out for a small real body like right here and we're looking out for a
+36:04 long lower Wick and specifically what we want to see here is that the wick the
+36:11 lower Wick of the pattern should be at least twice the size of the real body
+36:18 and preferably it should be you know maybe three times or even four times as
+36:23 large as the real body you can see in this case the wick is maybe three times as large so this right here is a good
+36:30 Hammer another thing about the hammer is that we want the upper Wick right here
+36:35 to be preferably very small or the best case scenario here is when we have
+36:41 pretty much no Wick at all so if we have a pattern that looks you know like this uh and we have no Wick uh this right
+36:49 here is a perfect hammer and another thing that might sound a bit counterintuitive is that the color of
+36:56 the pattern can actually be either green or red so it doesn't have to be a green
+37:02 real body it can be red and still be a valid Hammer so hammer can look
+37:07 something like this with a red real body however if we you know have to choose
+37:15 between these patterns the green Hammer is more bullish and is a stronger signal
+37:20 so preferably we want to see a green candle and once again when the candle
+37:25 closes the pattern is confirmed and and it indicates a reversal to the upside so
+37:31 now then let's take a look at the hammer pattern trading strategy and here on the
+37:36 chart we actually have three uh valid Hammer patterns so once again if you
+37:42 want to pause the video and try to identify the patterns all right so the first Hammer we can identify is this
+37:49 candle right here you can see this green candle that has a pretty small real body
+37:55 and a long lower Wick and the important part about this candle is that you can clearly see that the wick here is more
+38:02 than twice the size compared to the real body and here you can also see that before the hammer appeared we actually
+38:09 saw a massive massive drop towards the downside so when we see a very strong
+38:14 movement before the hammer appears it can actually make the hammer even stronger this right here is a very
+38:20 strong reversal signal but what about the other hammers well right here we
+38:27 actually have another Hammer this one is a bit more you know debatable if this is
+38:33 a hammer or not but what you can see first of all is that we we do have a
+38:38 small real body and you can also see that the lower Wick of this pattern is
+38:43 clearly more than twice the size of the real body but what makes this pattern a
+38:49 bit shaky here or you know some people might not consider this a hammer and
+38:55 that is because the upper Wick here is pretty pretty long but in my opinion I
+38:60 would I would probably still consider this a hammer because the lower Wick is so much longer compared to the upper
+39:06 week so this could still be considered a hammer and what we also can notice is that before the hammer appeared we saw a
+39:13 strong move towards the downside and that is a good sign another candle that you might consider a hammer is this
+39:19 candle right here you can see once again we have a very small real body and we have a long lower Wick but in this case
+39:26 I would actually not consider this a hammer and that is because we are actually in a move towards the upside
+39:33 yes we have a small move here before the hammer appears uh but this is not really
+39:38 enough for me to consider this a reversal pattern preferably before before the pattern appears we want to
+39:44 see a clear move here towards the downside but the last valid Hammer
+39:49 pattern here in my opinion is this one right here once again you can see we
+39:54 have a very small real body we have a very tiny upper Wick right and we have a
+40:01 very long lower Wick the body is red but remember that doesn't matter this is
+40:06 still a valid Hammer so in this case what about the entry point the exit point and our Target level well once
+40:13 again and this is common for many patterns the most common way to enter is to enter at the candle close here of the
+40:19 pattern and remember this is a red body so we enter at the lowest point of the
+40:24 body that is when the candle closes but what about the stop loss well in this
+40:30 case you can actually see that we have some sort of support because we have a low right here we have another low right
+40:36 here and we have another low right here so what we can do here is that we can
+40:42 drag a sort of support area I prefer to draw areas rather than uh rather than
+40:48 sort of lines in this case we can draw a pretty broad support area right here and in this case I think it makes sense here
+40:55 to place the stop loss below the support area and I also leave some wiggle room
+41:01 so I leave some wiggle room here between the support and the entry point just
+41:07 like this and as for our Target level once again we can keep it simple with a 2 to1 risk to reward we measure this
+41:14 part our Target level should be around twice the length of this part right here
+41:19 and that would give us a Target around here once again when it comes to Target
+41:25 levels we can also use support and resistance levels so in this case we can see that we have some sort of resistance
+41:31 resistance resistance so here we have some sort of resistance area right here so it it can make sense when you have a
+41:39 resistance area like this to actually Place The Target just below oops uh
+41:46 wrong tool here just below the resistance so in this case you can actually you know adjust your support
+41:52 your so in this case you can actually adjust your target a bit here to take targets before the resistance appears
+41:59 because when we reach a resistance it's pretty common that the price will reverse in this case you can actually
+42:04 see that we did get a pretty strong reaction of this resistance area it went a tiny bit higher here but definitely
+42:11 keep support and resistance levels in mind all right so now let's take a look at the shooting star pattern this is one
+42:18 of my favorite bearish patterns so make sure to really pay attention to this one
+42:23 once again this is a simple pattern because the pattern consists of one can stick the direction is bearish and the
+42:30 type is a reversal and because this is a bearish reversal that means that before
+42:36 the pattern appears we want to see an uptrend then this right here is the
+42:41 actual pattern and after the pattern the goal is to reverse the price to the downside to identify a shooting star
+42:49 pattern we want to look out for a small real body and a long upper Weck what we
+42:56 also want to see is that we want the lower Wick to be either non-existent or to be very small like we're seeing right
+43:04 here and here and this is very important the upper Wick of the shooting star just
+43:09 as the hammer we want this this one to be at least twice the size or preferably
+43:16 even longer compared to the real body here and in this case we can see that
+43:21 the upper Wick is just barely twice the size as the previous candle so if if
+43:27 this week was a little bit shorter so if we had a pattern that look something like this instead where the upper week
+43:34 is you know maybe like this now we are not really seeing a shooting star
+43:39 anymore so when you're looking out for shooting stars definitely pay close attention to the upper Wick of the
+43:45 pattern all right so now then how do we trade the shooting star well in this
+43:50 case the shooting star can actually be pretty hard to spot but the most valid
+43:56 shooting star right here in my opinion is actually this green candle right here
+44:02 and I actually forgot to mention this but for the shooting star it doesn't matter if the body is green or red it's
+44:09 still a valid shooting star however a red candle is a bit more bearish but the
+44:14 important part here is that we have a small real body and a long lower Wick in
+44:20 this case you can see that the wick is just barely twice the size of the real
+44:25 body and what we also can see is that before the pattern appeared we had a clear move towards the upside as for
+44:32 your entry level once again we enter here at the candle close of the pattern and because this is a green body we
+44:39 enter at the top of the real body um your stoploss level here once again we
+44:45 want to look out for previous Market structure you can see that we actually have a high right here so we can drag a
+44:52 resistance like this in this case we can actually see that the shooting star us
+44:57 quickly peaked above the resistance and then reversed this is actually a special
+45:03 type of pattern that we call a wof up thrust and these can be very strong
+45:08 reversal signals and by the way guys if you want to learn more about support and resistance and how to combine support
+45:14 and resistance with other technical tools to create a trading strategy I highly recommend to watch my support and
+45:20 resistance trading course here on the channel I will make sure to link that video up in the corner in the eye so now
+45:26 then where we place our stop- loss well because the highest point of the shooting star is above the resistance we
+45:34 actually want to place the stop loss used slightly above that point once again I leave a tiny bit of wiggle room
+45:41 between the highest point of the shooting star and the stop loss and as for our Target level we keep it simple
+45:46 with a 2 to one for this pattern as well so we measure this move right here and
+45:51 we take a 2 to one so the target should be twice the size and we lock in our profits around here in this case we can
+45:58 see that the price actually continued further down but that is no guarantee so it's very important to plan out your
+46:05 trade set your you know stop loss and set your Target and stick to your plan
+46:10 another interesting thing you can notice about this chart is that we pretty much had a shooting star pattern appearing
+46:17 right here right you can see we had a small real body we had a long upper week
+46:23 but what makes this pattern a bit you know shaky is that yet this we saw a move towards the upside right here but
+46:30 before the shooting star appeared we had more of a sideways movement a more value
+46:35 pattern in my opinion would have been this candle right here but in this case you can see that if you traded this
+46:41 pattern you would have entered right here and you would have probably set your stop loss right here so in this
+46:47 case this would have been a losing trade and that is a very important point to consider not all patterns will be
+46:55 successful some patterns will fail and then it's very important to respect your stop- loss and exit the trade without
+47:01 any hesitation another important thing to remember here is that when we use a risk reward ratio of 1 to2 this means
+47:09 that we can actually lose more trades than what we win and still make money so
+47:14 losing trades doesn't have to be a bad thing it's simply a part of the game all right so now it's time for a very iconic
+47:22 and pretty complex reversal pattern and this is the Morning Star pattern this
+47:27 pattern right here is indeed complex and it's a bullish reversal pattern so
+47:33 before the pattern appears we want to see a downtrend then the actual pattern appears here and as you can see this
+47:39 pattern consists of three candlesticks and the goal of this pattern is to reverse the price to the upside so how
+47:46 do we identify the Morning Star well the first Candlestick of the Morning Star is
+47:52 a pretty strong red candle and it's a continuation of of the previous move
+47:58 towards the downside the next candle is a green Candlestick with a small real
+48:04 body and the wick here can be either small or long but here and this is very
+48:10 important between the candle close of the red candle and the opening of the
+48:18 green candle so in this space right here we actually want to see a Gap a gap is
+48:23 when we either have distance between the body of the candle or another gap which
+48:29 is called a wick Gap is when we actually have distance between the Wicks of the
+48:35 candles as well and I will talk more about that later on in this video we actually have some patterns where we
+48:41 need to see uh Wick gaps but in this case all you need to see is that we want to see a gap between the bodies of the
+48:48 candles and the third and the final candle of the pattern is a strong green
+48:54 candle and here we once again want to see a gap between the small green candle
+48:60 and the large green candle so we want to see a gap between the real bodies of these two candles yet another thing we
+49:07 want to see with the green candle is that preferably we want the green candle to close well within the real body of
+49:16 the red candle and a rule you can use if this right here is 50% or in other words
+49:23 it's in the middle of the red candle we want the green candle to close above
+49:29 this Mark right here and when the green candle closes above the 50% Mark the
+49:34 Morning Star pattern is confirmed all right so now let's take a look at the Morning Star Trading strategy and The
+49:41 Morning Star can be identified right here and this one can be a little bit
+49:49 tricky to spot here but let's take a look at this pattern together so the first candle is a strong red candle that
+49:56 clearly comes after a downtrend a very strong movement here towards the
+50:01 downside the second candle of this pattern has first of all it has a very
+50:07 small uh real body that is a good sign and you can see here that we actually have a pretty long lower week so what
+50:14 pattern is this pretty much well it's actually pretty much a hammer pattern so you can actually find a hammer pattern
+50:22 inside a Morning Star pattern and it's a bit hard to see here but we actually created some space SP between the real
+50:28 body of the first candle and the second candle between candle 2 and candle 3
+50:34 here we have a much clearer Gap here you can see we clearly have a gap between the red candle and the green one and
+50:40 what you also can notice here is that the green candle closes above the candle
+50:45 close here is above the 50% Mark of the first red candle so as for our entry
+50:52 point the most common way to enter is to enter at the candle close of the shooting star so to enter right there in
+50:59 this case when we have a hammer pattern you could have actually entered all the way down here on the Hammer as well but
+51:07 in this example we are showing off the Morning Star so let's stick with entry example number one let's take a look at
+51:15 our stop- loss here we don't really have any clear support level and when we don't have any clear support we usually
+51:21 place the stop here below the lowest point of the pattern so we place it below this point right here we also
+51:28 leave some wiggle room space between the low and the the and the stop loss so if
+51:35 the price falls down here we can actually retest the the hammer pattern
+51:40 and still you know not get stopped out as for your Target level we can keep it simple and use a 2 to one this would
+51:46 give us a Target around here or we can actually use previous Market structure so in this case you can see that we have
+51:52 a pretty clear resistance all the way up here you can see we have One Touch two
+51:58 touches so it's actually possible to set your target just below that resistance
+52:03 I'm not really sure here but if I remember correctly I do think that we saw a move towards the upside and then down and then this target eventually got
+52:11 reached all right so now let's take a look at the evening star pattern the evening star is a complex pattern
+52:17 because it consists of three candlesticks the direction is bearish and this is once again A reversal
+52:24 pattern so before the pattern appears we have an uptrend then the actual pattern is this one right here consisting of
+52:30 three candles and the goal of the pattern is to reverse the price to the downside the first candle of this
+52:37 pattern is a strong green one so we want to see a long body here and we can also
+52:42 see some Wicks the important part about the first candle is that we have a long green body the next candle is a candle
+52:49 with a small real body so in this case you can see that we have a very small real body here uh we can also have uh
+52:56 both both lower and upper Wicks this is not super important the most important part here is that we have a small real
+53:03 body we can even have a canos sticks that looks something like this where the real body is so small that you can't
+53:09 even see it anymore this right here is a doe candle and we will talk more about
+53:15 dogee candles and why they are so important later on in this video and also this candle can be either green or
+53:22 red but one could consider the pattern a bit more bearish if we see a red candle
+53:27 between the body of the first candle and the second candle and this is very important we need to see a gap so
+53:34 between this point and this point we want to see a gap here between the real
+53:40 bodies the third candle here is a strong red candle and once again between the
+53:45 real body of candle 2 and the real body of candle 3 we want to see a gap like
+53:52 this and to confirm that the third candle is strong and to confirm the pattern we want the red Candlestick or
+53:59 candle 3 to close below this point right here and in this particular example you
+54:06 can see that the red candle closed far below the 50% Mark and this confirms the
+54:12 evening star pattern all right then so how do we actually trade the evening star well the first thing we need to do
+54:18 is of course to identify the pattern so if you want to try to do this yourself and pause the video did you manage to
+54:25 find the pattern well the evening star is this pattern right here you can see
+54:31 that the first candle is a strong green one that comes after a move towards the upside the second candle right here has
+54:39 a small real body in this case the real body was green but remember the body can be either green or red and this pattern
+54:47 on its own is actually something we call a hanging man pattern and we will cover that pattern later on in this course but
+54:54 for now all we need to notice is that we do have a small pattern and also very importantly we do have a gap here
+55:01 between the real body of the green one and the real body of the first candle so you can see we have a pretty clear Gap
+55:07 right here the third candle is a strong bearish candle that's exactly what we want to see and even though it's tiny we
+55:14 can see that we do have a gap here between candle 2 and candle 3 and also
+55:20 the red candle closes below the 50% Mark of candle one so you can see that the
+55:26 candle close is clearly below that point so we have all our criteria and this
+55:32 pattern is confirmed as for your entry point we usually enter here at the candle close of the third candle and for
+55:40 the stop loss once again we don't really have any clear support and resistance here so our stop loss we want to place
+55:46 above this point so we place it above we leave some wiggle room right here and we
+55:52 use a risk to reward ratio uh we can use for example a 2 to one could also use a
+55:57 3:1 a 3:1 risk reward simply means that the reward uh the length down to the
+56:03 Target so the length down to this point right here should be three times as long
+56:09 as this length right here all right so now the time has come to take a look at the piercing pattern and the piercing
+56:16 pattern is yet another Super useful uh reversal pattern and this pattern is complex because it consists of two
+56:23 candlesticks the direction here is bull and as I said the type here is reversal
+56:31 so before the pattern appears we need to see a downtrend then these two candles right here are the actual pattern and
+56:37 the goal of the pattern is to reverse the price to the upside the first Candlestick of this pattern is a red one
+56:44 preferably a pretty strong red candle but it can be either strong or sort of
+56:50 medium strength and the red candle is a continuation of the previous move to the
+56:56 downside the next Candlestick is a strong green candle it can have a upper
+57:01 Wick and a lower Wick but the most important thing about this green candle
+57:06 is that we need to close above remember just as with the morning and evening
+57:11 star we have this 50% line from the red candle and this line goes from the
+57:19 middle of the previous red candle and what we want to see in order to confirm the piercing pattern is that we want the
+57:26 green candle to close above this line when we see the candle close the pattern
+57:31 is confirmed and indicates the reversal to the upside what I also forgot to mention here is that the red previous
+57:38 candle can also have a upper and a lower Wick so now let's take a look at the
+57:43 piercing pattern trading strategy and as always you can as an exercise try to
+57:48 find the pattern here on your own but the piercing pattern can be found right
+57:54 here you can see that before the pattern appeared we had a pretty significant move here towards the downside candle
+58:01 one here is a strong red candle we have a slight upper Wick and lower Wick but
+58:07 that's okay the next candle here is a strong green candle you can see that we
+58:12 do have a very long lower week and we do have a very long upper week but that's
+58:19 completely fine because remember the most important part about this pattern is that the green candle needs to close
+58:26 up Above This 50% line we have right here and you can see that the candle
+58:32 close was quite far above the 50% line so when this candle closes the pattern
+58:37 is confirmed another important thing to notice about the piercing pattern is that this is pretty much a early stage
+58:44 of a bullish engulfing because if the piercing pattern pushes a bit higher here and closes above the opening of the
+58:52 red candle then we actually have a bullish engulfing pattern instead so this is pretty much an early sort of
+58:58 bullish engulfing pattern but now let's take a look at where do we enter where do we set our stop loss and where do we
+59:05 place our Target well the most common entry point is as usual at the candle
+59:10 close so we enter here when the pattern confirms as for our stop-loss we usually
+59:17 look at the very lowest point of the pattern and in this case remember we have a very sort of long lower Weck so
+59:25 what we usually do is that we actually set the stop loss all the way down here all the way below the lower week and I
+59:32 also like as you know by now I like to leave some wiggle room here this allows
+59:38 us for the pattern to go down and test the low once again and then bounce and
+59:45 we will still not get stopped out and as always you also want to look out for the previous Market structure in this case
+59:51 you can see we have a low right here uh and we have a lower low uh in this case
+59:57 uh we don't have an indicator right now but just by looking at the price I can actually sense a sort of Divergence
+60:03 right here if you want to learn more about divergences to improve your Candlestick pattern trading even more I
+60:10 actually have a full course about the RSI indicator that I highly recommend watching I will make sure to leave a
+60:16 link to that video somewhere up in the corner but now then what about the target well our usual method here is to
+60:23 measure the length between the entry and the stop stop loss and we use a risk
+60:28 reward ratio a risk reward ratio of two would give us a target maybe somewhere around here so this is where our Target
+60:35 is and where we lock in profit all right so now we're going to take a look at the dark cloud cover this right here is an
+60:42 important bearish pattern that every Trader needs to know about this pattern is complex because it consists of two
+60:50 candles the direction is bearish and the type is reversal so before the pattern
+60:56 we want to see an uptrend these two candles right here are the actual pattern and the goal of this pattern is
+61:03 to reverse the price down the first candle of this pattern is this candle right here and this is a pretty strong
+61:10 green candle it can be either very strong or medium size it doesn't matter
+61:15 here if we have an upper Wick and a lower Wick the most important part here is that we have a clear continuation of
+61:22 the uptrend the next candle candle two is a strong bearish candle and in this
+61:27 example you can see that we have no upper week and this is completely fine but we have a pretty long lower week and
+61:35 that's also completely fine the Wicks of this pattern are not the most important part the most important part is that the
+61:44 red candle needs to close below this 50% Mark of the green candle so once again
+61:52 the 50% Mark is drawn from the middle of the body of the green candle and what
+61:58 we're looking out for here is that we are looking out for a candle close below this line when we see a candle close
+62:05 below the 50% line the pattern is confirmed and indicates a reversal so
+62:10 now then let's take a look at the dark cloud cover trading strategy and the first thing we need to do is that we
+62:16 need to identify the pattern and the dark cloud cover can actually be found
+62:22 right here and this right here is pretty much a special case of the dark cloud
+62:27 cover because the second candle here is you know a massive massive candle and as
+62:33 you can see first of all we had a very clear move towards the upside before the pattern appears and the first candle
+62:40 here is a pretty strong green one and importantly it's a continuation of the uptrend in this particular case we have
+62:47 no upper Wick and we have no lower Wick but that's completely fine the second
+62:52 candle in this case was a massive massive bearish candle and the very interesting thing about this candle is
+62:58 that during the candle the price pushed all the way up here but before the
+63:03 candle closed the bars managed to push the price all the way down here and even
+63:09 more importantly the bars managed to push the price and close below the 50%
+63:16 Mark of the previous green candle so this actually confirms that we have a dark cloud cover and even though we have
+63:23 such a large candle and such a large large upper lower week this is still a dark cloud cover but now then how do we
+63:30 trade a dark cloud cover with you know such a big bearish candle well the first
+63:36 step is to find our entry point here and once again the most common entry is to enter here at the candle close of this
+63:44 pattern but as for the stop- loss here it gets a bit more tricky we still have
+63:49 the most common stop- loss that is you know if we take a look at the absolute highest point of the pattern as you guys
+63:55 know from previous patterns the most common way to set your stop- loss is to set your stop- loss just above this
+64:01 point but now since the highest week is so high up some Traders highly prefer to
+64:08 to not have such a wide stop loss so when you see a a large second candle
+64:15 like we're seeing right here another method to set your stop- loss is to actually place it above the candle close
+64:23 of the pattern so some Traders might prefer for this stop loss you can see we set the stop loss just above the uh real
+64:32 body of the pattern and as always we also leave some wiggle room so here you
+64:37 have two uh pretty valid options for your stop- loss you have the higher stop loss and you have the lower stop- loss
+64:44 and what stop loss you decide to choose here basically depends on your own trading style if we choose the lower
+64:51 stop loss then our Target level using a 2 to one would probably take us down
+64:56 around here so this right here is Target Target one but if you're using the wider
+65:01 stop loss and still aim to get a 2 to1 risk reward ratio you also of course
+65:07 have to increase the target so in this case your target level might be all the
+65:13 way down here all right so the next pattern we're going to take a look at is the inverted Hammer pattern and this
+65:19 pattern is you know very important to understand because it can be quite uh counterintuitive
+65:26 because this right here is a simple bullish pattern and it is a reversal pattern but many uh especially new
+65:34 Traders look at this pattern and say isn't this a bearish pattern well it's
+65:41 actually considered a bullish pattern and we will talk about why this is considered a bullish pattern very soon
+65:47 but first how do we identify the pattern well since this is a bullish reversal before the pattern we need to see a
+65:53 downtrend and in this case the context this very important so it is important that we have a down move before the
+65:59 pattern then the actual pattern appears and the goal of the pattern is to quickly push the price towards the
+66:05 upside the pattern itself consists of one single candle with a very small real
+66:12 body and a long upper Wick and here just
+66:17 as with the hammer pattern we want the wick to be at least twice the size
+66:23 compared to the real body and in this case you can see that the wick is maybe you know four times as large as the real
+66:31 body so that is a very good sign but now you may of course wonder why is this
+66:36 even a bullish pattern because if you remember from earlier in the video when we talk about talked about the shooting
+66:42 star you can actually see that this right here is the same candle as the
+66:48 shooting star because as you can see the candle open all the way down here during
+66:53 the candle the Bulls started off good they managed to push the price all the
+66:58 way up here but before the candle closed the bars took control once again and
+67:04 pushed the price all the way down to this point right here but the reason this is still considered a bullish
+67:10 pattern is because of the context because before the pattern appeared we had a clear move towards the downside
+67:17 and because the Bulls during the next candle managed to push the price all the way up here this gives us an indication
+67:25 that the back s from the downtrend might be losing control so if you see this
+67:30 pattern appear after a downtrend it's a bullish pattern but if you see the
+67:35 pattern appear after an uptrend it's a bearish pattern so the context is very
+67:42 important but when this candle closes the candle is confirmed and indicates a reversal to the upside when trading the
+67:48 inverted Hammer many Traders will actually wait for a confirmation candle and what is a confirmation candle well
+67:55 in this case this right here is a confirmation candle it's a candle that
+68:00 appears after the pattern that confirms the direction we want to see and in this
+68:07 case we want to see a move towards the upside and we can see here that the next candle confirmed this move so some
+68:14 Traders will wait for this next candle close before they enter their trade and
+68:20 in my opinion waiting for a confirmation candle when it comes to the inverted Hammer is not about idea because this
+68:27 pattern is you know slightly less bullish compared to for example the hammer pattern and as you can hear on
+68:33 the name the inverted Hammer pattern is basically a hammer upside down so now
+68:39 let's take a look at the inverted Hammer trading strategy and if you want to pause the video and try to find the
+68:46 pattern on your own did you guys succeed well the inverted Hammer here can be
+68:51 pretty hard to spot but it can be found right here you can see that before the
+68:57 inverted Hammer appeared we had a pretty significant move towards the downside
+69:02 especially the last candle here before the inverted Hammer was a very strong bearish one then as you can see right
+69:10 here we saw an inverted Hammer up here why is this an inverted Hammer well we have a small real body and a long upper
+69:18 Wick and this Wick needs to be at least twice the size of the real body and in
+69:24 this case we can see that it is slightly more than twice the size of the body but how do we actually trade this pattern
+69:31 well in this case we have two different ways to enter the first potential entry
+69:36 point is to enter here at the Cano close of the inverted Hammer but as we talked about a second way to enter is to wait
+69:44 for a confirmation candle in this case this next Green candle here is a
+69:49 confirmation candle it confirms the pattern because it pushes in a bullish Direction and that is exactly what this
+69:56 pattern indicates and what about our stop-loss level well the most sensible
+70:01 uh stop- loss Point here at least in my opinion is to look out for the lowest point of the candle that happened before
+70:09 the inverted Hammer when you see candles like this that Wicks below the actual
+70:14 pattern uh you know before the pattern appears a good way to set your stop- loss is to place it below this point and
+70:21 also of course I leave some wiggle room here so if the buyers take control here we we actually have a chance of a bounce
+70:28 at the low and still not get stopped out as for your Target level here if you use
+70:33 the first entry you can see that we have a very tight stop loss uh this is something that you know some Traders
+70:39 prefer and some Traders like to avoid and when we use such a tight stop- loss you can see that if we use our risk
+70:46 reward ratio of two you can see that our Target uh gets reached very very quickly
+70:52 so if you are a Trader that likes to get in and out of the market quickly tight stop losses can be a good idea if we
+70:58 instead use the confirmation candle entry here we will have a much wider
+71:04 Target if we once again use a risk reward reward of 2 to one you can see that our Target would some be probably
+71:10 be somewhere up here and this is a pretty interesting point because this uh as you can see between this candle and
+71:17 this candle we actually had a very large gap and we will talk more about price
+71:24 gaps later on in this video but a common principle here is that price gaps tends to be filled so the
+71:32 highest point of the Gap here can actually many times act as resistance so
+71:38 it does make sense here to set your target level here uh just before the Gap
+71:44 close or in other words before the resistance because when the price reaches or if the price reaches all the
+71:51 way up there it's very possible that we can actually see a reaction all right so now let's take a look at the hanging man
+71:58 pattern uh the hanging man is a pretty pretty wild name here uh but the pattern
+72:04 is a simple pattern it consists of only one Candlestick the direction here is
+72:09 bearish and the type is a reversal so before the pattern appears we have an
+72:15 uptrend then this right here is the actual pattern and the goal here is to reverse the price to the downside and
+72:22 the hanging man pattern is another pretty counter intuitive pattern because as you can see this pattern actually
+72:29 looks like a hammer right it's pretty much the exact same candle as a hammer
+72:34 the key difference between the hanging man and a hammer pattern is the context
+72:40 so where on the chart does the pattern appear and in this case it's very important that in order to have a
+72:46 hanging man it needs to appear after an uptrend the pattern itself consists of a
+72:52 small real body and a long lower Wick and what we want to see here is that we
+72:57 want the wick here to be at least twice the length of the real body so at least
+73:04 twice the length here uh in this particular case it looks to be more like three times uh and that is a good sign
+73:12 but why is this a bearish pattern well remember here that before the pattern we have an uptrend and then the pattern
+73:19 appears here and during this pattern we can see that the bulls actually took lots of control and managed to push the
+73:25 the price all the way down here we can actually see that in this particular case the bulls actually quickly managed
+73:32 to break the lowest point of the previous candle but before the candle closes uh the price pushed all the way
+73:39 up here so even though the Bulls took control here this is still a bearish pattern because the bearish move all the
+73:45 way down here shows a clear uh disruption in the uptrend and just as
+73:51 with the inverted Hammer some Traders when they see a hanging man wants to see
+73:57 a confirmation candle so they find this pattern uh this pattern confirms with
+74:02 the candle close but then they wait for one more bearish candle before they
+74:08 actually enter the trade and also the color of the real body can actually be
+74:13 either red or green but for the hanging man pattern I personally uh highly
+74:20 prefer when we see a red body because if we see a green body it's very possible
+74:25 that this move is just a continuation of the uptrend all right so here we have a
+74:31 real life example of the hanging man pattern and this chart right here can be
+74:37 you know pretty hard to read so it's pretty impressive if you can find the
+74:42 hanging man pattern on your own here so where's the hanging man well we can
+74:47 identify the hanging man right here and one reason why this hanging Man is Hard
+74:52 to spot here is because the move you can see before the pattern appeared we did have a strong move here towards the
+74:59 upside but you can see that we actually have a slightly bearish candle just before the pattern appears and this
+75:06 right here is something we actually don't prefer we prefer to see a green candle before the hanging man but the
+75:13 most important part here is that the overall move before the hanging man is a
+75:18 move towards the upside and here we can still see that the overall move before the pattern is an upwards movement and
+75:25 if we take a look at the actual pattern we can see that we have a small real body the body is red so that is a good
+75:30 sign and we also have a long lower Wick that looks to be around uh three times
+75:36 the size of the real body when it comes to the entry point for this pattern it can also be a little bit tricky as
+75:42 always the most straightforward entry point is to enter right here at the candle close of the hanging man but
+75:49 remember that the other strategy was to wait for a confirmation candle and you can see that this next candle right here
+75:56 was a red candle but this is actually not a confirmation candle because in order to be a confirmation candle we
+76:03 want to confirm a a move towards the downside after the pattern and in order
+76:09 to confirm a move towards the downside we want to see you know a candle that at least closes lower than the uh hanging
+76:17 man so this candle is not good enough to be a confirmation candle however if we
+76:22 take a look at the next candle here we can see that the price gapped down you can see we created a gap here between
+76:29 these two candles and we clearly pushed lower so in this case the second entry would actually be all the way down here
+76:36 at least in my opinion but what about our stop-loss level well here we also
+76:42 have some important Market structure you can see we have one high right here and
+76:48 we have another high right here so here we can actually mark up a resistance area on the chart and when a bearish p
+76:55 appears at or very close a resistance level what I like to do is to place the
+77:01 stop loss just above the resistance because then we can allow uh for the
+77:07 price to go up here and get reacted and still be within a winning trade but what
+77:13 about our Target level well as usual we want to measure the distance between the
+77:18 stop loss and the entry point and if we use a risk reward ratio of two our Target would be somewhere around here
+77:24 and if we use a risk reward ratio of three then our Target would be somewhere down here um your choice of risk reward
+77:33 will depend a bit on your trading style a lower risk reward like a one to two
+77:39 will make it more likely that you trade suceed but if you use a risk reward of
+77:44 for example 1 to three like we do right here it will be less likely that your
+77:49 trade succeed but when you actually get a successful trade you will win much more all right so so now it's time to
+77:56 switch the attention and take a look at the best continuation Candlestick patterns and first of all what are
+78:03 continuation patterns well continuation patterns indicate that the trend will
+78:08 continue or in other words they indicate that we will go from a bullish to a
+78:14 bullish Trend or from bearish to a bearish trend and continuation patterns
+78:19 can be super effective because you are trading in the same direction as the trend and as you guys know the trend is
+78:26 your friend when it comes to continuation patterns the patterns are often complex or in other words the
+78:32 patterns will very seldom consist of only one Candlestick they will pretty much always be uh you know a bit larger
+78:39 patterns and when it comes to continuation pattern the location on the chart or in other words the context of
+78:46 the patterns are super super important so when we talk about continuation patterns make sure to you know pay extra
+78:53 attention to the context and location of the patterns okay so let's take a look
+78:59 at the rising three methods pattern and as you guys can see this right here is a pretty large pattern so it's definitely
+79:07 a complex pattern because this one consists of five candlesticks the direction of this pattern is bullish and
+79:15 the type here is continuation so it's very important that before this pattern appears we need to see an uptrend then
+79:22 all of these candles together are the actual pattern and the goal of this pattern is to continue the trend towards
+79:29 the upside and the first candle of the Rising 3 methods is a strong bullish
+79:35 candle and this pattern indicates that the Bulls are still in control of the uptrend but after this candle what we
+79:42 are looking out for here is that we are looking out for three small bearish
+79:47 candles so we're looking out for a small move that goes in the opposite direction
+79:53 of the trend or in in other words we're actually looking out for a small pullback and these three candles should
+79:60 preferably be within this range so if we take from the highest point to the
+80:06 lowest point of the previous bullish candle we want the red candles here to
+80:11 be within this range as for the Wicks here of the small red candles it's okay
+80:17 here to have Wicks on all of these candles the important Point here is that we want to have small real bodies of
+80:24 these candles the last candle of the Rising 3 methods is very important here
+80:31 we want to see a strong bullish candle and what we want to see here is that we want this bullish candle to close above
+80:39 the close of the first candle so you can see right here we have the close of the
+80:45 first candle and we want the final candle to close above this line when we
+80:51 get this candle close the rising three methods is confirmed and in indicates a continuation up okay so now how do we
+80:59 actually trade the rising three methods well the first thing we need to do is that we need to identify the pattern and
+81:06 the rising three methods can actually be found right here first of all you can
+81:11 see that before the pattern appears we have a very strong movement towards the upside once again you can see that we
+81:19 actually have a gap here we have a massive massive Gap and we will talk more about gaps later on in this video
+81:25 it's important to learn about gaps but for now let's focus here on the Rising 3 methods and we can also see here that
+81:32 the first candle is a strong green candle in this case we have you know a pretty long Wick but that's completely
+81:39 fine the next three candles you can see here that we have three small red
+81:44 candles with very small real bodies and that is exactly what we want to see but
+81:50 here and this is actually on the edge we can see that the third red candle is
+81:56 almost pushing a bit too low here if we take a look here we can see that the real body the the red real body is
+82:02 contained within the first green and that is exactly what we want to see I
+82:08 think I forgot to mention this in the previous slide but you can see that the important part here is that the real
+82:13 bodies of the red candles uh should be contained within this range it's not the
+82:19 end of the world if we have a lower Wick right here but preferably we want at least the real bodies of the candles to
+82:26 be contained within that last but not least we have the final candle and remember in order to have a valid Rising
+82:34 three methods we want that final candle to close above this line right here and
+82:39 here you can see that this candle just slightly slightly managed to close above
+82:44 that point and that confirms the rising three methods as for your entry point the most common way to enter is to enter
+82:51 here at the candle close of the last candles some Traders wait for a confirmation here but because this last
+82:58 candle is a strong bullish one I definitely don't think you need to wait for confirmation for the Rising 3
+83:04 methods entering at the candle close of the fifth candle is often a good idea as
+83:09 for your stop- loss the most common way to place it is to place it below the lowest point of the whole pattern and in
+83:16 this case you can see that the lowest point of the whole pattern is right here but sometimes the lowest point of the
+83:23 pattern will actually be created from the first candle as well so here you need to be a little bit flexible uh but
+83:30 in this case because we had the third red candle wicking below uh we actually
+83:36 have the stoploss placement right there I always leave some space here for some wiggle room so I set my stop loss around
+83:43 there to get your target level here we actually have because we have a continuation pattern we have many different methods uh the first method is
+83:50 to use a use a fixed wrist reward so we measure this movement uh if we use a 2
+83:56 to one our Target will be right around here but when it comes to continuation patterns we can also use something
+84:02 called a measured move so what we basically do is that we measure the whole impulse that created the whole
+84:09 sort of move towards the upside before the pattern and then we take this exact measurement and measure uh the same
+84:16 length so the length of this arrow and this Arrow should be the same length and then we take our Target all the way up
+84:22 here this method is something called the 100% measured move and I talk more about
+84:28 that in our Market structure trading course here on the Channel all right so now it's time to take a look at the
+84:34 following three methods pattern and this right here is a pretty large pattern
+84:39 consisting of five candlesticks or in other words it's a complex pattern the
+84:45 direction is bearish and the type is continuation so before this pattern
+84:50 appears we need to see a downtrend then we see the actual pattern and the goal of the pattern is to continue to push
+84:58 the price down the first Candlestick of the pattern is a large red candle or at
+85:03 least a medium length red candle and this candle is simply the continuation
+85:09 of the previous downtrend it's okay to have a upper Weck and it's okay to have a lower Weck and it's not too important
+85:16 if these Wicks are long or short after the first candle what we're looking out for here is we're looking out for three
+85:23 small candles that goes in the opposite direction or in other words we're
+85:29 talking about a pullback these candles can also have wicks for example this candle right here you can see have
+85:36 pretty large Wicks and to be specific this right here is actually a spinning top candle and we will talk more about
+85:42 spinning tops and why they are important later on in this video but the important
+85:48 part about these three candles is that the real bodies of these candles should
+85:53 be contained between between the low of the first candle and the high of the
+85:59 first candle it's fine if we do see a wick below or even a week above but
+86:05 preferably we want all of the bodies of the candles to be within this range the
+86:10 final candle of the pattern is yet another strong bearish one once again we can have Wicks on this candle but the
+86:18 most important part here is that the fifth candle closes below the candle
+86:24 close of the first candle so the candle close of the first candle is right here
+86:29 so we want the last candle to at least close below this point and you can see
+86:34 in this particular example we got a candle close far below uh the close of
+86:40 the first candle so that is a very good sign this final red candle indicates that this sort of pullback is over and
+86:47 that we are likely to see a continuation to the downside all right so now let's
+86:52 take a look at the falling three methods in in a real market and as always the very first thing we need to do is to
+86:58 identify the pattern you can try to identify the pattern on your own and pause the video now did you find the
+87:04 pattern well the following three methods can be found right here you can see
+87:11 these five candles as we can see here the first candle is a strong bearish
+87:16 candle and this is a continuation of the downtrend next we have 1 2 and three
+87:25 small green candles that creates a pullback or consolidation within the
+87:30 downtrend and remember here we want the real bodies of these three green candles
+87:36 to be contained within this range and here we can see that all of these green
+87:41 candles are indeed in this range right here the final candle should be a strong red candle and we can see that we found
+87:48 a strong red candle right here and remember this candle needs to close
+87:53 below the close of the first candles so we need to close below this point and
+87:58 here we can once again clearly see that we got a candle close below so now then where do we enter and where do we place
+88:05 our stop loss and where do we take our profits well the entry point is pretty straightforward the most common entry
+88:12 point is to enter at the close of the fifth candle so you enter right here and
+88:17 as we have been talking about some Traders wait for a confirmation candle but for the folling three methods I think uh personally that the best entry
+88:25 point is used to enter at the fifth candle as for your stop loss you want to place your stop loss above the highest
+88:32 point so here this right here is the highest point of all the candles within
+88:37 the pattern so we place our stop- loss just above this point and we also leave
+88:43 some wiggle room right here as for your Target level you can either keep it simple with a risk reward ratio so you
+88:48 measure this length right here you take this measurement you double it and your target will be somewhere around here
+88:55 yet another way to take targets is to measure the whole impulsive move down and then you take this exact measurement
+89:01 and you measure from the high of the pattern uh and you take the Target down here so in this case the second target
+89:08 would be a little bit earlier right around here the important thing about the second target method is that the
+89:15 length of this move and the length of this move should be equal size all right
+89:21 so the next pattern we're going to take a look at is the bullish momentum um pattern and this right here is one of my
+89:27 favorite patterns because it's pretty easy to identify and they can also provide very strong signals so let's
+89:34 first take a look at this pattern so this pattern we can actually consider a simple pattern Because the actual
+89:41 pattern is only one Candlestick however the it's very important that we compare
+89:46 this Candlestick with the previous candles and I will talk more about that later on and as we can hear on the name
+89:53 this right here is a bullish pattern and this right here is a continuation
+89:60 pattern I would say but you can actually also use this pattern as a reversal
+90:06 pattern uh but most commonly I would say it's a continuation pattern so let's classify this as a continuation so
+90:13 before this pattern we preferably want to see an uptrend but after this uptrend
+90:20 the price should enter a sort of sideways or consolidation face this
+90:25 movement can be slightly upwards or it can actually also be sideways or even
+90:31 slightly downwards then the actual pattern appears and the goal of this pattern is to continue the price upwards
+90:38 and how do we identify this pattern well what we're looking out for here is that we're looking out for a strong green
+90:45 candle so we want the real body of the candle to be very long um the upper week
+90:52 we can have a upper Weck and we can have a longer week but for the momentum pattern I actually prefer if we have a
+90:59 shorter weeks but we can have longer weeks as well but the most important part about this pattern is that we want
+91:06 this Candlestick right here to be at least two times as large as the real
+91:13 bodies of the previous candles and here the question is of course you know how many candles should we measure Traders
+91:21 have slightly different methods but I recommend that you measure measure at least three candles before the pattern
+91:28 appears so we want the candle to be twice the size uh the real body should
+91:33 be twice the size as at least the three previous candles I hope this doesn't
+91:38 sound confusing but what we basically do for this pattern is that we compare the size of the Candlestick bodies so now
+91:46 let's take a look at a bullish momentum trading strategy and as always the first thing we need to do is to identify the
+91:53 pattern so remember remember to find a bullish momentum candle we need to compare candles with previous candles
+92:01 and actually if you look at this candle right here you can see that this right here is a pretty strong bullish candle
+92:08 it's for example it's not as strong as this candle and not as strong as this candle but what is important about this
+92:15 candle is that the real body is twice the size compared to all of the previous
+92:21 candles so we can actually consider this right here a bullish momentum candle and
+92:26 another thing that is very important in this case is that we actually have you can see we have a resist pretty clear
+92:33 resistance level right here you can see the price got reacted you know one time two time three time and here the price
+92:40 was just hovering very close to the resistance and another thing we can notice is that the price is actually
+92:46 printing as you can see higher lows into the resistance as well so in this
+92:53 particular case it looks like like we actually have some sort of ascending triangle pattern and by the way guys if
+92:59 you want to learn more about chart patterns I actually have a full chart pattern trading course here on my
+93:04 YouTube channel so I will make sure to link that video somewhere up in the corner in the eye and I highly recommend
+93:10 that you guys check that video out after you are done with this video but now then so how do we trade this pattern
+93:17 well the most common method is to Simply enter at the candle close of the
+93:23 momentum candle some Traders wait for confirmation but in this case I think the confirmation you know after the
+93:30 confirmation we are already very high up and most of the times I actually prefer to enter right after the momentum candle
+93:37 when it comes to your stop-loss level for your momentum candle here it's very important to consider the market
+93:44 structure so remember here we actually have a sort of triangle pattern with
+93:49 consecutive higher lows and in this case I would actually place my stop loss
+93:55 below the most recent low this is the common method for the ascending triangle
+94:01 and I would I would actually handle this as an ascending triangle so the stop loss level I would actually place just
+94:09 slightly below this point so as always we leave some wiggle room and as for our
+94:14 Target we can either measure uh the length up to the entry we take this
+94:20 measurement with a 2 to1 risk reward our Target would be right around around here another method is to actually measure
+94:27 the the um triangle here so you can take this measurement measure from the breakout and you will also get to Target
+94:34 something like this so what I did right here if it wasn't clear is that I took
+94:39 this exact length uh I sort of took that exact length and I measured from the
+94:45 breakout point I took that measurement and our Target level would have been around here but now a question you all
+94:53 might have at this point is you know can't we find any other momentum candles
+94:59 right here for example isn't this right here a momentum candle because we can see that this candle is a very strong
+95:06 green candle well if we look closely here at the previous candles we can
+95:12 actually see that the real body of this candle right here is probably you know
+95:18 at least half the size compared to this candle so this isn't really a momentum
+95:25 candle once again if we look at this candle right here we can see that we have a strong bullish candle the candle
+95:32 is clearly uh twice the size of this candle and this candle but if you look
+95:37 at the third candle this candle right here we you see that the size of that candle is actually smaller the only real
+95:44 uh momentum candle we can actually find here is this barish candle right here uh
+95:50 or we actually only have two candles visible here but I'm pretty sure the third candle was also uh less than half
+95:57 the size of this candle right here so this was probably a bearish momentum candle and we will talk more about
+96:04 bearish momentum candles next all right guys so now it's time to take a look at the bearish momentum pattern this right
+96:11 here is a very useful pattern because it appears so frequently in the market the
+96:17 pattern is a simple pattern because it consists of only one Candlestick so Weir
+96:23 the pattern appears on the chart is key the direction for this pattern is bearish and the type is continuation uh
+96:32 once again this pattern can also act in some cases as a reversal pattern but most common this is a continuation
+96:39 pattern so before the pattern appears preferably we want to see a move towards the downside then we want to see at
+96:45 least three candles with relatively small bodies and this candle right here
+96:51 is the actual pattern and when this pattern confirms it indicates a continuation of the downtrend so now
+96:57 then how do we identify the bearish momentum pattern well what we're looking out for here is that we're looking out
+97:03 for a strong bearish candle and specifically we want the body of this
+97:08 candle to be at least twice the size of the previous candles I'm using three
+97:15 candles here as a rule of thumb but it's even better if the body of the bearish candle is more than twice the size than
+97:23 maybe the prev previous four candles or even the previous you know five candles
+97:28 the more candles the better and the more candles the stronger the bearish momentum is we also preferably want to
+97:35 see the real body of the red candle be perhaps you know three times as large or even four times as large as the previous
+97:43 candles so now let's take a look at the bearish momentum trading strategy and as
+97:48 always the very first thing we need to do is that we need to identify the pattern and in this case the bearish
+97:55 momentum pattern can be found right here as you guys can see on this red candle
+97:60 we have a very long real body and the body is definitely more than twice the
+98:05 size compared to all of these previous candles and remember that I said that this is most often a continuation
+98:12 pattern so before the pattern preferably we want to see a downtrend but in this case you can actually see that the price
+98:19 were in a trading range before the pattern appears and this is also
+98:24 completely fine you can actually trade the bearish momentum candle both as continuations but also reversals but now
+98:32 what about the entry point the stop- loss and Target level well the most straightforward entry point is where the
+98:40 momentum candle closes so enter right here as for your stop- loss we have a
+98:46 few different options here one stop- loss is to place the stop uh just above
+98:52 the highest point of the moment momentum candle but what we also can do is that we can look at previous Market structure
+98:58 so in this case remember that we had a trading range so we found some sort of resistance resistance resistance
+99:04 resistance so what we can do here is that we can actually draw a resistance Zone and one option is to actually place
+99:11 the stop loss all the way above the resistance but as you can see when we have the stop loss all the way up there
+99:18 the stop will be very very wide so yet another option here is to actually
+99:24 Define the low of the range so we can Define the sort of support uh area right
+99:30 here so if you prefer a tighter stop you can set the stop loss just above the previous support because a common
+99:36 principle in trading is that when we break previous support many times it will flip to become resistance in the
+99:44 future so if we use this stop placement we can actually allow for the price to come up and test this previous support
+99:52 as as resistance and we are still within a winning trade as for your profit
+99:58 Target you can either as always you can either use a risk reward ratio so you take this measurement and you measure
+100:05 using a risk reward ratio of two your target would be right around here right
+100:10 but when we have trading ranges we can actually also measure the the range so
+100:16 from high to low of the range and then we take this measurement and measure here from the breakout so we take the
+100:22 same length and our Target would be right around here all right guys so now it's finally time to take a look at the
+100:29 bull flag pattern and this right here is one of the best uh Candlestick patterns
+100:35 out there uh you may wonder why well this pattern appears super frequently in
+100:40 the market it's a reliable pattern and if you understand it it's also relatively simple to trade but first of
+100:48 all this right here is a complex pattern because it consists of multiple candlesticks the direction here as you
+100:55 can hear on the name is bullish and the type here is continuation so before the
+101:00 pattern appears we need to see an uptrend then the actual pattern appears and the goal of this pattern is to
+101:06 continue the price towards the upside to identify the bull flag pattern what we're looking out for the first candle
+101:12 here is a green candle this candle can be uh you know either strong or medium
+101:18 size it doesn't matter too much and we can have Wicks uh both an upper week and
+101:24 a lower week the next part of the pattern is that we want to see multiple small candles that goes in the opposite
+101:32 direction so for the bull flag we want to see multiple red candles preferably
+101:37 but it can also be a mix here between red and green candles the most important part is that the overall direction of
+101:44 these small candles should be either down or it can almost go sideways as
+101:49 well these candles can have both upper and lower Wicks but the important part here is that we wanted the candles to
+101:56 have relatively small real bodies the last candle of this pattern is a green candle and we want this green candle to
+102:03 be at least medium siiz preferably we want to see a strong green candle but
+102:09 what we are looking out for here is that we want we want the green candle to close above the opening of the last
+102:18 candle in the pullback so you can see the last candle open right here so we want the green candle to close above
+102:25 this point and in this case you can see that the green candle clearly closed above that point after this the pattern
+102:31 is confirmed and it indicates continuation to the upside so now let's take a look at the bull flag training
+102:38 strategy and as always the first thing we need to do is to identify the pattern so feel free to pause the video and try
+102:44 to do this on your own did you find any flag well in my opinion the most obvious
+102:50 flag is this moment right here here you can see that before the pattern we had a
+102:55 clear uptrend then we saw 1 2 3 and four
+103:01 small candles that went in the opposite direction of the trend and this right
+103:06 here was actually far from a perfect bull flag but it's important to understand that when you are trading in
+103:11 real markets you will very seldom find these sort of textbook perfect patterns
+103:17 more often than not the patterns will not be perfect and we as Traders need to be able to trade regardless and you may
+103:25 wonder why is this pattern not perfect well in my opinion the real body of this
+103:30 candle right here is a bit too large preferably we want this candle uh at
+103:36 least the real body of the candle to be smaller but this is still good enough
+103:41 after the four candles you can see that we do see a green candle finally emerging and what you also can notice is
+103:47 that this green candle closes above this line right here remember this line is
+103:53 Crea from the opening of the last Red candle and it is when this candle closes
+103:59 the bull flag is confirmed so how do we enter how do we place our stop- loss and how do we take targets well the most
+104:06 common entry point for the bull flag is to Simply enter at the candle close of
+104:11 the green candle some Traders also wait for a confirmation candle so they wait to enter all the way up here but many
+104:18 times it's enough to enter at the candle close of the green candle as for your stop- loss the stop- loss is usually set
+104:25 below the lowest point of the flag so right here we have the lowest point of the flag so we set our stop loss below
+104:32 that point we leave some wiggle room and when it comes to the Target level here we actually have multiple options one
+104:39 target option is to actually take profits already at this point which is the high of the uptrend in this uptrend
+104:45 you can see we have a high right here we have a high we printed another high and a common method is to take either
+104:51 partial profits meaning that you offload some of your position at this point or
+104:56 that you take full profit at this level another Target method is to use something called a measured move
+105:02 objective and what you do here is that you measure the impulsive move of the trend so you measure from low to high
+105:10 and you take that exact length and you measure from the low of the pattern so this would give you guys a Target around
+105:17 here and as I said some Traders use this right here as the first Target so they take some profits at this level and then
+105:24 they might take the rest of the profit all the way up here all right so now it's time to take a look at the bare
+105:30 flag pattern and the bar flag is a complex pattern because it consists of more than one Candlestick the direction
+105:37 here is bearish and the type is continuation so before the pattern
+105:42 appears we want to see a downtrend then we see the actual pattern and the goal here is to continue the price towards
+105:48 the downside to identify the bar flag the first Candlestick we're looking out for is a red candle uh preferably we
+105:55 want to see either a strong red candle or a medium siiz red candle it can have
+106:01 an upper Wick in this case it doesn't it can have a lower Wick the next part here of the pattern is that we want to
+106:06 identify multiple candles three or more that goes in the opposite direction of
+106:12 the actual Trend these candles can be either green or red and they can also be dogee candles like we're seeing right
+106:20 here this right here is a dogee this right here is a dogee but the important part here is that we want to see small
+106:26 real bodies of the candles and we want the movement to be in the opposite direction the last candle of the pattern
+106:33 is a relatively strong red candle and the general rule here is that we want the red candle to close below the
+106:40 opening of the last candle right here but you can see that uh and this is very important in this particular case you
+106:47 can see that if the red candle closes maybe around here you can see that the
+106:52 real body of the the red candle uh would be very small and this is something we we don't want to see we want the red
+106:59 candle to at least have a medium siiz real body so now let's take a look at
+107:05 how to actually trade the bare flag as always we will take a look at the entry level the stop- loss and the target but
+107:11 the first thing we need to do is of course to find the pattern and here on
+107:16 the chart we can see that we have a very clear downtrend we are printing both consecutive lower highs and we're also
+107:24 printing consecutive lower lows and here the most clear bare flag is this
+107:30 movement right here as you can see before the pattern appeared we had a strong movement towards the downside
+107:35 then we saw one two and three candles that went in the opposite direction once
+107:41 again this candle this green candle right here preferably we want the real
+107:46 body of this candle to be a little bit smaller but it's important to remember that markets are very seldom perfect so
+107:53 this pattern right here is at least in my opinion good enough what we can also see here is that the last candle of the
+107:59 pattern is a strong red candle that is a good sign and we can also see that the red candle clearly closes below the
+108:07 opening of the last green candle as for your entry point the most common way to enter is to enter at the candle close of
+108:15 the last Red candle for your stop- loss you usually want to place it above the
+108:20 highest point of the pattern so this right here is the highest point of the pattern and you want to place your stop
+108:26 loss uh just above that point when it comes to Target levels we have multiple options one way to set your target is to
+108:33 actually set it already at this point right here but you can see in this case when we enter right here you can see
+108:40 that the distance to the profit is very very small so in this case it might not
+108:46 make sense to use this profit Target instead you can use something called the
+108:51 100% measure move so you measure from the swing High to swing low before the
+108:57 pattern then you take this exact measurement you copy the length and perhaps your profit Target would be
+109:03 around this point so what's important here is that the length of this move and
+109:08 the length to your target should be the same size all right so now it's time to
+109:13 take a look at the bullish runaway Gap pattern and this right here is a very
+109:19 powerful pattern so make sure to really pay attention when it comes comes to the complexity for this pattern it's
+109:25 actually pretty hard to categorize but I'm calling this a simple pattern Because the actual pattern itself
+109:32 doesn't really consist of candlesticks but rather it consists of a gap however
+109:38 the direction for this pattern is bullish and the type here is continuation so before the pattern
+109:44 appears we want to see an uptrend then we identify the actual pattern and the
+109:50 goal of this pattern is to continue to push the price towards the upside all right so identifying this pattern is
+109:56 actually pretty simple all we need to look out for here is a move towards the upside and then we want to see a gap you
+110:03 can see this right here the space in between the highest point of this candle
+110:09 and the lowest point of this candle is considered a gap and this type of Gap
+110:14 where we have nothing in between the candles you can see not even the Wicks are touching is called a true Gap so
+110:23 what we're looking out for when it comes to the runway Gap here is that we want to see a true Gap so for example we
+110:29 don't want it to look like this let's say that this right here is the first candle and this right here is the second
+110:35 candle you can see that in this case we have a gap here between the real bodies of the candles so this right here is one
+110:42 type of Gap but what we're looking out for here is that we want not even the Wicks to touch and this pattern is
+110:49 confirmed already when this candle open opens so as you guys know for most
+110:55 Candlestick patterns the patterns will confirm at a candle close but for the bullish runaway Gap the pattern confirms
+111:03 at the open after the Gap and that is very important to have in mind so now let's take a look at the bullish runaway
+111:10 Gap trading strategy and the first thing we need to do here is of course to identify the pattern and on this chart
+111:18 the only real runaway Gap that can be found is right here you can see if you
+111:24 look closely on this chart you can see that we have multiple of these other gaps you can see for example right here
+111:30 we have a gap between the real bodies of the candles and for example right here
+111:35 as well and right here you can see that these other types of gaps when we have a gap between the real bodies is pretty
+111:42 common but to find a gap where not even the Wicks are touching is a more rare signal another thing that is important
+111:49 to notice here is that before the runaway Gap we need to see an uptrend and in this case we indeed saw an
+111:54 uptrend before the Gap then the Gap appeared and remember the the pattern
+111:60 confirms when this Candlestick opens so how do we trade this pattern well the
+112:05 most common entry point is to enter here at the open after the Gap as for your
+112:10 stop- loss you usually want to place the stop loss here below the lowest point of
+112:15 the Gap so this black line is the lowest point of the Gap and a common way to set your stop loss is to place it below this
+112:22 point uh why do we do this well it's not super uncommon for the price to actually
+112:27 pull back and test the low of the Gap this right here is what we call a gap
+112:33 fill and when we set the stop loss below this point we can actually allow for a gap fill and still not get stopped out
+112:40 and as for your Target you can use a simple risk W ratio so you can measure this movement right here you can take
+112:47 the measurement using a 2: one would give a Target around there using a 3:
+112:52 one would give a Target around there so now let's switch to attention here and take a look at the bearish runaway Gap
+112:59 we can consider this pattern a simple pattern because it consists basically of zero candlesticks it depends on you know
+113:07 how you define it but I Define this as a simple pattern the direction here is bearish and the type is continuation so
+113:14 to identify the pattern we need to first see a downtrend what we then want to
+113:20 identify is that we want to identify a true Gap so remember a true Gap is when
+113:27 we have space in between two candles where not even the Wicks are touching
+113:33 this pattern confirms already at the open of the Candlestick after the Gap so
+113:39 this pattern is confirmed already at this point and it indicates a continuation to the downside so now then
+113:47 how do we trade The bearish Runaway Gap well the first thing we need to do is that we need to identify the Gap and if
+113:54 you want to you can try to do this yourself and pause the video right now
+113:59 well guys did you find any Gap um in my opinion the most obvious Gap can be found right here you can see we have
+114:05 some complete space in between these two candles right so here we have a bearish
+114:11 runaway Gap you could also maybe argue that we have a tiny tiny Gap right here
+114:18 but preferably when we see these runaway gaps we don't really want to see very
+114:23 small gaps like right here we definitely prefer to see larger gaps like in this
+114:29 case as for your entry point the most common way to enter is to enter already at the open of the first candle after
+114:37 the gap for the stop loss we usually place the stop loss just slightly above
+114:43 the highest point of the Gap so the highest point of the Gap is right there and we place our stop loss just above
+114:50 this point and we also leave some wiggle room so if the price goes up to retest
+114:56 the Gap we still have some good chances here to not get stopped out and still be
+115:01 within a winning trade for your Target you can use a risk reward ratio so you can measure from the stop loss to the
+115:09 entry point you take this measurement and a 2:1 Target would give us a Target
+115:14 down here while a 3:1 would give us a a Target all the way down here all right
+115:20 guys so now it's time to switch the T and take a look at a very important
+115:26 family of candlesticks and I'm talking about dogee and spinning top candles so
+115:33 now let's spend a little bit of time talking about what these candles are and why they are so important so first of
+115:40 all dogee and spinning toop candles are part of a specific group that we call
+115:46 indecision candles and indecision candles indicate uncertainty in the
+115:52 market and they can signal potential shifts in the sentiment and we will talk
+115:57 more about that very soon and what's common about in decision candles is that these candles typically have small real
+116:05 bodies and long Wicks and this reflects that neither the Bulls or the bars are
+116:13 in full control and these type of candles can be useful in many different ways they can be used to identify
+116:20 potential reversals and they can also be used to provide warning signals so for
+116:25 example if you are in a trade whether you are trading long or short these dogey and spinning toop candles can give
+116:32 us warning signs that it might be time to actually exit the trade and so on and
+116:37 so on so now let's dive a little bit deeper into doy candles and as you can
+116:42 see here on the screen we have many different types of dogies they all have
+116:48 different and pretty funny names uh but the most important part about the the DOI candle is that if you take a look at
+116:55 the body of all the dois here you can see that the body is you know pretty
+116:60 much only a line which means that the candles open uh during the candle it
+117:06 moves up and down but the candle closes pretty much at the exact same level
+117:13 where it opened however it is okay for ad do candle to have a very very slight
+117:18 real body so it might look something like this but we do want to see the real body either being a complete line or
+117:25 have a very very small real body and now let's talk a little bit about the different types of dois because
+117:31 depending on where the real body is located the doy candles can actually be
+117:37 either bullish or bearish so for the first candle the candle right here this is called a classic dogee and this is
+117:44 where the price you know during the candle moves up and down but it go goes down here and closes pretty much in the
+117:51 middle of the candle so the classic dogee indicates indecision or in other
+117:56 words uncertainty in the market as for the next candle the longle dogee we can
+118:02 see that the real body here has shifted a slight bit up uh you can also have a
+118:08 long leg dogee where you have the body of the candle down here for example but
+118:13 what's important to learn here is that the higher up the body is the more
+118:18 bullish the candle will become and the lower the body the more bearish the doe candle
+118:27 will become so a longleg doe can be either more bearish or more bullish
+118:32 depending on where you find the body the next candle is called the dragonfly do
+118:39 and you can see that this is a case where the real body has been pushed all
+118:44 the way to the highest point of the candle so let's imagine how the price moved within this candle you can see
+118:51 that the price opened all the way up here during the candle the bars managed
+118:57 to push the price pretty far down but before the close of the candle the Bulls
+119:03 took control once again and actually managed to push the price all the way up to the top so this makes it so that the
+119:10 dragonfly dogee is actually considered a bullish candle however as with all
+119:16 patterns it it's important where the candle actually appears so this pattern
+119:21 if it comes off after an uptrend it doesn't really signal too much but if
+119:26 you find a dragonfly dogee after a downtrend in this case it can actually
+119:32 act as a reversal candle pretty similar to the hammer and as you know about the
+119:37 hammer it indicates a reversal to the upside the next dogee candle the gravestone dogee is pretty much the
+119:45 opposite of the dragonfly you can see in this case it open all the way down here the Bulls managed to push the price up
+119:52 but for the close of the candle the bars took full control once again and managed
+119:57 to push the price down to the opening price so this right here is a bearish reversal pattern especially if it comes
+120:04 after an uptrend the last do candle is a very weird one it's uh you can't see it
+120:09 right now let me actually move my camera so you can see the name the last candle here is called the four price DOI and
+120:17 this one is not too important to learn because it's very rare it's very very rare to find this four price dogee in
+120:24 the markets but this pattern is basically when the price opens and close at the same level and during the candle
+120:31 it doesn't really move at all so this is one of these candles that definitely signal uncertainty um and often when you
+120:38 see a four price dogee um they often indicate that you know this is something
+120:43 we actually don't want to trade all right so now let's take a look at how we can trade using the dogee candle on this
+120:50 particular chart you can see that we have a downtrend because we printed consecutive lower highs and we also
+120:55 printed lower lows and you can see that after this massive bearish uh this was a
+121:02 bearish momentum candle appeared you can actually see that we saw multiple
+121:07 multiple DOI candles emerging and remember that dogee candles at least
+121:12 regular dogee candles signals uncertainty so if you are in this short
+121:17 trade or in other words if you are betting against the direction of the market and then you see these multiple do
+121:25 candles up this can actually act as a warning signal and that you should perhaps at least sell some of your
+121:32 position or at least you know proceed with caution if we take a close look at the doy candle right here you can
+121:39 actually see that we had pretty much a dragonfly DOI right so if you are in a short trade this right here is
+121:45 definitely a warning sign however it's important to notice here that this is not enough justification for a long
+121:52 position and a reversal trade it's more like a signal to proceed with caution
+121:58 and as you can see after this doy candles appeared the price didn't reverse to the upside but it also did
+122:05 not continue the downtrend after the DOI candles we actually entered a trading range all right so last but definitely
+122:13 not least let's also take a look here at the spinning top candles and the spinning top candle is very similar to
+122:19 the dogee but the difference here is that for the spinning top candle we allow for larger real bodies so you can
+122:28 see that all of these four examples are examples of spinning top candles and here compared to the doe candle we have
+122:36 larger real bodies with that said in order to have spinning top candles we
+122:41 still want the Wicks here of the candles to be larger than the real body so A
+122:47 good rule of thumb here is that you want the wick both the upper and and the lower Wick to be at least bigger than
+122:56 the real body but now you might wonder you know what about if we have a spinning top candle with a very long for
+123:03 example lower Wick and you know a extremely short upper Wick isn't it this
+123:08 right here a spinning top candle well you could consider this a spinning top
+123:14 candle but if you look closely at this pattern you will see that this pattern is actually pretty much a hammer instead
+123:21 so what we have a spinning top candle with either a very short upper or lower
+123:27 week these patterns will actually act as you know Hammer pattern or you know shooting stars or hanging mans depending
+123:35 on where the candles appear here on the chart but what does you know all of
+123:40 these candles tell us about the price well once again they give us a similar meaning as the doy candle or in other
+123:47 words they indicate indecision in the market that neither the Bulls or the bars are in control so if we see you
+123:54 know multiple doie candles appearing you know that we're talking about a pretty uncertain market and that can act as a
+124:00 signal to either Exit your trade or depending on the context it can actually act as potential reversals as well all
+124:08 right friends so this long course is actually coming to an end very very soon
+124:13 but before we wrap up here I just want to thank you all so much for watching if you guys did enjoy this course please
+124:20 don't hesitate to drop a like on the video that really helps out more than you think and I'm super super thankful
+124:27 for all the support and also of course if you have any questions or feedback
+124:33 about this course feel free to leave a comment down below you can also drop a comment down below and tell me what do
+124:40 you guys want to see in future videos here on the channel and last but definitely not least when you are ready
+124:47 to take the next step on your trading journey I highly recommend that you check out this playlist next this
+124:54 playlist contains all the educational trading courses I have made so far on the channel and more videos are coming
+125:02 very very soon so yeah guys I hope you all will have an amazing day and I hope I will see you guys in another video
+125:09 very soon but for now guys take care Chia Chow

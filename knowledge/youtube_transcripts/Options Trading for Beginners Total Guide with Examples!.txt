@@ -1,0 +1,451 @@
+00:00 would you rather be forced to spend
+00:02 $5,000 on 100 stocks just to make a 1%
+00:05 return in a single month or would you
+00:07 rather spend $200 on that same 100 stock
+00:10 that's being leveraged and receive a 50%
+00:12 return in the same month that is the
+00:15 power of trading options contracts but
+00:17 the problem that most everyone has with
+00:19 options trading is that it's really
+00:21 complicated and if you make the wrong
+00:22 mistake it's going to cost you a lot of
+00:24 money so in this video my goal is to
+00:27 give you a course on options 101 to give
+00:29 you the basics of what it's all about
+00:31 provide you some of the terminology and
+00:33 the concepts within options and then
+00:35 give you some of the examples of what it
+00:37 looks like real world and a quick
+00:39 disclaimer that options trading is meant
+00:41 for higher level investors that truly
+00:44 understand the risks and they can
+00:45 separate their emotions from the logic
+00:47 of investing and if you have a
+00:49 personality that is prone to gambling
+00:51 then please just do yourself a favor and
+00:53 just walk away now and I'm dead serious
+00:55 when I say that because my goal of this
+00:58 channel is to help educate others to
+00:60 make better decisions with their
+01:01 Investments and for those of you that
+01:03 are ready for options trading then I
+01:05 want to give you the basics to really
+01:06 help get you started the entire process
+01:08 for options will probably take about 10
+01:11 different videos or I may just set up a
+01:13 one-on-one course to give viewers more
+01:15 of a Hands-On education if you would
+01:17 just let me know your thoughts in the
+01:19 comments on which one you'd prefer now
+01:21 I'll give you an overview of how I'm
+01:23 planning to break down this video and
+01:25 I'll start by explaining in very plain
+01:27 English and some analogies what option
+01:29 contracts are then I'll explain call
+01:32 options put options and then I'll walk
+01:34 through some analogies listing out all
+01:35 the terms along the way to truly paint
+01:38 the full picture and then I'll finish
+01:39 the video by walking through an example
+01:41 on a brokerage site using all of the
+01:44 discussion points that we've already
+01:45 discussed options are Financial
+01:47 contracts they give you the right but
+01:49 not the obligation to buy or sell a
+01:52 specific quantity of an underlying asset
+01:54 at a predetermined price before a set
+01:56 date and a major asteris here a single
+01:59 option contract consists of 100 shares
+02:02 of an asset which could be individual
+02:04 stocks bonds or exchange traded funds
+02:06 remember a single contract is always
+02:09 worth 100 shares and whichever broker
+02:11 that you are using it will list out the
+02:13 totals in the process but you always
+02:15 want to keep this in mind this is
+02:16 referred to as the contract multiplier
+02:19 where each contract is always worth 100
+02:21 shares of the asset and if you're
+02:23 curious if you can trade options within
+02:25 an IRA the answer is yes but it depends
+02:27 on your IRA and of course the brokerage
+02:29 site that it's with so you'll want to do
+02:31 your own homework to find out about your
+02:33 specific situation now I'd mentioned
+02:35 that options are leveraged meaning that
+02:37 you are managing 100 stocks in the
+02:39 contract but for a fraction of the price
+02:41 of the actual cost of the stocks this
+02:44 provides you leverage in buying power
+02:46 and unlike stocks options contracts have
+02:49 an expiration date and that's why it's
+02:51 referred to as a contract to help
+02:53 illustrate this better let's say that
+02:55 you or your kid wants tickets to Taylor
+02:57 Swift where they're going for a fixed
+02:59 price today at $100 a piece and there's
+03:02 an option option to reserve your tickets
+03:05 in advance if you put down $10 today the
+03:08 concert happens to be in 30 days so the
+03:10 deal locks in your price for those 30
+03:12 days and if the ticket price goes up to
+03:14 let's say $150 well you happen to be
+03:17 locked in for $100 since you put down
+03:19 the deposit and you got a great deal but
+03:22 if the tickets go down to let's say $75
+03:24 you'd obviously choose not to buy the
+03:26 tickets at the fixed price of $100 and
+03:29 you would only lose the $10 from the
+03:31 deposit so being more direct at most
+03:34 your loss is only limited to the $10
+03:36 from your deposit but the potential
+03:38 profits or the Savings in this example
+03:40 are theoretically unlimited since there
+03:42 is no ceiling to how much the tickets
+03:45 could go up to now let's say you had
+03:47 paid the full ticket price of $100 30
+03:49 days prior instead of putting down the
+03:51 deposit your upside is also
+03:53 theoretically unlimited but what if the
+03:56 concert was cancelled 5 days out then
+03:58 you would lose your full $100 that you
+04:00 paid for the ticket and that's a heck of
+04:02 a lot more to lose than just the $10
+04:04 from a deposit in a nutshell that is how
+04:07 options contracts work now I'll begin to
+04:09 map this out using the terminology that
+04:11 investors use in the actual process and
+04:14 keep in mind that I am only scratching
+04:16 the surface because this is only options
+04:18 101 now there are two main types of buy
+04:21 option contracts and they're referred to
+04:23 as calls and puts where the term call
+04:26 means that you want the option to
+04:27 purchase the asset for an agreed upon
+04:29 price in the contract at any time within
+04:32 the expiration date and that agreed upon
+04:34 price in the contract is called the
+04:36 strike price let's show this visually so
+04:38 that it makes a little bit more sense
+04:40 there's a stock whose price is $100
+04:42 today but in one month I believe that
+04:44 stock is going up to $111 because I
+04:47 think it will go up to $110 I want to
+04:49 buy an options contract below $110 in
+04:53 The Brokerage site that's offering the
+04:54 options contracts they'll have a wide
+04:56 array of contract strike prices and
+04:58 that's the price we are putting a
+04:60 deposit down for where the strike price
+05:02 is more expensive when it's below $100
+05:05 and it gets less expensive when we move
+05:07 above $1100 this is because the
+05:10 likelihood of a stock going extremely
+05:12 high in a month becomes less likely and
+05:14 the contracts become cheaper I'm going
+05:16 to buy the strike price of $15 at a
+05:19 contract price of $1 and keep in mind
+05:21 that there's a contract multiplier which
+05:23 makes it 100 shares so the contract
+05:26 premium is now $100 and when we graph
+05:29 this out over the3 days the stock price
+05:31 climbs then it dips down at day 10 and
+05:34 then it climbs up again at day 25 to
+05:36 about
+05:37 $107 and the horizontal black line is my
+05:40 strike price that I purchased in the
+05:42 call contract the contract expires in 5
+05:44 more days and everything above the
+05:46 strike Price Line represents potential
+05:48 profits but we do need to account for
+05:50 that $100 that we paid for the premium
+05:52 and the dotted red line is our break
+05:55 even price at
+05:56 $16 where everything over that happens
+05:59 to be true Prof profit I'm not sure what
+06:01 the stock will do in 5 days so I really
+06:03 have just two choices that I can make
+06:05 right now my first choice is I can
+06:07 choose to exercise my call option which
+06:09 means I'm choosing to buy the 100 stocks
+06:12 right now for $15 each for a total of
+06:16 $10,500 which is a lot of capital that I
+06:19 would need right there on the spot to
+06:20 buy them and the second choice is to
+06:22 sell my call option contract to the
+06:23 market for $107 since I don't really
+06:26 want to put down
+06:27 $10,500 I select the second choice I
+06:30 bring in $200 from selling my contract
+06:32 so when we take into account my $100
+06:34 premium that I paid for the contract
+06:36 subtract it from the $200 profit I'm
+06:38 left with a $100 total profit that would
+06:41 make for a 100% return in less than 30
+06:44 days now please keep in mind that I am
+06:47 oversimplifying this to really help
+06:48 paint the picture and overall this makes
+06:50 for a great contrast between owning
+06:53 stock and buying call options if we own
+06:55 the 100 stocks and the price went from
+06:57 $100 to $17 the potential profit if we
+07:01 sold the stock is a 7% return but that's
+07:04 a lot lower than the 100% return from
+07:07 the call option and that's why call
+07:09 option trading can be extremely
+07:11 lucrative if you understand the risks
+07:14 and you know how to manage the contracts
+07:16 now what if we didn't take any action
+07:18 and we let the contract go the full 30
+07:19 days and the stock drops down to $105
+07:23 well you can see that at $15 it's below
+07:26 our break even of $106 that takes into
+07:28 account the premium that we paid so in
+07:30 this instance I would not exercise the
+07:33 contract meaning I would not buy out the
+07:35 100 shares at $105 each and I also would
+07:39 not choose to sell my call option either
+07:42 because it isn't worth anything in this
+07:44 scenario I'd let the contract expire
+07:46 worthless and I would choose to Forfeit
+07:48 my $100 premium and just call it a day
+07:52 this happens to be a call option that I
+07:54 missed the mark on and in the end I lost
+07:56 some money now if you choose to invest
+07:58 in options there are some broker es that
+08:00 offer you some benefits that you may not
+08:02 even realize for instance I want to
+08:04 point out today's sponsor public.com
+08:06 offering a first of its- kind rebate
+08:08 model where you can receive between a 6C
+08:11 and 18c rebate per contract traded
+08:14 depending on your prior month's trading
+08:15 volume there are also no commissions or
+08:17 per contract fees when trading options
+08:20 on public for frequent Traders this can
+08:22 amount to hundreds of dollars in savings
+08:24 each month something else I also
+08:26 appreciate about public is that they
+08:28 provide a resource center with a library
+08:30 of educational videos explaining
+08:32 different strategies and the
+08:33 fundamentals of options and you'll get a
+08:35 chance to see their site in action when
+08:37 I walk through some examples later on
+08:39 now let's discuss some Trader lingo
+08:41 associated with the call option trading
+08:43 in looking at our example anything above
+08:45 our strike price in green is called in
+08:48 the money and anything below the strike
+08:50 price in red is called out of the money
+08:52 when you're in the money you can make a
+08:54 profit or you can buy the asset at a
+08:56 discount at the strike price and when
+08:58 you're out of the money you're you're
+08:60 not going to want to exercise the call
+09:01 option because the strike price is
+09:03 higher than the actual stock price and
+09:05 when the stock price is close to the
+09:08 strike price then it's called at the
+09:10 money I also call this Purgatory because
+09:12 well it's pretty dead and it's not
+09:14 really going to go anywhere when buying
+09:16 a call option you are a bull because you
+09:19 expect the stock price to go up and this
+09:21 type of contract is purchased when you
+09:23 expect prices to rise over time but
+09:26 let's say that you're bearish and you
+09:28 expect stock prices to stay the same or
+09:30 go down this is when you may want to buy
+09:32 a put option contract this works exactly
+09:35 like the call option but more similar to
+09:37 the upside down in stranger things
+09:39 because everything is reversed buying a
+09:42 put option gives us the right but not
+09:44 the obligation to sell 100 shares at the
+09:47 strike price and even though you are
+09:49 selling the stock you technically do not
+09:51 need to own the physical stock you
+09:54 simply own a contract giving you the
+09:56 right to sell the leverage stock at the
+09:58 strike price like I had said it's truly
+10:01 the upside down version of buying a call
+10:03 option with buying the put option we
+10:06 have a listing of strike prices and
+10:08 their contract price or premium same
+10:10 scenario as before when we have a stock
+10:12 at $100 but I think it will go down to
+10:15 $90 and I buy that put option contract
+10:17 at 75 or a premium of $75 because of the
+10:22 contract multiplier being for 100 shares
+10:24 when we look at this chart we have our
+10:26 Flatline of our strike price of $90 but
+10:29 our Break Even dotted line is at $89.25
+10:33 due to our. 75 cents a share premium
+10:35 that we had paid the stock price has
+10:38 gone up and then way down to $85 at 15
+10:41 days in remember we can exercise our
+10:44 contract to sell the 100 shares at any
+10:46 time during that one-month window of
+10:48 this particular contract quick quiz can
+10:51 you remember what that area in the red
+10:52 is called now I hope that you're were
+10:54 able to guess it right as out of the
+10:56 money which means this green section
+10:58 below the strike price is considered in
+11:01 the money and because I don't want to be
+11:02 too greedy I choose to exercise my right
+11:04 to sell the put contract 15 days in
+11:07 where my strike price of $90 minus the
+11:10 market price of $85 leaves me with a
+11:12 profit of $500 because it happens to be
+11:15 for $100 shares and then of course we
+11:18 need to remove our premium of $75 to
+11:21 give us a total profit of
+11:23 $425 in a bearish market it's pretty
+11:26 obvious that buying put contracts can
+11:28 generate a lot of money even though the
+11:30 market is in Decline and this greatly
+11:32 reduces a person's liabilities by buying
+11:35 put options versus actually owning the
+11:37 stock because the most that you could
+11:39 possibly lose with buying a put option
+11:41 is the premium itself whereas owning the
+11:44 stock or the asset it carries the risk
+11:47 of going all the way to zero and losing
+11:49 it all so far I've spoken to buying a
+11:52 call option and also buying a put option
+11:54 now there is another layer altogether
+11:56 where a person can sell a call option or
+11:59 sell a put option but those carry a lot
+12:01 of risk with them and I won't get too in
+12:03 depth but here's my quick cheat sheet
+12:06 for call options when buying you happen
+12:08 to be the bull but in selling you are
+12:10 the bear buying you happen to pay
+12:12 upfront and selling you receive a
+12:14 premium upfront in selling the max
+12:17 profit is unlimited but in buying the
+12:20 max profit is maxed out at the premium
+12:22 that was received and here's The
+12:24 Clincher where the max loss for buying a
+12:26 call option is limited to the premium
+12:28 that was paid but in selling call it is
+12:30 potentially unlimited if the stock price
+12:33 goes up and well you happen to be just
+12:34 missing out on that goodness and I'll
+12:36 have that same type of cheat sheet up on
+12:38 the screen now for the difference
+12:40 between buying a put option versus
+12:42 selling a put option and in selling a
+12:44 put option you carry a lot of risk
+12:47 because you are obligated to buy the 100
+12:49 shares if the buyer exercises the
+12:51 contract and your max loss is unlimited
+12:54 and this is where a lot of people can
+12:56 get themselves into trouble if they
+12:58 don't know what they're doing hey let's
+12:60 review what we've discussed to this
+13:01 point options contracts are different
+13:03 from owning an asset because they have
+13:05 an expiration date and when we buy
+13:07 options contracts we select a strike
+13:10 price for where we expect the asset
+13:12 price to go to at some specified date
+13:14 listed in the contract and buying
+13:17 options have a contract multiplier
+13:19 meaning that each contract is for 100
+13:21 shares and it's considered to be
+13:23 leveraged meaning you have control over
+13:26 100 shares at a fraction of what the
+13:28 actual stock prices worth the total
+13:31 price paid for a contract is referred to
+13:33 as the premium with buying a call option
+13:36 contract we are bulls and we expect the
+13:38 stock price to go up and with buying a
+13:41 put contract we happen to be bears and
+13:44 we expect the stock price to be going
+13:46 down when buying a call option and
+13:48 remember this is when we are bulls when
+13:50 the stock is above the strike price we
+13:53 are in the money and when the stock
+13:55 price is below the strike price we are
+13:57 out of the money and when the stock is
+13:59 right around the strike price well we
+14:01 happen to be in purgatory or at the
+14:03 money so far we've covered the barebone
+14:06 basics of options trading 101 now let's
+14:09 take a look at how options look like as
+14:11 a demonstration on public.com I'm a big
+14:13 fan of the interface and you'll see why
+14:15 so I'm choosing options on the side and
+14:18 then this is the landing page on the
+14:20 screen there are a lot of equities to
+14:22 choose from but for demo purposes I'm
+14:25 selecting my options button to look up
+14:27 the stock of Tesla and like I said I'm
+14:29 just picking one as a demonstration and
+14:31 I am verifying that I have the buttons
+14:33 selected for buy and call now I want to
+14:36 select expiration to give me a contract
+14:38 expiration date and then I move over to
+14:41 the drop- down and I'm going to select
+14:43 90 days out and when I make that choice
+14:46 it shows the current stock price right
+14:47 there in the Middle with the green line
+14:49 section and in the upper left corner it
+14:51 lists out the strike prices these are
+14:53 all the different strike price contracts
+14:56 for future stock prices so for the
+14:58 strike price of $400
+14:60 it lists an asking price on the far
+15:02 right side at
+15:04 $29.5 and moving over a little further
+15:06 the break even at this strike price and
+15:08 the asking price is
+15:16 $429524 to break even and even more to
+15:19 move into the money so let's click on
+15:21 the plus symbol right next to the asking
+15:23 price of
+15:24 $29.5 and as you can see it brings up
+15:27 the breakdown which is clean and easy
+15:29 read I have a limit order and it is
+15:32 constantly fluctuating which you can see
+15:34 I like to pick a price between bid and
+15:36 ask but for Simplicity I'll just keep it
+15:38 at the ask price it lists the quantity
+15:41 of the contract at one which represents
+15:44 100 shares and that's why the estimate
+15:46 order is at
+15:48 $2,920 down below that it has a graph
+15:50 where it lists the break even prices and
+15:53 my Max loss based on the premium price
+15:56 and I can move the line across to see
+15:58 visually what it look looks like when
+15:59 the stock price goes up and the
+16:01 potential profit at a specific stock
+16:03 price also moves with it from here I
+16:05 would submit the order and I could
+16:07 review the details but since this is
+16:09 just a demonstration I think that gives
+16:11 you the overall gist of what it looks
+16:12 like public has a seamlessly designed
+16:15 interface and when you sign up using my
+16:17 link you can automatically earn a 6 Cent
+16:19 rebate per contract traded and based on
+16:22 your monthly trading volume you can earn
+16:24 even more check out public public.com
+16:27 BWB or by clicking on the link down in
+16:30 the video description I have now given
+16:32 you a very highle review of options 101
+16:35 where I covered the most common terms
+16:37 and the contracts associated with those
+16:39 options like I mentioned earlier if you
+16:41 want me to make several more in-depth
+16:43 videos on the strategies and greater
+16:44 details just let me know in the comments
+16:47 or if you want me to create a one-on-one
+16:49 course well I can look at doing that too
+16:51 overall I hope that you feel a little
+16:53 bit more educated on options trading and
+16:55 thanks so much for watching

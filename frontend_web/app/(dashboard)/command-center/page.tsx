@@ -1,21 +1,24 @@
 "use client";
 
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useCallback, useEffect, useRef, useState } from "react";
 import {
   Activity,
-  BookOpen,
-  LineChart,
+  Brain,
   Loader2,
-  Play,
+  MessageSquare,
   RefreshCw,
   Send,
   ShieldAlert,
   Square,
+  Sparkles,
+  TrendingDown,
   TrendingUp,
-  TrendingDown
+  Play
 } from "lucide-react";
 
+import { useAccounts } from "../../../hooks/useAccounts";
+import { useTrades } from "../../../hooks/useTrades";
 import { useToast } from "../../../components/ToastProvider";
 import {
   getCommandActivity,
@@ -23,10 +26,23 @@ import {
   patchUiPreferences,
   sendCommandChat,
   sendQuickAction,
-  type CommandStatus
+  type CommandStatus,
+  type ActivityItem
 } from "../../../services/commandCenter";
-import { useTrades } from "../../../hooks/useTrades";
-import { useAccounts } from "../../../hooks/useAccounts";
+
+type ChatMessage = {
+  role: "user" | "assistant";
+  text: string;
+};
+
+const QUICK_PROMPTS = [
+  "Start studying the knowledge folder",
+  "Backtest the best strategy",
+  "Start demo trading on EURUSD and XAUUSD",
+  "Why did you open this trade?",
+  "What did you learn today?",
+  "What is your best strategy?"
+];
 
 const SYMBOL_OPTIONS = ["XAUUSD", "EURUSD", "GBPUSD", "USDJPY", "US30", "NAS100"];
 
@@ -35,22 +51,54 @@ function wsStatusUrl() {
   return `${base.replace(/\/$/, "")}/api/ws/status`;
 }
 
+function formatMoney(value: number | null | undefined) {
+  if (value === null || value === undefined || Number.isNaN(value)) return "—";
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: "USD",
+    maximumFractionDigits: 2
+  }).format(value);
+}
+
+function formatNumber(value: number | null | undefined, digits = 2) {
+  if (value === null || value === undefined || Number.isNaN(value)) return "—";
+  return Number(value).toLocaleString(undefined, {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits
+  });
+}
+
+function modeLabel(mode?: string | null) {
+  if (!mode) return "Idle";
+  return mode
+    .replace(/_/g, " ")
+    .split(" ")
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}
+
 export default function CommandCenterPage() {
   const qc = useQueryClient();
   const toast = useToast();
-  const [input, setInput] = useState("");
-  const [messages, setMessages] = useState<{ role: "user" | "assistant"; text: string }[]>([]);
   const wsRef = useRef<WebSocket | null>(null);
+  const [chatInput, setChatInput] = useState("");
+  const [messages, setMessages] = useState<ChatMessage[]>([
+    {
+      role: "assistant",
+      text: "I am ready. Ask me to study, backtest, demo trade, or live trade."
+    }
+  ]);
 
   const statusQuery = useQuery({
     queryKey: ["command-center", "status"],
     queryFn: getCommandStatus,
-    refetchInterval: 20_000
+    refetchInterval: 15_000
   });
 
   const activityQuery = useQuery({
     queryKey: ["command-center", "activity"],
-    queryFn: () => getCommandActivity(50)
+    queryFn: () => getCommandActivity(50),
+    refetchInterval: 20_000
   });
 
   const tradesQuery = useTrades();
@@ -64,411 +112,419 @@ export default function CommandCenterPage() {
   );
 
   useEffect(() => {
-    const url = wsStatusUrl();
-    const ws = new WebSocket(url);
+    const ws = new WebSocket(wsStatusUrl());
     wsRef.current = ws;
     ws.onmessage = (ev) => {
       try {
         const msg = JSON.parse(ev.data as string);
-        if (msg?.type === "command_status" && msg.data) {
+        if (msg?.data && (msg.type === "command_status" || msg.type === "workflow_progress")) {
           applyStatus(msg.data as CommandStatus);
+          qc.invalidateQueries({ queryKey: ["command-center", "activity"] });
         }
       } catch {
-        /* ignore */
+        // ignore parse errors
       }
     };
     ws.onerror = () => {
-      /* silent */
+      // silent retry handled by reconnect on next render refresh
     };
     return () => {
       ws.close();
       wsRef.current = null;
     };
-  }, [applyStatus]);
+  }, [applyStatus, qc]);
+
+  const status = statusQuery.data;
+  const activity = activityQuery.data ?? [];
+  const trades = tradesQuery.data ?? [];
+  const account = accountsQuery.data?.[0];
+
+  const openTrades = useMemo(() => trades.filter((trade) => !trade.closed_at), [trades]);
+  const closedTrades = useMemo(() => trades.filter((trade) => trade.closed_at), [trades]);
+
+  const totalPnl = useMemo(
+    () => trades.reduce((sum, trade) => sum + Number(trade.pnl ?? 0), 0),
+    [trades]
+  );
+  const totalTrades = trades.length;
+  const dailyPnl = useMemo(() => {
+    const today = new Date();
+    return closedTrades.reduce((sum, trade) => {
+      const closedAt = trade.closed_at ? new Date(trade.closed_at) : null;
+      if (!closedAt) return sum;
+      const sameDay =
+        closedAt.getFullYear() === today.getFullYear() &&
+        closedAt.getMonth() === today.getMonth() &&
+        closedAt.getDate() === today.getDate();
+      return sameDay ? sum + Number(trade.pnl ?? 0) : sum;
+    }, 0);
+  }, [closedTrades]);
+
+  const mode = modeLabel(status?.operational_mode);
+  const currentStep = status?.workflow_current_task ?? status?.last_command ?? "Waiting for the next task.";
+
+  const quickAction = useMutation({
+    mutationFn: sendQuickAction,
+    onSuccess: (res) => {
+      toast.push({
+        title: res.ok ? "Action started" : "Action returned a warning",
+        description: res.message,
+        tone: res.ok ? "success" : "error"
+      });
+      qc.invalidateQueries({ queryKey: ["command-center"] });
+    },
+    onError: (err: Error) => {
+      toast.push({ title: "Action failed", description: err.message, tone: "error" });
+    }
+  });
 
   const chatMutation = useMutation({
     mutationFn: sendCommandChat,
     onSuccess: (res) => {
-      toast.push({
-        title: res.ok ? "Command executed" : "Command issue",
-        description: res.message,
-        tone: res.ok ? "success" : "error"
-      });
+      setMessages((prev) => [...prev, { role: "assistant", text: res.message }]);
       qc.invalidateQueries({ queryKey: ["command-center"] });
     },
-    onError: (e: Error) => {
-      toast.push({ title: "Request failed", description: e.message, tone: "error" });
+    onError: (err: Error) => {
+      toast.push({ title: "Chat failed", description: err.message, tone: "error" });
     }
   });
 
-  const quickMutation = useMutation({
-    mutationFn: sendQuickAction,
-    onSuccess: (res) => {
-      toast.push({
-        title: res.ok ? "Done" : "Notice",
-        description: res.message,
-        tone: res.ok ? "success" : "error"
-      });
-      qc.invalidateQueries({ queryKey: ["command-center"] });
-    },
-    onError: (e: Error) => {
-      toast.push({ title: "Request failed", description: e.message, tone: "error" });
-    }
-  });
-
-  const uiMutation = useMutation({
+  const preferencesMutation = useMutation({
     mutationFn: patchUiPreferences,
     onSuccess: (data) => {
       applyStatus(data);
-      toast.push({ title: "Preferences saved", tone: "success" });
-    },
-    onError: (e: Error) => {
-      toast.push({ title: "Save failed", description: e.message, tone: "error" });
+      qc.invalidateQueries({ queryKey: ["command-center"] });
     }
   });
 
-  const status = statusQuery.data;
-  const trades = tradesQuery.data ?? [];
-  const account = accountsQuery.data?.[0];
-
-  const sendChat = () => {
-    const text = input.trim();
-    if (!text) return;
-    setMessages((m) => [...m, { role: "user", text }]);
-    setInput("");
-    chatMutation.mutate(text, {
-      onSuccess: (res) => {
-        setMessages((m) => [...m, { role: "assistant", text: res.message }]);
-      }
-    });
+  const sendChat = (text = chatInput) => {
+    const trimmed = text.trim();
+    if (!trimmed) return;
+    setMessages((prev) => [...prev, { role: "user", text: trimmed }]);
+    setChatInput("");
+    chatMutation.mutate(trimmed);
   };
 
-  const toggleSymbol = (sym: string) => {
-    const cur = status?.selected_symbols?.length
-      ? status.selected_symbols
-      : [...SYMBOL_OPTIONS];
-    const set = new Set(cur);
-    if (set.has(sym)) set.delete(sym);
-    else set.add(sym);
-    const next = Array.from(set);
-    if (next.length === 0) {
-      toast.push({ title: "Select at least one symbol", tone: "error" });
+  const startLiveTrading = () => {
+    const confirmed = window.confirm(
+      "Live trading will use the live MT5 account and real money. Continue?"
+    );
+    if (!confirmed) return;
+    quickAction.mutate("start_live_trading");
+  };
+
+  const toggleSymbol = (symbol: string) => {
+    const current = status?.selected_symbols?.length ? status.selected_symbols : [...SYMBOL_OPTIONS];
+    const next = new Set(current);
+    if (next.has(symbol)) next.delete(symbol);
+    else next.add(symbol);
+    const selected = Array.from(next);
+    if (selected.length === 0) {
+      toast.push({ title: "Keep at least one symbol", tone: "error" });
       return;
     }
-    uiMutation.mutate({ selected_symbols: next });
+    preferencesMutation.mutate({ selected_symbols: selected });
   };
-
-  const modeChip = status?.operational_mode
-    ? status.operational_mode.replace(/_/g, " ").toUpperCase()
-    : "IDLE";
-
-  const openTrades = trades.filter((t) => !t.closed_at);
-  const closedTrades = trades.filter((t) => t.closed_at).slice(0, 10);
-
-  const totalPnL = trades.reduce((sum, t) => sum + (t.pnl ?? 0), 0);
-  const closedTradesPnL = closedTrades.reduce((sum, t) => sum + (t.pnl ?? 0), 0);
 
   return (
     <div className="mx-auto max-w-7xl space-y-8 px-4 py-8 lg:px-8">
-      {/* Header */}
-      <header className="space-y-2">
-        <p className="text-xs uppercase tracking-[0.35em] text-ink/50">Command Center</p>
-        <h1 className="font-serif text-3xl font-semibold text-ink md:text-4xl">
-          AI Trading Assistant
-        </h1>
-        <p className="max-w-3xl text-sm text-ink/70">
-          Real-time control of study cycles, backtesting, and trading execution. All progress
-          and decisions visible in real time.
-        </p>
+      <header className="space-y-4">
+        <div className="inline-flex items-center gap-2 rounded-full border border-ember/20 bg-ember/5 px-4 py-2 text-xs uppercase tracking-[0.35em] text-ember">
+          <Sparkles className="h-3.5 w-3.5" />
+          Autonomous Trading Platform
+        </div>
+        <div className="grid gap-4 lg:grid-cols-[1.35fr_0.65fr]">
+          <div className="rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-[0_24px_80px_rgba(15,23,42,0.06)]">
+            <p className="text-xs uppercase tracking-[0.35em] text-ink/45">Command Center</p>
+            <h1 className="mt-3 font-serif text-3xl font-semibold text-ink md:text-4xl">
+              Study, improve, backtest, and trade from one place.
+            </h1>
+            <p className="mt-3 max-w-3xl text-sm text-ink/70">
+              The bot works from real documents, real backtests, real trades, and real reports.
+              Every action is logged, persisted, and visible here in real time.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-ink/10 bg-night p-6 text-mist shadow-[0_24px_80px_rgba(15,23,42,0.1)]">
+            <p className="text-xs uppercase tracking-[0.35em] text-mist/50">Current Mode</p>
+            <div className="mt-3 flex items-end justify-between gap-4">
+              <div>
+                <p className="font-serif text-3xl text-mist">{mode}</p>
+                <p className="mt-1 text-sm text-mist/70">{currentStep}</p>
+              </div>
+              <div className="rounded-2xl border border-mist/15 bg-white/5 px-4 py-3 text-right">
+                <p className="text-xs uppercase tracking-[0.25em] text-mist/45">Progress</p>
+                <p className="mt-1 font-serif text-3xl text-ember">
+                  {status?.workflow_progress ?? 0}%
+                </p>
+              </div>
+            </div>
+            <div className="mt-4 grid grid-cols-2 gap-3 text-xs text-mist/75 md:grid-cols-4">
+              <MiniStat label="Docs" value={status?.knowledge_documents ?? 0} />
+              <MiniStat label="Strategies" value={status?.strategies_available ?? 0} />
+              <MiniStat label="Backtests" value={status?.backtests_completed ?? 0} />
+              <MiniStat label="Trades" value={status?.trades_executed ?? 0} />
+            </div>
+          </div>
+        </div>
       </header>
 
-      {/* Bot Status Panel */}
-      <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-        <h2 className="font-serif text-lg text-ink mb-4">Bot Status</h2>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          <StatBox
-            label="Mode"
-            value={modeChip}
-            color={
-              status?.operational_mode === "idle"
-                ? "text-ink/60"
-                : status?.operational_mode?.includes("trading")
-                ? "text-ember"
-                : "text-teal"
-            }
-          />
-          <StatBox label="Progress" value={`${status?.workflow_progress ?? 0}%`} />
-          <StatBox
-            label="Kill Switch"
-            value={status?.risk_kill_switch ? "ON" : "OFF"}
-            color={status?.risk_kill_switch ? "text-ember" : "text-ink/60"}
-          />
-          <StatBox label="Execution" value={status?.execution_mode?.toUpperCase() ?? "—"} />
-        </div>
-        {status?.workflow_current_task && (
-          <div className="mt-4 rounded-2xl border border-teal/20 bg-teal/5 p-3 text-sm text-ink">
-            <span className="font-medium">Current Task:</span> {status.workflow_current_task}
-          </div>
-        )}
+      <section className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+        <MetricCard label="Balance" value={formatMoney(status?.balance_estimate)} tone="teal" />
+        <MetricCard label="Equity" value={formatMoney(status?.equity_estimate)} tone="ink" />
+        <MetricCard label="Daily PnL" value={formatMoney(dailyPnl)} tone={dailyPnl >= 0 ? "teal" : "ember"} />
+        <MetricCard label="Total PnL" value={formatMoney(totalPnl)} tone={totalPnl >= 0 ? "teal" : "ember"} />
+        <MetricCard label="Win Rate" value={`${((status?.win_rate ?? 0) * 100).toFixed(1)}%`} tone="ink" />
+        <MetricCard label="Last Completed Task" value={status?.last_command ?? "—"} tone="ink" />
+        <MetricCard label="Current Step" value={status?.workflow_current_task ?? "—"} tone="ink" />
+        <MetricCard label="Kill Switch" value={status?.risk_kill_switch ? "ON" : "OFF"} tone={status?.risk_kill_switch ? "ember" : "teal"} />
       </section>
 
-      {/* Action Buttons */}
-      <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-        <h2 className="font-serif text-lg text-ink mb-4">Actions</h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
-          {(
-            [
-              ["Study Knowledge", () => quickMutation.mutate("start_study"), BookOpen],
-              ["Demo Trading", () => quickMutation.mutate("start_demo_trading"), Play],
-              ["Live Trading", () => quickMutation.mutate("start_live_trading"), LineChart],
-              ["Run Backtest", () => quickMutation.mutate("run_backtest"), LineChart],
-              ["Stop All", () => quickMutation.mutate("stop_all"), Square],
-              ["Refresh", () => quickMutation.mutate("refresh_status"), RefreshCw]
-            ] as const
-          ).map(([label, fn, Icon]) => (
-            <button
-              key={label}
-              type="button"
-              onClick={() => fn()}
-              disabled={quickMutation.isPending}
-              className="flex flex-col items-center justify-center gap-2 rounded-2xl border border-ink/10 bg-white py-3 px-2 text-xs font-semibold text-ink shadow-sm transition hover:border-teal/40 hover:bg-teal/5 disabled:opacity-50"
-            >
-              <Icon className="h-4 w-4 text-teal" />
-              {label}
-            </button>
-          ))}
+      <section className="rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-[0_24px_80px_rgba(15,23,42,0.06)]">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p className="text-xs uppercase tracking-[0.35em] text-ink/45">Main Actions</p>
+            <h2 className="mt-2 font-serif text-2xl text-ink">One button for each workflow</h2>
+          </div>
+          <button
+            type="button"
+            className="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white px-4 py-2 text-sm text-ink hover:bg-ink/5"
+            onClick={() => quickAction.mutate("refresh_status")}
+          >
+            <RefreshCw className="h-4 w-4" />
+            Refresh
+          </button>
         </div>
-      </section>
-
-      {/* Account Panel */}
-      {account && (
-        <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-          <h2 className="font-serif text-lg text-ink mb-4">Account Status</h2>
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            <StatBox
-              label="Balance"
-              value={`$${(account.balance ?? 0).toFixed(2)}`}
-              highlight
-            />
-            <StatBox label="Equity" value={`$${(account.equity ?? 0).toFixed(2)}`} highlight />
-            <StatBox label="Daily PnL" value={`$${closedTradesPnL.toFixed(2)}`} />
-            <StatBox label="Total PnL" value={`$${totalPnL.toFixed(2)}`} />
-          </div>
-        </section>
-      )}
-
-      {/* Open Positions */}
-      {openTrades.length > 0 && (
-        <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-          <h2 className="font-serif text-lg text-ink mb-4">Open Positions ({openTrades.length})</h2>
-          <div className="space-y-3">
-            {openTrades.map((trade) => (
-              <div
-                key={trade.id}
-                className="flex items-center justify-between rounded-2xl border border-ink/10 bg-paper/60 p-4"
-              >
-                <div className="flex-1">
-                  <p className="font-medium text-ink">
-                    {trade.symbol} {trade.side.toUpperCase()}
-                  </p>
-                  <p className="text-xs text-ink/60">
-                    Entry: {trade.entry_price?.toFixed(5)} · SL: {trade.stop_loss?.toFixed(5)} ·
-                    TP: {trade.take_profit?.toFixed(5)}
-                  </p>
-                </div>
-                <div className="text-right">
-                  <p className={`font-semibold ${(trade.pnl ?? 0) >= 0 ? "text-teal" : "text-ember"}`}>
-                    {(trade.pnl ?? 0) >= 0 ? "+" : ""}
-                    {trade.pnl?.toFixed(2)}
-                  </p>
-                  <p className="text-xs text-ink/60">{trade.lots} lots</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-      )}
-
-      {/* Skill Progress */}
-      <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-        <h2 className="font-serif text-lg text-ink mb-4">Skill Progress</h2>
-        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          <ProgressBox
-            label="Documents Studied"
-            value={status?.knowledge_documents ?? 0}
-            icon="📚"
+        <div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-5">
+          <ActionButton
+            label="Start Studying"
+            icon={<Brain className="h-4 w-4" />}
+            busy={quickAction.isPending}
+            onClick={() => quickAction.mutate("start_study")}
           />
-          <ProgressBox label="Strategies Learned" value={status?.strategies_available ?? 1} icon="🎯" />
-          <ProgressBox label="Backtests Run" value={status?.trades_executed ?? 0} icon="📊" />
-          <ProgressBox label="Win Rate" value={`${((status?.win_rate ?? 0) * 100).toFixed(1)}%`} icon="🏆" />
+          <ActionButton
+            label="Run Backtest"
+            icon={<TrendingUp className="h-4 w-4" />}
+            busy={quickAction.isPending}
+            onClick={() => quickAction.mutate("run_backtest")}
+          />
+          <ActionButton
+            label="Start Demo Trading"
+            icon={<Play className="h-4 w-4" />}
+            busy={quickAction.isPending}
+            onClick={() => quickAction.mutate("start_demo_trading")}
+          />
+          <ActionButton
+            label="Start Live Trading"
+            icon={<ShieldAlert className="h-4 w-4" />}
+            busy={quickAction.isPending}
+            onClick={startLiveTrading}
+          />
+          <ActionButton
+            label="Stop All"
+            icon={<Square className="h-4 w-4" />}
+            busy={quickAction.isPending}
+            onClick={() => quickAction.mutate("stop_all")}
+            danger
+          />
         </div>
       </section>
 
-      {/* Activity Log */}
-      <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-        <div className="flex items-center gap-2 mb-4">
-          <Activity className="h-5 w-5 text-teal" />
-          <h2 className="font-serif text-lg text-ink">Live Activity Log</h2>
-        </div>
-        <div className="max-h-96 overflow-y-auto">
-          <ul className="space-y-2">
+      <section className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-[0_24px_80px_rgba(15,23,42,0.06)]">
+          <div className="flex items-center gap-2">
+            <Activity className="h-5 w-5 text-teal" />
+            <div>
+              <p className="text-xs uppercase tracking-[0.35em] text-ink/45">Live Activity Timeline</p>
+              <h2 className="mt-1 font-serif text-2xl text-ink">Real workflow logs and reports</h2>
+            </div>
+          </div>
+          <div className="mt-5 space-y-3">
             {activityQuery.isLoading && (
-              <li className="text-sm text-ink/50 flex items-center gap-2">
-                <Loader2 className="h-4 w-4 animate-spin" /> Loading activity…
-              </li>
+              <div className="flex items-center gap-2 text-sm text-ink/55">
+                <Loader2 className="h-4 w-4 animate-spin" /> Loading timeline…
+              </div>
             )}
-            {activityQuery.data?.map((item) => (
-              <li
-                key={item.id}
-                className="flex items-start gap-3 border-b border-ink/5 pb-2 text-sm last:border-0"
-              >
-                <span className="text-xs uppercase tracking-widest text-ink/45 min-w-fit">
-                  {item.kind}
-                </span>
-                <div className="flex-1 min-w-0">
-                  <p className="font-medium text-ink truncate">{item.title}</p>
-                  {item.subtitle && (
-                    <p className="text-xs text-ink/60 truncate">{item.subtitle}</p>
-                  )}
-                  <p className="text-xs text-ink/40 mt-1">{item.created_at}</p>
-                </div>
-              </li>
-            ))}
-            {!activityQuery.isLoading && (activityQuery.data?.length ?? 0) === 0 && (
-              <li className="text-sm text-ink/55">No activity yet.</li>
+            {!activityQuery.isLoading && activity.length === 0 && (
+              <p className="text-sm text-ink/55">No workflow activity yet.</p>
             )}
-          </ul>
-        </div>
-      </section>
-
-      {/* Recent Closed Trades */}
-      {closedTrades.length > 0 && (
-        <section className="rounded-3xl border border-ink/10 bg-white/80 p-6">
-          <h2 className="font-serif text-lg text-ink mb-4">
-            Latest Closed Trades ({closedTrades.length})
-          </h2>
-          <div className="space-y-3">
-            {closedTrades.map((trade) => (
+            {activity.map((item: ActivityItem) => (
               <div
-                key={trade.id}
-                className="flex items-center justify-between rounded-2xl border border-ink/10 bg-paper/60 p-4"
+                key={item.id}
+                className="rounded-2xl border border-ink/10 bg-paper/60 p-4 transition hover:border-teal/30 hover:bg-teal/5"
               >
-                <div className="flex-1">
-                  <p className="font-medium text-ink">{trade.symbol}</p>
-                  <p className="text-xs text-ink/60">
-                    {trade.strategy_name ?? "—"} · Confidence: {trade.confidence ?? "—"}%
-                  </p>
-                </div>
-                <div className="text-right">
-                  <p
-                    className={`font-semibold flex items-center gap-1 ${
-                      (trade.pnl ?? 0) >= 0 ? "text-teal" : "text-ember"
-                    }`}
-                  >
-                    {(trade.pnl ?? 0) >= 0 ? (
-                      <TrendingUp className="h-4 w-4" />
-                    ) : (
-                      <TrendingDown className="h-4 w-4" />
-                    )}
-                    {(trade.pnl ?? 0) >= 0 ? "+" : ""}
-                    {trade.pnl?.toFixed(2)}
-                  </p>
-                  <p className="text-xs text-ink/60">
-                    {trade.opened_at ? new Date(trade.opened_at).toLocaleDateString() : "—"}
-                  </p>
+                <div className="flex items-start justify-between gap-4">
+                  <div>
+                    <p className="text-[11px] uppercase tracking-[0.3em] text-ink/45">{item.kind}</p>
+                    <p className="mt-1 font-medium text-ink">{item.title}</p>
+                    {item.subtitle && <p className="mt-1 text-sm text-ink/60">{item.subtitle}</p>}
+                  </div>
+                  <p className="shrink-0 text-xs text-ink/45">{new Date(item.created_at).toLocaleString()}</p>
                 </div>
               </div>
             ))}
           </div>
-        </section>
-      )}
+        </div>
 
-      {/* Settings Panel */}
-      <section className="rounded-3xl border border-ink/10 bg-night p-6 text-mist">
-        <h2 className="font-serif text-lg mb-4">Quick Settings</h2>
-        <div className="grid gap-6 md:grid-cols-2">
-          <div>
-            <label className="text-xs uppercase tracking-[0.25em] text-mist/50">Account Type</label>
-            <select
-              className="mt-2 w-full rounded-xl border border-mist/20 bg-night/50 px-3 py-2 text-sm text-mist"
-              value={status?.account_type_preference ?? "demo"}
-              onChange={(e) =>
-                uiMutation.mutate({
-                  account_type_preference: e.target.value as "demo" | "live"
-                })
-              }
-            >
-              <option value="demo">Demo</option>
-              <option value="live">Live</option>
-            </select>
+        <div className="space-y-6">
+          <div className="rounded-[2rem] border border-ink/10 bg-white/85 p-6 shadow-[0_24px_80px_rgba(15,23,42,0.06)]">
+            <div className="flex items-center gap-2">
+              <MessageSquare className="h-5 w-5 text-ember" />
+              <div>
+                <p className="text-xs uppercase tracking-[0.35em] text-ink/45">AI Chat Box</p>
+                <h2 className="mt-1 font-serif text-2xl text-ink">Talk to the bot</h2>
+              </div>
+            </div>
+            <div className="mt-4 space-y-3">
+              {messages.map((message, index) => (
+                <div
+                  key={`${message.role}-${index}`}
+                  className={`rounded-2xl px-4 py-3 text-sm leading-relaxed ${
+                    message.role === "user"
+                      ? "ml-8 bg-night text-mist"
+                      : "mr-8 border border-ink/10 bg-paper text-ink"
+                  }`}
+                >
+                  {message.text}
+                </div>
+              ))}
+            </div>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {QUICK_PROMPTS.map((prompt) => (
+                <button
+                  key={prompt}
+                  type="button"
+                  className="rounded-full border border-ink/10 bg-paper px-3 py-1.5 text-xs text-ink/70 hover:border-teal/30 hover:bg-teal/5"
+                  onClick={() => sendChat(prompt)}
+                >
+                  {prompt}
+                </button>
+              ))}
+            </div>
+            <div className="mt-4 flex gap-3">
+              <input
+                value={chatInput}
+                onChange={(event) => setChatInput(event.target.value)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") {
+                    event.preventDefault();
+                    sendChat();
+                  }
+                }}
+                placeholder="Ask the bot to study, backtest, trade, or explain a decision…"
+                className="min-w-0 flex-1 rounded-2xl border border-ink/15 bg-white px-4 py-3 text-sm outline-none ring-teal/30 focus:ring-2"
+              />
+              <button
+                type="button"
+                onClick={() => sendChat()}
+                disabled={chatMutation.isPending}
+                className="inline-flex items-center gap-2 rounded-2xl bg-night px-4 py-3 text-sm text-mist disabled:opacity-50"
+              >
+                {chatMutation.isPending ? <Loader2 className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
+                Send
+              </button>
+            </div>
           </div>
-          <div>
-            <label className="text-xs uppercase tracking-[0.25em] text-mist/50">Trading Symbols</label>
-            <div className="mt-2 flex flex-wrap gap-2">
-              {SYMBOL_OPTIONS.map((sym) => {
-                const active = status?.selected_symbols?.includes(sym) ?? false;
+
+          <div className="rounded-[2rem] border border-ink/10 bg-night p-6 text-mist shadow-[0_24px_80px_rgba(15,23,42,0.1)]">
+            <p className="text-xs uppercase tracking-[0.35em] text-mist/45">Trading Symbols</p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {SYMBOL_OPTIONS.map((symbol) => {
+                const selected = status?.selected_symbols?.includes(symbol) ?? false;
                 return (
                   <button
-                    key={sym}
+                    key={symbol}
                     type="button"
-                    onClick={() => toggleSymbol(sym)}
-                    className={`rounded-full px-3 py-1 text-xs font-medium transition ${
-                      active
-                        ? "bg-ember text-mist"
-                        : "bg-mist/10 text-mist/60 hover:bg-mist/20"
+                    onClick={() => toggleSymbol(symbol)}
+                    className={`rounded-full px-3 py-1.5 text-xs font-medium transition ${
+                      selected ? "bg-ember text-mist" : "bg-white/10 text-mist/75 hover:bg-white/15"
                     }`}
                   >
-                    {sym}
+                    {symbol}
                   </button>
                 );
               })}
             </div>
+            <div className="mt-5 grid grid-cols-2 gap-3 text-sm text-mist/75">
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
+                <p className="text-xs uppercase tracking-[0.25em] text-mist/45">Open positions</p>
+                <p className="mt-1 text-2xl font-serif text-mist">{openTrades.length}</p>
+              </div>
+              <div className="rounded-2xl border border-white/10 bg-white/5 p-3">
+                <p className="text-xs uppercase tracking-[0.25em] text-mist/45">Closed trades</p>
+                <p className="mt-1 text-2xl font-serif text-mist">{closedTrades.length}</p>
+              </div>
+            </div>
+            {account && (
+              <div className="mt-5 rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-mist/80">
+                <p className="text-xs uppercase tracking-[0.25em] text-mist/45">Active Account</p>
+                <p className="mt-1 font-medium text-mist">{account.environment.toUpperCase()}</p>
+                <p className="mt-1 text-mist/70">{account.broker}</p>
+              </div>
+            )}
           </div>
-        </div>
-        <div className="mt-4 rounded-2xl border border-mist/15 bg-mist/5 p-4 text-xs leading-relaxed text-mist/80">
-          <p className="flex items-center gap-2 font-medium text-mist">
-            <ShieldAlert className="h-4 w-4 text-ember" />
-            Risk Controls
-          </p>
-          <p className="mt-2">
-            Kill switch: {status?.risk_kill_switch ? "ENABLED" : "disabled"} · Auto-trading:{" "}
-            {status?.auto_trading_enabled ? "enabled" : "disabled"}
-          </p>
         </div>
       </section>
     </div>
   );
 }
 
-function StatBox({
+function MetricCard({
   label,
   value,
-  color,
-  highlight
+  tone
 }: {
   label: string;
-  value: string | number;
-  color?: string;
-  highlight?: boolean;
+  value: string;
+  tone: "teal" | "ember" | "ink";
 }) {
+  const tones: Record<typeof tone, string> = {
+    teal: "text-teal",
+    ember: "text-ember",
+    ink: "text-ink"
+  };
   return (
-    <div
-      className={`rounded-2xl border p-4 ${
-        highlight ? "border-teal/20 bg-teal/5" : "border-ink/10 bg-paper/60"
-      }`}
-    >
-      <p className="text-xs uppercase tracking-[0.2em] text-ink/45">{label}</p>
-      <p className={`mt-2 font-serif text-2xl ${color ?? "text-ink"}`}>{value}</p>
+    <div className="rounded-[1.5rem] border border-ink/10 bg-white/85 p-4 shadow-sm">
+      <p className="text-[11px] uppercase tracking-[0.3em] text-ink/45">{label}</p>
+      <p className={`mt-3 font-serif text-2xl ${tones[tone]}`}>{value}</p>
     </div>
   );
 }
 
-function ProgressBox({ label, value, icon }: { label: string; value: string | number; icon: string }) {
+function MiniStat({ label, value }: { label: string; value: number }) {
   return (
-    <div className="rounded-2xl border border-ink/10 bg-paper/60 p-4">
-      <div className="text-2xl mb-2">{icon}</div>
-      <p className="text-xs uppercase tracking-[0.2em] text-ink/45">{label}</p>
-      <p className="mt-2 font-serif text-2xl text-ink">{value}</p>
+    <div className="rounded-2xl border border-white/10 bg-white/5 px-3 py-2">
+      <p className="text-[10px] uppercase tracking-[0.25em] text-mist/45">{label}</p>
+      <p className="mt-1 font-serif text-xl text-mist">{value}</p>
     </div>
+  );
+}
+
+function ActionButton({
+  label,
+  icon,
+  onClick,
+  busy,
+  danger
+}: {
+  label: string;
+  icon: React.ReactNode;
+  onClick: () => void;
+  busy?: boolean;
+  danger?: boolean;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={busy}
+      className={`flex items-center justify-center gap-2 rounded-2xl border px-4 py-4 text-sm font-medium transition disabled:opacity-50 ${
+        danger
+          ? "border-ember/25 bg-ember/5 text-ember hover:bg-ember/10"
+          : "border-ink/10 bg-paper text-ink hover:border-teal/30 hover:bg-teal/5"
+      }`}
+    >
+      {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : icon}
+      {label}
+    </button>
   );
 }

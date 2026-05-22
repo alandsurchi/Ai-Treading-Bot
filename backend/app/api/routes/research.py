@@ -1,4 +1,7 @@
+from pathlib import Path
+
 from fastapi import APIRouter, Depends, HTTPException
+from fastapi.responses import FileResponse
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.database import get_db
@@ -75,6 +78,29 @@ async def get_reports(
     limit: int = 50, db: AsyncSession = Depends(get_db)
 ) -> list[ResearchReportRead]:
     return await list_reports(db, limit=limit)
+
+
+@router.get("/reports/{report_id}/file")
+async def get_report_file(report_id: int, db: AsyncSession = Depends(get_db)):
+    reports = await list_reports(db, limit=1000)
+    report = next((item for item in reports if item.id == report_id), None)
+    if report is None:
+        raise HTTPException(status_code=404, detail="Report not found")
+
+    report_path = None
+    if isinstance(report.meta, dict):
+        report_path = report.meta.get("report_path")
+    if not report_path:
+        raise HTTPException(status_code=404, detail="Report file not available")
+
+    normalized_path = str(report_path).replace("\\", "/")
+    file_path = Path(normalized_path)
+    if not file_path.is_absolute():
+        file_path = Path.cwd() / file_path
+    if not file_path.exists():
+        raise HTTPException(status_code=404, detail="Report file missing")
+
+    return FileResponse(file_path, media_type="text/markdown", filename=file_path.name)
 
 
 @router.get("/repos", response_model=list[RepoIngestionRead])

@@ -1,5 +1,6 @@
 from datetime import datetime, timezone
 from typing import Any
+import time
 
 from app.core.config import Settings, settings
 from app.market_data.constants import normalize_timeframe
@@ -18,8 +19,9 @@ class MT5Client:
 
         self._mt5 = mt5
 
-        if self.cfg.mt5_path:
-            initialized = mt5.initialize(self.cfg.mt5_path)
+        mt5_path = getattr(self.cfg, "mt5_path", None)
+        if mt5_path:
+            initialized = mt5.initialize(mt5_path)
         else:
             initialized = mt5.initialize()
 
@@ -162,21 +164,55 @@ class MT5Client:
         if tp is not None:
             request["tp"] = float(tp)
 
-        result = self._mt5.order_send(request)
-        # If filling mode failed, try the other modes
-        if result is not None and result.retcode == 10030:  # unsupported filling
-            for fallback in [self._mt5.ORDER_FILLING_FOK, self._mt5.ORDER_FILLING_IOC, self._mt5.ORDER_FILLING_RETURN]:
-                if fallback == filling_mode:
-                    continue
-                request["type_filling"] = fallback
+        # Try sending the order with retries and filling-mode fallbacks
+        result = None
+        for attempt in range(3):
+            try:
                 result = self._mt5.order_send(request)
-                if result is not None and result.retcode != 10030:
-                    break
+            except Exception:
+                result = None
+
+            # If a transient failure (None), retry after backoff
+            if result is None:
+                time.sleep(0.4 * (attempt + 1))
+                continue
+
+            # If unsupported filling, attempt fallbacks
+            retcode = getattr(result, "retcode", None)
+            if retcode == 10030:
+                for fallback in [
+                    self._mt5.ORDER_FILLING_FOK,
+                    self._mt5.ORDER_FILLING_IOC,
+                    self._mt5.ORDER_FILLING_RETURN,
+                ]:
+                    if fallback == filling_mode:
+                        continue
+                    request["type_filling"] = fallback
+                    try:
+                        result = self._mt5.order_send(request)
+                    except Exception:
+                        result = None
+                    if result is not None and getattr(result, "retcode", None) != 10030:
+                        break
+
+            # Non-transient or successful result — break loop
+            if result is not None:
+                break
+
+            time.sleep(0.4 * (attempt + 1))
 
         if result is None:
-            raise RuntimeError("MetaTrader 5 order_send failed.")
+            raise RuntimeError("MetaTrader 5 order_send failed after retries.")
 
-        return result._asdict()
+        data = result._asdict()
+        # Normalize ticket/order keys for callers
+        if "order" not in data:
+            for k in ("deal", "ticket"):
+                if k in data:
+                    data["order"] = data[k]
+                    break
+
+        return data
 
     def retcode_is_success(self, retcode: int) -> bool:
         if self._mt5 is None:
@@ -230,11 +266,27 @@ class MT5Client:
             "type_filling": self._mt5.ORDER_FILLING_IOC,
         }
         
-        result = self._mt5.order_send(request)
+        # retry pattern for closes
+        result = None
+        for attempt in range(3):
+            try:
+                result = self._mt5.order_send(request)
+            except Exception:
+                result = None
+            if result is not None:
+                break
+            time.sleep(0.3 * (attempt + 1))
+
         if result is None:
-            raise RuntimeError("MetaTrader 5 order_send failed.")
-            
-        return result._asdict()
+            raise RuntimeError("MetaTrader 5 order_send failed for close position.")
+
+        data = result._asdict()
+        if "order" not in data:
+            for k in ("deal", "ticket"):
+                if k in data:
+                    data["order"] = data[k]
+                    break
+        return data
         
     def modify_position(self, ticket: int, sl: float | None = None, tp: float | None = None) -> dict[str, Any]:
         if self._mt5 is None:
@@ -255,12 +307,67 @@ class MT5Client:
         if tp is not None:
             request["tp"] = float(tp)
             
-        result = self._mt5.order_send(request)
+        result = None
+        for attempt in range(3):
+            try:
+                result = self._mt5.order_send(request)
+            except Exception:
+                result = None
+            if result is not None:
+                break
+            time.sleep(0.3 * (attempt + 1))
+
         if result is None:
-            raise RuntimeError("MetaTrader 5 order_send failed.")
-            
-        return result._asdict()
+            raise RuntimeError("MetaTrader 5 order_send failed for modify.")
+
+        data = result._asdict()
+        if "order" not in data:
+            for k in ("deal", "ticket"):
+                if k in data:
+                    data["order"] = data[k]
+                    break
+        return data
 
 
 def to_utc_datetime(timestamp: int) -> datetime:
     return datetime.fromtimestamp(timestamp, tz=timezone.utc)
+
+
+    def get_history_deals(self, start_time: datetime | None = None, end_time: datetime | None = None) -> list[dict[str, Any]]:
+        """Return recent history deals as list of dicts. Best-effort; returns [] if MT5 API not available."""
+        if self._mt5 is None:
+            raise RuntimeError("MetaTrader5 client not initialized.")
+
+        try:
+            if hasattr(self._mt5, "history_deals_get"):
+                if start_time is None:
+                    # default: last 7 days
+                    from datetime import timedelta
+
+                    end = datetime.now(timezone.utc)
+                    start = end - timedelta(days=7)
+                else:
+                    start = start_time
+                    end = end_time or datetime.now(timezone.utc)
+
+                deals = self._mt5.history_deals_get(start, end)
+                if deals is None:
+                    return []
+                return [d._asdict() for d in deals]
+        except Exception:
+            return []
+
+        return []
+
+    def get_deal_by_ticket(self, ticket: int) -> dict[str, Any] | None:
+        """Best-effort: search recent history deals for a matching ticket/order id."""
+        try:
+            deals = self.get_history_deals()
+            for d in deals:
+                # common fields: ticket, order, deal
+                for k in ("ticket", "order", "deal"):
+                    if k in d and d.get(k) == ticket:
+                        return d
+        except Exception:
+            return None
+        return None

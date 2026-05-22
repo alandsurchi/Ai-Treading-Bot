@@ -18,4 +18,16 @@ celery_app.conf.beat_schedule = {
         "task": "research.ingest_allowlisted_web",
         "schedule": 60 * 60 * 24,
     },
+    "learning-scan-and-learn": {
+        "task": "learning.scan_and_learn",
+        "schedule": 60 * 30,
+    },
+    "learning-process-closed-trades": {
+        "task": "learning.process_closed_trades",
+        "schedule": 60,
+    },
+    "learning-generate-daily-summary": {
+        "task": "learning.generate_daily_summary",
+        "schedule": 60 * 60 * 24,
+    },
 }

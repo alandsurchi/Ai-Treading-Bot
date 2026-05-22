@@ -33,11 +33,15 @@ def _settings_read(db_prefs: dict, cfg, risk) -> SettingsRead:
         knowledge_storage_dir=cfg.knowledge_storage_dir,
         research_workspace_dir=cfg.research_workspace_dir,
         research_reports_dir=cfg.research_reports_dir,
+        ollama_url=cfg.ollama_url,
+        ollama_model=cfg.ollama_model,
+        ollama_temperature=cfg.ollama_temperature,
+        ollama_timeout_seconds=cfg.ollama_timeout_seconds,
         kill_switch_enabled=risk.kill_switch_enabled,
         mt5_login=cfg.mt5_login,
         mt5_password_set=bool(cfg.mt5_password),
         mt5_server=cfg.mt5_server,
-        mt5_path=cfg.mt5_path,
+        
         risk_max_notional=cfg.risk_max_notional,
         risk_min_quantity=cfg.risk_min_quantity,
         risk_max_spread=cfg.risk_max_spread,
@@ -92,7 +96,7 @@ class MT5TestRequest(BaseModel):
     mt5_login: int | None = None
     mt5_password: str | None = None
     mt5_server: str | None = None
-    mt5_path: str | None = None
+    
 
 class MT5TestResponse(BaseModel):
     success: bool
@@ -113,7 +117,6 @@ async def test_mt5_connection(
     if payload.mt5_login is not None: update_dict["mt5_login"] = payload.mt5_login
     if payload.mt5_password is not None: update_dict["mt5_password"] = payload.mt5_password
     if payload.mt5_server is not None: update_dict["mt5_server"] = payload.mt5_server
-    if payload.mt5_path is not None: update_dict["mt5_path"] = payload.mt5_path
     
     test_cfg = cfg.model_copy(update=update_dict)
     

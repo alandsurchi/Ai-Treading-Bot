@@ -1,3 +1,26 @@
+from __future__ import annotations
+
+import asyncio
+from celery import shared_task
+
+from app.core.config import settings
+
+
+@shared_task(name="learning.scan_and_learn")
+def scan_and_learn() -> dict:
+    """Celery task entrypoint to run the learning engine.
+
+    This task runs the async learning engine which ingests new files
+    from the `knowledge` folder and creates/updates skills.
+    """
+    try:
+        import asyncio
+        from app.learning.skill_learning import run_learning_pass
+
+        asyncio.run(run_learning_pass())
+        return {"status": "ok"}
+    except Exception as exc:
+        return {"status": "error", "error": str(exc)}
 from datetime import datetime, timedelta, timezone
 
 from app.core.celery_app import celery_app
@@ -52,6 +75,61 @@ def _run_sync(coro):
         return asyncio.run_coroutine_threadsafe(coro(), loop).result()
 
     return asyncio.run(coro())
+
+
+@celery_app.task(name="learning.process_closed_trades")
+def process_closed_trades(batch: int = 50) -> dict:
+    """Process recently closed trades and generate reflections."""
+    async def _run():
+        from sqlalchemy import select
+        from app.models.trade import Trade
+        from app.models.trade_reflection import TradeReflection
+        from app.services.trade_reflection_service import reflect_on_trade
+
+        async with SessionLocal() as session:
+            stmt = (
+                select(Trade)
+                .where(Trade.closed_at.isnot(None))
+                .order_by(Trade.closed_at.desc())
+                .limit(batch)
+            )
+            result = await session.execute(stmt)
+            trades = result.scalars().all()
+            reflections = []
+            for t in trades:
+                # naive check: skip if reflection exists
+                exists = await session.execute(select(TradeReflection).where(TradeReflection.trade_id == t.id))
+                if exists.scalar_one_or_none():
+                    continue
+                reflections.append(await reflect_on_trade(session, t))
+            return [r.id for r in reflections]
+
+    done = _run_sync(_run)
+    return {"processed_reflections": len(done), "ids": done}
+
+
+@celery_app.task(name="learning.generate_daily_summary")
+def generate_daily_summary_task() -> dict:
+    from app.services.learning_brain import generate_daily_summary
+
+    async def _run():
+        async with SessionLocal() as session:
+            return await generate_daily_summary(session)
+
+    summary = _run_sync(_run)
+    return {"status": "ok", "summary": summary}
+
+
+@celery_app.task(name="learning.evolve_skills")
+def evolve_skills_task() -> dict:
+    from app.services.skill_evolution_service import evolve_skills
+
+    async def _run():
+        async with SessionLocal() as session:
+            return await evolve_skills(session)
+
+    result = _run_sync(_run)
+    return {"result": result}
 
 
 @celery_app.task(name="research.ingest_allowlisted_repos")

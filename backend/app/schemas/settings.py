@@ -9,11 +9,15 @@ class SettingsRead(BaseModel):
     knowledge_storage_dir: str
     research_workspace_dir: str
     research_reports_dir: str
+    ollama_url: str
+    ollama_model: str
+    ollama_temperature: float
+    ollama_timeout_seconds: int
     kill_switch_enabled: bool
     mt5_login: int | None = None
     mt5_password_set: bool = False
     mt5_server: str | None = None
-    mt5_path: str | None = None
+    
     risk_max_notional: float
     risk_min_quantity: float
     risk_max_spread: float
@@ -37,7 +41,10 @@ class PlatformPreferencesPatch(BaseModel):
     mt5_login: int | None = None
     mt5_password: str | None = None
     mt5_server: str | None = None
-    mt5_path: str | None = None
+    ollama_url: str | None = None
+    ollama_model: str | None = None
+    ollama_temperature: float | None = None
+    ollama_timeout_seconds: int | None = None
     execution_mode: str | None = Field(default=None, max_length=16)
     auto_trading_enabled: bool | None = None
     auto_learning_enabled: bool | None = None

@@ -1,0 +1,2107 @@
+00:00 your ability to use technical analysis
+00:03 in order to make good trading decisions
+00:06 and inevitably make money in any market
+00:09 is imperative it's something you cannot
+00:11 do without and if you do not understand
+00:14 some parts of technical analysis or if
+00:16 you don't know how to use them correctly
+00:18 then that is likely a huge reason that
+00:21 you are currently either losing money as
+00:23 a trader or struggling to create profits
+00:26 over time so for that reason what i want
+00:28 to do in today's video is show you
+00:30 everything you need to know about
+00:32 technical analysis we're going to be
+00:34 going all the way from what a
+00:35 candlestick chart is to indicators
+00:37 support and resistance trend all the way
+00:39 to entry patterns and how to take stops
+00:42 and targets we're dissecting everything
+00:45 today in this video i will be pouring
+00:48 all the knowledge about technical
+00:49 analysis that i have gained over the
+00:51 past decade of my own trading career
+00:54 into one video and since i'm doing that
+00:56 for absolutely free it would be awesome
+00:58 if you could just smash that like button
+01:00 for me to help out with the youtube
+01:01 algorithm if you are new go ahead and
+01:03 click that subscribe button because we
+01:04 come out with content like this each and
+01:06 every week you're already subscribed
+01:07 welcome back you know what's coming i'll
+01:09 see you after the intro and disclaimer
+01:20 so i'm gonna say this really slowly so
+01:22 that anybody who is brand new will
+01:24 easily understand
+01:26 technical analysis is the study of
+01:29 historic price movements in order to
+01:31 make accurate decisions of what the
+01:34 market may do next technical analysis is
+01:37 how we make those accurate decisions of
+01:40 what price may do next
+01:42 every part of technical analysis is
+01:45 based around price
+01:48 think about a candlestick chart that's
+01:49 just a visual representation of price
+01:52 itself trends are nothing more than
+01:54 higher highs and higher lows or lower
+01:56 lows and lower highs in price
+01:58 structure support and resistance even
+02:00 indicators
+02:01 are based around price they are just a
+02:04 formula added to historic price data in
+02:07 order to plot that indicator on your
+02:09 chart so because of the fact that the
+02:10 foundation of all technical analysis is
+02:13 priced the very first thing we're going
+02:15 to study today is a candlestick chart
+02:18 and i'm going to put a timestamp beside
+02:19 me of the seven or eight things we're
+02:22 going to be going over in today's video
+02:23 that way you can skip ahead if you
+02:25 already know parts of technical analysis
+02:28 with that said let's go ahead and dive
+02:29 into candlestick charts
+02:34 what you see on the screen in front of
+02:35 you is known as a candlestick chart
+02:37 right now we are on a daily chart of the
+02:40 s p 500. i'm gonna go to a price chart
+02:42 of bitcoin
+02:44 now we are on the daily chart of bitcoin
+02:47 and now let's go to a candlestick chart
+02:49 of the euro dollar
+02:51 now what do you notice about all three
+02:52 of these they all have candlestick
+02:55 charts so the foundation of technical
+02:57 analysis no matter what market you're
+02:60 trading in whether that be
+03:02 forex stocks crypto the foundation of
+03:04 technical analysis in every market are
+03:06 these candlestick charts but before we
+03:09 can understand this full candlestick
+03:11 chart first you need to understand what
+03:13 a single candlestick represents so let's
+03:15 do that now here are a couple of single
+03:18 candles and what these candles represent
+03:20 is price movement throughout a certain
+03:22 period of time depending on the time
+03:24 frame that you're on i'm sure you've all
+03:26 heard of time frames right the daily
+03:28 chart the one hour chart the five minute
+03:30 chart depending on what time frame
+03:32 you're on that's the amount of price
+03:34 movement these candles represent so
+03:36 let's consider that we are on a five
+03:38 minute chart that means that each of
+03:40 these candlesticks would represent five
+03:42 minutes of price movement now before i
+03:45 get ahead of myself candles have two
+03:47 parts candlesticks have a body which you
+03:50 can see here colored in in green
+03:53 and a wick which are the lines above
+03:56 and below the body of the candle a green
+03:59 candle represents a five-minute period
+04:02 since we're on a five-minute chart right
+04:04 a five-minute period where price went up
+04:07 or closed above where it opened we're
+04:09 going over that in just a second a red
+04:11 candle has a body as well but the body
+04:14 of this candle is red because it
+04:15 represents a five minute period where
+04:18 price closed below or went lower during
+04:22 that five minutes to make this really
+04:23 simple let me go ahead and explain the
+04:25 open high low and close the open of a
+04:28 candle
+04:29 is where it opened during that five
+04:30 minute period so let's say that the
+04:33 beginning of our candle is at 12
+04:36 o'clock
+04:37 what this candle would represent is the
+04:39 open of a candle at 12 o'clock the low
+04:42 would be the lowest point price got to
+04:45 during a five minute period
+04:47 the high
+04:48 would be the highest point price got to
+04:51 during a five minute period and our
+04:53 close would happen
+04:55 at
+04:56 1205 and that would be the ending price
+04:59 during a five minute period
+05:02 so that is a green candle a red candle
+05:05 represents when price went down during
+05:07 that period of time so for a red candle
+05:10 we would have an open at the top of the
+05:13 body this is the only difference between
+05:14 the two candles the open is at the top
+05:16 of the body of a red candle because
+05:19 during a red candle it represents a
+05:22 period where price closed below where it
+05:24 opened or went lower during let's say a
+05:26 five minute chart so the open is there
+05:29 the highest point is the same it's the
+05:31 top of the line or wick of the candle
+05:33 that's the highest point price got to
+05:35 within five minutes the low is the
+05:37 lowest wick on that candle that's the
+05:40 lowest point price got to in five
+05:41 minutes and the close is the closing
+05:44 price after five minutes of data on a
+05:46 five-minute chart again if we started
+05:48 this at 12 o'clock
+05:50 then the closing price would be at 1205
+05:53 and this candle shows you all of price
+05:56 between all of the action of price
+05:58 between 12 and 1205 if you're on a five
+06:01 minute chart if we're on any other time
+06:04 frame everything is exactly the same
+06:06 except for the amount of time that
+06:07 passes if you're on a one hour chart
+06:10 then this would be the open at 12
+06:12 o'clock and the close of this candle
+06:15 would be at one o'clock everything else
+06:17 stays the same the low is the lowest
+06:19 point that candle got to during that
+06:21 hour the highest the highest point that
+06:23 candle got to during that hour so at
+06:25 this point you should know exactly what
+06:28 each and every candle represents and we
+06:30 put a large amount of these candles
+06:32 together in order to interpret what
+06:34 price is likely to do next by
+06:36 identifying trends and areas of value
+06:38 identifying entry patterns which is all
+06:41 stuff that we're going to go over right
+06:43 now so let's dive down to a chart take a
+06:45 look at a couple of live examples of
+06:46 single candles and talk a little more
+06:49 about trend areas of value and the way
+06:51 we can use candlestick charts to predict
+06:55 what the market may do next with a high
+06:56 degree of accuracy just as a quick look
+06:59 at candles on an actual chart we are
+07:02 currently on the one day chart of the
+07:05 year in new zealand so what do each of
+07:07 these candlesticks represent they
+07:09 represent 24 hours of price movement or
+07:11 one day of price movement a green candle
+07:14 represents a day where price went higher
+07:17 or a day where the price closed
+07:20 above where it opened right a red candle
+07:23 represents a day when price went lower
+07:26 or a day where price closed below where
+07:29 it opened this most recent green candle
+07:32 what does it represent it represents
+07:34 price opening right here at the
+07:36 beginning of the day
+07:37 the lowest price that price got to is
+07:39 the bottom of this week the highest
+07:41 price that price made during that 24
+07:44 hour period is the top of the wick right
+07:46 here and the close of that day is the
+07:48 top of the body of that candle the
+07:50 opposite is true for a red candle so now
+07:53 that we have that let's move on to how
+07:56 we can use a large amount of these
+07:58 candles in order to identify
+08:01 a trending market and make accurate
+08:03 trading decisions
+08:07 so if you had to take a guess of what
+08:09 trend the euro new zealand was in which
+08:11 is the chart that is in front of you
+08:12 what would you say uptrend downtrend or
+08:14 consolidation
+08:16 hopefully you were able to say an
+08:18 uptrend and simply put an uptrend is
+08:20 nothing more than when a candlestick
+08:22 chart is consistently making new highs
+08:26 and then higher lows fall by new higher
+08:28 highs new higher lows new higher highs
+08:31 new higher lows new higher highs new
+08:34 higher lows and so forth this higher
+08:36 high and higher low situation is what is
+08:39 referred to as a trending market and
+08:41 this particular situation would be
+08:44 an uptrend
+08:45 now the reason we utilize a trending
+08:48 market is because it gives us more
+08:50 accuracy on our trades you've probably
+08:51 heard followed the trend before and most
+08:54 beginners
+08:55 will gravitate towards trend trading for
+08:58 good reason again it adds accuracy to
+09:01 your trait it can make for better reward
+09:03 to risk setups and all in all it's much
+09:06 easier to ride a trend that's already
+09:07 there than to pick the very top or the
+09:09 very bottom of a market trying to trade
+09:12 reversals so it's a good thing to trade
+09:15 with the trend with this market being in
+09:18 an uptrend what direction would you like
+09:19 to trade this market to the upside right
+09:22 you'd want to be buying while the market
+09:24 is in an uptrend but
+09:26 here's the problem with trend
+09:28 identification that i see all the time
+09:30 and that is just not really
+09:32 understanding or having a set in stone
+09:34 objective defined way to identify trend
+09:37 a lot of traders can easily identify
+09:39 this
+09:40 right that's an easy trend to see but
+09:42 what if price is acting like price
+09:44 normally does and it looks more like
+09:46 this
+09:47 we have our high low a new high but then
+09:49 price does this
+09:51 and this
+09:52 and then finally goes up and then goes
+09:54 up again at this point doesn't it get a
+09:56 little bit harder to identify trends so
+09:59 with that being the case i want to give
+09:60 you an objective way to identify trend
+10:02 right now what we have in a trending
+10:04 market are impulsive moves that is the
+10:07 big moves that break into new highs
+10:09 right here is our impulsive move i'll
+10:12 label those with an i
+10:14 these are the impulsive moves after an
+10:16 impulsive move the market takes a
+10:18 breather we call that
+10:20 our pullbacks
+10:22 these
+10:23 are our pullbacks in price this would be
+10:27 a pullback
+10:28 followed by
+10:29 our next impulsive move that breaks a
+10:31 high right here impulsive move and again
+10:35 pullback right here so the objective way
+10:37 that we're going to be identifying trend
+10:39 is the lowest low
+10:42 of the pullback
+10:43 cannot be broken for us to stay in an
+10:47 uptrend so once we have this move that
+10:50 breaks and closes above
+10:52 our previous high we call that our what
+10:55 impulsive move
+10:57 once we have that impulsive move
+10:58 breaking into new higher highs which is
+11:01 what we're looking for in an uptrend
+11:03 this market is still considered in an
+11:05 uptrend until we break our close below
+11:08 the lowest low of the previous pullback
+11:10 so when we get a break above this high
+11:14 right here when this market breaks above
+11:15 this high with the new impulsive move
+11:19 making a new
+11:20 higher high
+11:22 then this market
+11:24 is still considered to be in an uptrend
+11:28 until
+11:29 or unless the market breaks and closes
+11:32 below what the lowest low
+11:35 of the pullback which would be where i
+11:37 just put this line this is the lowest
+11:39 low
+11:40 of that pullback so as long as the
+11:43 market
+11:44 stays above that low
+11:46 then we're still considered to be in an
+11:47 uptrend and we still want to look for
+11:48 buying opportunities at this point right
+11:51 here we have had what
+11:53 another impulsive move
+11:55 this move is our impulsive move because
+11:57 it broke above the previous higher high
+12:00 at this point what level cannot be
+12:02 broken for us to continue this uptrend
+12:05 we cannot see
+12:06 the low
+12:08 of our pullback broken where's the low
+12:11 that's the lowest point price got to in
+12:13 this pullback as long as the market
+12:15 stays above that level and continues
+12:18 making higher lows and higher highs than
+12:20 we're still in an uptrend what we do not
+12:22 want to see
+12:24 is the market come down and break below
+12:28 that previous low of the previous
+12:30 pullback i know that might sound
+12:32 complicated we'll do it on a real chart
+12:34 to help clear things up also if it
+12:36 sounded complicated just go back and
+12:37 rewatch this portion of the video this
+12:39 is how i objectively identify whether
+12:42 the market is trending up or down is
+12:45 going to be the opposite we'll look at a
+12:46 downtrend as well but the reason we have
+12:48 to have this information is because we
+12:49 want to be trading alongside
+12:53 the trend of any given market if this
+12:55 market's in an uptrend like this do i
+12:57 need to be trying to sell and go short
+12:59 and go against the trend no because the
+13:01 likely scenario is that we're going to
+13:03 continue into this trend we're going to
+13:06 continue breaking into new highs and
+13:08 just to show you that let's click play
+13:10 and see what happens at at this point
+13:12 right now looking at the chart what do
+13:14 you expect to happen
+13:15 what do we have we have our low just as
+13:18 we were just drawing it out to a high
+13:20 a higher low
+13:23 a higher high
+13:25 here's our higher low right here our
+13:28 higher high our higher low our higher
+13:30 high and our higher low we have now done
+13:32 what created an impulsive move
+13:35 what do we expect after the impulsive
+13:36 move we expect a pullback but what
+13:39 cannot happen
+13:40 this pullback after our impulsive move
+13:43 cannot break and close below
+13:46 the low of our previous pullback this is
+13:50 the low of our previous pullback so if
+13:51 this market does this
+13:53 then we're expecting what a possible
+13:55 reversal we're expecting this market to
+13:57 possibly head lower but as long as we
+14:00 stay above this previous pullback we're
+14:03 still considering this market in an
+14:04 uptrend still looking for buying
+14:06 opportunities let's see what this market
+14:08 does
+14:10 boom just like that we break into new
+14:13 structure highs continuing this uptrend
+14:17 here on the euro new zealand so that's
+14:19 how i identify uptrends list now switch
+14:21 the script flip the coin if you will and
+14:24 take a look at downtrends and how to
+14:26 identify those in order to make more
+14:28 accurate trading decisions so if for a
+14:31 uptrend we are looking for
+14:33 higher lows and higher highs what do you
+14:35 think we're looking for with a downtrend
+14:37 it's the complete opposite right we're
+14:39 looking for a starting point here then
+14:41 we're looking for lows
+14:42 followed by a lower high followed by a
+14:45 lower low followed by a lower high
+14:47 followed by a lower low followed by a
+14:49 lower high so on
+14:51 and so forth and with this being the
+14:53 case just like
+14:55 with the other example i'll give you an
+14:57 example on the whiteboard here if we're
+14:59 heading lower it's really easy to
+15:00 identify this as a downtrend this chart
+15:03 extremely easy what about when price
+15:06 does what price normally does and we get
+15:08 something like this
+15:09 and then the market goes like this
+15:11 and gets higher and consolidates and
+15:13 then finally breaks below this low well
+15:15 now
+15:16 since we just went over this you know
+15:18 that this is still a downtrend unless
+15:19 what happens just like an uptrend we
+15:22 have our impulsive moves here
+15:24 followed by pullbacks
+15:28 what we do not want to see
+15:31 is the market break and close above the
+15:34 high
+15:35 of the previous pullback in a downtrend
+15:38 if that happens then we're considering
+15:40 that a possible reversal but as long as
+15:42 that doesn't happen then we are still in
+15:44 a downtrend and what kind of trading
+15:46 opportunities are we looking for if this
+15:48 market's heading down we're looking for
+15:50 selling opportunities as long as the
+15:52 market continues to head in the downward
+15:55 direction so that is my objective way of
+15:57 identifying trend and at this point you
+16:00 have a lot of knowledge you've gained
+16:02 throughout this video you now understand
+16:04 candlestick charts you understand how to
+16:05 identify a trending market whether that
+16:07 be up or down so if you've already
+16:10 gained value why not go ahead and smash
+16:12 that like button for me and what we're
+16:13 going to do now is talk about how to
+16:15 find high probability areas of value
+16:18 using structure support and resistance
+16:21 see you there
+16:25 support and resistance are simply areas
+16:28 in the market that price is likely to
+16:30 react from support is an area in the
+16:33 market that price is likely to have a
+16:35 bounce up from or be supported by
+16:37 whereas resistance is an area in the
+16:39 market where the price of an asset or
+16:42 currency pair or crypto or stock is
+16:45 likely to fall or drop down from
+16:48 these areas are based on historic price
+16:51 and based on other areas of support and
+16:54 resistance we can see in historic data
+16:57 and those are based on the decisions of
+16:60 all other market participants we're not
+17:02 going to dive into the psychology of
+17:03 support and resistance in this beginner
+17:05 video but these areas of support and
+17:08 resistance are useful
+17:10 for three main reasons
+17:12 you can use them
+17:13 to spot possible reversals you can use
+17:16 them as entry points on train
+17:18 continuation trades and you can use them
+17:20 to help you determine your stops and
+17:22 targets so what we're going to do right
+17:24 now is go over a couple of those as i
+17:26 said earlier most beginners are going to
+17:29 gravitate towards trend continuation
+17:31 trading so what i'm going to do is show
+17:32 you how to use these areas of support
+17:34 and resistance to make better trading
+17:37 decisions while in a trending market and
+17:39 i'm going to go over how to use them to
+17:40 help you set your stops and targets so
+17:43 let's go ahead and dive into some charts
+17:44 and talk about support and resistance
+17:47 and how they can help us make better
+17:48 trading decisions using support and
+17:50 resistance as entry points in a trending
+17:54 market is very simple if we build on
+17:57 what we already know from the previous
+17:59 lesson about trend if we were to draw
+18:01 out a trending market it would look
+18:02 something like this
+18:04 low to a high pull back break above a
+18:07 little bit of consolidation not crossing
+18:09 that previous pullback low though so
+18:11 what are we still in an uptrend right
+18:13 continuing then pulling back continuing
+18:15 up pulling back and continuing higher
+18:18 in an uptrend
+18:21 the likely scenario if we're going to
+18:23 continue in this uptrend and one of the
+18:26 best ways to look for possible support
+18:28 and resistance trades is to look at the
+18:31 previous level
+18:33 of resistance that was broken to become
+18:36 support
+18:37 this is how we use support and
+18:39 resistance for
+18:41 entry points in a trend continuation
+18:44 model and in a trending market is by
+18:46 using that previous level of resistance
+18:49 as possible support let's do a bearish
+18:51 example in a bearish trend the trend
+18:53 would look something like this right
+18:56 as we go further and further what we're
+18:58 looking for in a bearish trend is for
+18:59 the market to get back up to
+19:01 that previous level of structure support
+19:05 that now we expect to become
+19:07 resistance so this is called a break and
+19:11 re-test strategy and what we're looking
+19:13 for with this strategy again is the
+19:14 market to break below
+19:16 a previous level of support like we have
+19:18 right here come back to that level and
+19:21 provide a trading opportunity we're
+19:23 going to talk about how we enter trades
+19:25 later on in the video but what you need
+19:27 to know right now is using structure
+19:29 support and resistance for entry levels
+19:32 in a trend continuation model and in a
+19:34 trending market goes like that and what
+19:37 we're going to do now is take a look at
+19:38 this on live chart data
+19:41 here we are on that same euro new
+19:43 zealand chart
+19:44 what did we just discuss well we want to
+19:46 see the trend start so we have our low
+19:49 to high
+19:50 high or low followed by our higher high
+19:53 at this point the reason this is our
+19:55 higher high is because
+19:58 this is where the market
+20:01 made a new high compared to its previous
+20:03 high and closed above the previous level
+20:06 of resistance with that being the case
+20:09 the previous level of resistance is
+20:12 likely to become support for a trend
+20:14 continuation
+20:15 market for a train continuation trade if
+20:18 we continue looking here we have a
+20:20 push-up
+20:22 a pullback
+20:23 a push-up to a new high this pullback
+20:26 where does this pull back come to if i
+20:28 was to draw this box out right here at
+20:29 our previous level of structure
+20:31 resistance
+20:33 and make it a little easier to see for
+20:35 you
+20:36 what do you notice
+20:38 at this point with this trend
+20:39 continuation in mind the market made a
+20:41 new high with our impulsive move
+20:44 comes down to our pullback where does
+20:46 our pullback come to our pullback comes
+20:49 right into the previous high that was
+20:51 broken this is resistance turned into
+20:54 support and this is how we use support
+20:57 and resistance to find entry points in
+20:59 trend continuation let's take a look at
+21:01 a bearish example of this now here we
+21:03 are on that same euro aussie chart we
+21:04 looked at for the trending model we were
+21:06 discussing earlier in the video in this
+21:09 case we have our high down to our low up
+21:11 to our high once we break below
+21:15 this low right here what are we looking
+21:18 for
+21:19 in a bearish trend after we break that
+21:22 low
+21:23 we would be looking for a pullback and
+21:25 let me delete these lines to make it
+21:27 easier to see
+21:28 into that low just as we have right here
+21:31 and a continuation of the trend
+21:34 afterwards as you can see this market
+21:36 pulls back right into the previous area
+21:38 of support it does become resistance and
+21:41 this market continues pushing down this
+21:43 happens over and over again and looks to
+21:46 be happening right now on live chart
+21:48 data here on the euro aussie let's draw
+21:51 that out so you have a complete
+21:53 comprehension of how to use support and
+21:55 resistance to find entry points in
+21:57 trending markets we have our high to our
+21:59 low our lower high what happens we break
+22:01 below what our previous low if we
+22:05 put a box around that previous low
+22:08 what has price now done price has now
+22:11 came back into
+22:12 that previous
+22:14 support level that now is what it's a
+22:17 break in retest strategy so if it was
+22:19 support it's now going to be resistance
+22:22 so at this point once we get to that
+22:24 level we can start looking for entry
+22:26 reasons again we're gonna talk about
+22:28 ways to enter the market in these type
+22:29 of situations a little bit later on in
+22:31 the video but for now it's just
+22:33 important for you to understand and
+22:35 comprehend that we're looking for breaks
+22:37 and re-tests of support and resistance
+22:39 levels in trending markets whether we're
+22:41 trending up or down that shouldn't have
+22:44 been too hard to comprehend but if you
+22:45 had any trouble rewind the video and
+22:47 watch that section again now let's talk
+22:49 about how to use these levels for
+22:51 possible targets let's go back to a
+22:53 bullish example
+22:55 so for a bullish example of this let's
+22:56 say that you got a entry
+22:58 in this area on a lower timeframe let's
+23:01 say you drop down and you saw like a
+23:03 double bottom or something in this area
+23:05 if that's the case then the way we could
+23:07 use support and resistance for possible
+23:09 targets is
+23:10 this level of support this box that we
+23:12 drew we definitely want our stop loss
+23:14 below that level so with that being the
+23:17 case we would make sure that our stop is
+23:19 below that level keeping us safe in
+23:21 terms of what we can expect out of
+23:23 targets the way we use this to prepare
+23:27 to take those targets is if we're
+23:28 expecting train continuation
+23:31 and before i continue do you see how
+23:32 everything's coming together
+23:34 we learned about trend in the last
+23:35 section if your pullback
+23:39 has not broken below the low of the
+23:42 previous pullback then what's the likely
+23:43 scenario that we break above these highs
+23:46 right into new highs and continue in
+23:48 this uptrend with that being the case
+23:51 what if you said well the way i'm going
+23:53 to take targets on this trade is by
+23:56 looking at the previous high and taking
+23:58 my targets there because the likely
+23:60 scenario is that this market continues
+24:02 higher so then you would place your
+24:03 targets based on this resistance level
+24:06 right here
+24:08 and that is how you use trend and
+24:11 structure in order to give yourself good
+24:13 reward to risk ratios and accurate
+24:16 trading opportunities in this case would
+24:18 have been about 3.6 reward to risk ratio
+24:21 on this trade
+24:22 my camera literally just died on me but
+24:24 i have an extra camera so no worries
+24:27 let's wrap it up with a recap
+24:29 for a trending market to the upside what
+24:31 we are looking for is a level of
+24:33 resistance to break and then we're
+24:35 looking for the pullback after the break
+24:37 of that level of resistance to come back
+24:39 to that level of resistance we're then
+24:42 looking for that level to become support
+24:45 in an uptrend and in a trending market
+24:48 for a downtrend we are looking for quite
+24:50 the opposite we're looking for a level
+24:51 of support to break
+24:54 and then the market have a pullback that
+24:55 comes back to that level of support
+24:57 we're looking for that level of support
+24:59 to become the likely area of resistance
+25:02 for the continuation
+25:04 of that downtrend in terms of stops and
+25:06 targets we're using these levels to make
+25:08 sure our stop loss is beyond that level
+25:11 of support that we point out or that
+25:13 level of resistance we point out and we
+25:15 want to look left and make sure our
+25:17 targets are not close to a level of
+25:19 resistance for a buy trade or not past a
+25:22 level of major resistance because that
+25:24 level of major resistance may push the
+25:26 market down we want to make sure we take
+25:28 targets or at least roll stops to break
+25:29 even before the market gets pushed down
+25:32 by that level of resistance the opposite
+25:34 is true in a downtrend with a level of
+25:37 support if you're selling you want the
+25:39 market to go lower you don't want to be
+25:40 beyond a level of support
+25:43 so that wraps up the support and
+25:44 resistance lesson next up
+25:47 we're going to talk all about
+25:49 indicators and how they can help you
+25:50 make better trading decisions let's do
+25:53 that right now
+25:57 before we get started i need you to make
+25:59 your chart look exactly like this
+26:02 just joking but trading indicators are
+26:05 formulas added to current and historic
+26:08 price and mathematical equations in
+26:10 order to plot lines and histograms on
+26:14 your chart the purpose of trading
+26:17 indicators is to help simplify what
+26:19 price is doing a candlestick chart
+26:21 itself can be very confusing at times so
+26:24 trading indicators are meant to clean up
+26:26 some of that noise they can also be used
+26:28 as an invaluable
+26:30 objective role in a trading strategy or
+26:33 in our trading in general to help us
+26:36 have consistency so essentially trading
+26:39 indicators can help to provide clarity
+26:41 on market conditions they can even help
+26:43 us to identify trend identify areas of
+26:46 value help us find entry points and even
+26:49 help us determine where we want to place
+26:51 our stops and targets now there are
+26:54 thousands of trading indicators out
+26:56 there and feel free to go test and study
+26:59 all of them to find the ones that fit
+27:01 your trading style best but in this
+27:04 lesson what i'm going to do is share
+27:06 with you my top three that i use every
+27:08 single day in my trading as indicators
+27:11 to help me make better trading decisions
+27:13 so let's jump into that right now
+27:16 the most useful indicator that i have
+27:19 ever found and with no exaggeration an
+27:21 indicator that i use every single time i
+27:24 place a trade is the atr indicator atr
+27:27 stands for average true range and what
+27:29 this indicator does is gives you the
+27:32 average movement of price out of the
+27:34 last 14 candles the way it works is it
+27:39 adds up the price movement in total the
+27:41 total amount of pips each candle moved
+27:45 out of the last 14 candles then it
+27:47 divides that number
+27:48 by 14 to give you the total
+27:52 average
+27:53 movement of price in the last 14 candles
+27:57 hopefully you can already see why that
+27:59 is so valuable but if not let's talk
+28:01 about how we use this indicator before
+28:03 we do that let's talk about how to find
+28:05 it on trading view it's super easy you
+28:07 go up here to your indicator tab click
+28:09 indicators and you type in atr it is the
+28:12 first one that is called built-ins any
+28:15 trading platform should have an atr
+28:17 indicator if it doesn't you probably
+28:19 shouldn't be trading with it but the way
+28:21 we use this indicator is to
+28:24 stay in line with the volatility of a
+28:27 market currency pair or time frame for
+28:30 example there's been so many times that
+28:32 i see a trader or hear from traders and
+28:35 they say stephen i don't know what i'm
+28:36 doing wrong i keep losing trades and you
+28:38 know i'm i got a good reward to risk
+28:41 ratio but i'm losing so much i'm still
+28:43 losing money in my account and they'll
+28:44 send me emails of their trades and
+28:46 they're risking 10 pips
+28:49 to make 20 pips
+28:51 but they're doing that on every currency
+28:53 pair and every time frame now this may
+28:55 work
+28:56 on a five minute chart maybe right on a
+28:60 15-minute chart possibly that creates a
+29:02 profit depending on the strategy but if
+29:04 you're on a daily chart
+29:06 risking 10 pips when the average
+29:09 if you look up top here
+29:12 whenever
+29:12 i go away from my drawing tool the
+29:14 average movement on a daily chart is 190
+29:17 pips you think that 10 pip stop loss is
+29:19 going to get hit
+29:20 yeah 90 of the time 90 of time you're
+29:24 gonna lose that trade because you're not
+29:25 in line with the volatility of the time
+29:27 frame you're on the same thing goes for
+29:29 different currency pairs for example the
+29:32 euro pound
+29:33 in the currency world is a currency pair
+29:36 that has a very small amount of movement
+29:39 per candle on the daily chart we're
+29:42 looking at 50 pips again look up here at
+29:44 the circle right at 48 pips
+29:47 that's a full day of trading on average
+29:49 for the euro pound whereas the pound new
+29:52 zealand on the same chart look at this
+29:54 day
+29:55 160 pips so do you think you need to be
+29:58 using the same exact stop loss when
+30:01 these two markets
+30:03 are moving so differently one moving in
+30:06 tiny amounts per candle one moving in
+30:08 huge amounts per candle no so that's why
+30:10 we need the atr indicator to help us
+30:13 stay in line with the volatility of a
+30:15 certain currency pair or a certain time
+30:17 frame to keep from getting wicked out by
+30:20 the market if you've ever been wicked
+30:21 out of a trade a lot of that could be
+30:24 because you're not following the
+30:25 volatility of a certain market so now
+30:27 let me move on and show you how i
+30:29 actually use this in my own personal
+30:31 trading so based on what you've learned
+30:33 so far in this video what trend is the
+30:36 aussie canada in right now well we've
+30:38 had a high down to a low
+30:40 up to a lower high down to a lower low
+30:44 with that being the case are we in a
+30:45 downtrend
+30:47 yes we are and
+30:49 in terms of structure and support and
+30:51 resistance we look for while in a
+30:52 downtrend what are we looking for
+30:54 we are looking for the previous level
+30:57 of support to become resistance
+30:59 in a downtrend and we haven't gone over
+31:01 this yet but we actually have a nice
+31:04 inverted hammer here or a nice shooting
+31:07 star candle whatever you want to call it
+31:08 i don't really worry about the names of
+31:09 them this candle has a long wick to the
+31:11 top side again we're going over
+31:13 candlestick patterns actually in the
+31:14 very next lesson but right now what i
+31:17 want to show you is how i would use the
+31:18 atr to help me predict stops and targets
+31:22 in terms of how i would use that
+31:23 indicator to place those let's go ahead
+31:25 and put a position tool on the chart
+31:28 right now the atr if you look in the top
+31:30 left corner of the screen right up here
+31:31 is 67
+31:33 for the aussie canada if the atr is 67
+31:36 what i want to do is make sure that i am
+31:38 at least one atr
+31:39 above the swing high of this current
+31:42 pullback to give the trade breathing
+31:44 room so if up to that high is 30 pips as
+31:47 you can see right here this is up to the
+31:50 swing high then i need to add 67 pips to
+31:53 that that would be a 97 pip stop loss
+31:58 now i know that i said
+31:59 we shouldn't be looking past levels of
+32:02 support like
+32:04 this in order to take targets but in
+32:05 this situation let's just do it anyway
+32:07 and with that being the case i may say
+32:09 something like i expect this in terms of
+32:12 targets right this was how i use it for
+32:14 stops
+32:14 i make sure that i'm at least one atr
+32:17 above the swing high or below the swing
+32:20 low if i'm shorting versus going long
+32:22 now
+32:23 for targets i may say i'm expecting the
+32:26 market to move
+32:27 two times the atr indicator so what's
+32:29 two times 67
+32:31 134 so now i can have a 134 pip target
+32:36 and again this would work better if
+32:37 there wasn't a level of structure in the
+32:38 way but for the purpose of the atr
+32:40 indicator just go with it and that sets
+32:42 me up with a 1.4 to 1 reward to risk
+32:45 ratio this is how one of the ways that i
+32:47 would use the atr
+32:49 in order to place stop losses another
+32:51 way you can do this is by simply this is
+32:54 a more simple way is by saying okay i
+32:56 want a stop loss that is two times the
+32:58 atr indicator from my entry so that
+33:00 would be 134 from entry right
+33:05 and in order to get a two to one reward
+33:08 to risk ratio i want to have a 4
+33:10 times atr indicator for my target 134
+33:14 times 4 is 268
+33:16 and that would be a 2 to 1 reward to
+33:18 risk ratio and that would be the way
+33:21 your trade setup looks at this point
+33:22 you're giving yourself room for your
+33:24 stop loss and you're accounting for the
+33:25 volatility of the market in terms of
+33:28 finding targets as well those are the
+33:30 two ways i like to use the atr indicator
+33:32 let's now move on to the next
+33:34 favorite indicator that i have the
+33:36 second
+33:37 most valuable in my opinion which is
+33:39 moving averages moving averages are
+33:42 exactly what they sound like it is the
+33:44 average movement of price over a certain
+33:46 period of time so the red line you see
+33:48 on the screen right now is the 20 period
+33:50 moving average what that means is that
+33:52 this indicator took the closing price
+33:55 of the last 20 candles
+33:58 and then divided that number by 20 in
+34:00 order to plot this line on the screen if
+34:04 this moving average was to be 50 periods
+34:07 or look back period or length whatever
+34:09 it's defined as in your trading platform
+34:11 it may be slightly different if it's 50
+34:13 though what does that mean
+34:15 that means that this indicator took the
+34:17 closing price
+34:19 of the last 50 candles divided that by
+34:22 50 and that's how you get this line on
+34:25 your screen right here now in order to
+34:27 plot this on the chart it should be
+34:29 self-explanatory but you just go up to
+34:31 indicators
+34:32 here on trading view it's very easy you
+34:34 type in moving average without that
+34:37 weird vocal tone and then you go down to
+34:39 moving average and just plot it on the
+34:40 chart now there are three main ways i
+34:42 use moving averages let's go ahead and
+34:44 dive into those right now the first way
+34:47 that i like to use moving averages
+34:49 is to help me define trends so earlier
+34:52 in the video we talked about candlestick
+34:54 charts and a defining trend with swing
+34:56 highs and lows
+34:57 as i said about indicators earlier
+34:59 though indicators are there
+35:01 to help you clarify what price is
+35:04 actually doing so a moving average is a
+35:06 great objective way to define trend the
+35:09 way you would do that is if price is
+35:11 trading above whatever period moving
+35:14 average you choose for short term trends
+35:16 the 20 works great
+35:18 if price is above the 20 then i am in
+35:22 an uptrend
+35:24 and i'll do an example on the screen now
+35:26 for if price is below the 20 then i am
+35:29 in a downtrend
+35:30 and that's the way we would use a moving
+35:33 average a single moving average to help
+35:36 us define trend and the way we would
+35:37 trade based around that is we only look
+35:39 for buy trades while price is moving and
+35:42 creating new highs and lows above the 20
+35:44 period moving average for this short
+35:47 term trend and highly volatile trend if
+35:49 it's staying above the 20 moving average
+35:51 then a really high volatility trend
+35:53 great time to trade breakouts which
+35:54 we're gonna discuss later on in the
+35:57 video but
+35:59 the next way i like to use moving
+36:00 averages is as an area of value as you
+36:03 can see on the chart here yes this is
+36:05 cherry picked and it will not work every
+36:07 single time i'm not saying
+36:09 buy every time the market hits the 20
+36:11 period moving average trust me i've done
+36:13 that and it sucks it does not work
+36:15 that's why let me just break off for a
+36:17 second here that's the reason that we
+36:19 have to have a combination of all of
+36:21 these technical factors in order to
+36:22 create a profitable edge over the market
+36:24 in a profitable system we can't just use
+36:26 one but let's get back to the video this
+36:28 can add confluence to a trade when
+36:30 you're using
+36:32 this area of value with combinations
+36:34 like the previous level of resistance
+36:36 that was broken and candlestick patterns
+36:38 right but as i digress the 20 period
+36:42 moving average can act as a great area
+36:45 of value in short term trends as you can
+36:47 see on the chart here when the market
+36:49 pulls back to that moving average we get
+36:51 a pop out of it pulls back gets a pop
+36:53 out of it pulls back gets a pop out of
+36:54 it now in terms of using moving averages
+36:57 for
+36:58 identifying areas of value there are
+36:60 only three i would use and that is the
+37:01 20 period moving average we have right
+37:03 here
+37:04 the 50 period moving
+37:07 average that we have right here as you
+37:09 can see support
+37:11 provided area value out of the market
+37:13 and i bet this is going to land
+37:15 somewhere near the 200 or this may let's
+37:18 let's try it and the 200 period moving
+37:20 average so those are the only three i
+37:22 would use damn i was close those are the
+37:24 only three i would use as areas of value
+37:26 as you can see the 200 also provides
+37:28 resistance and support as well the
+37:30 reason those three work the best is
+37:32 because those are the top three moving
+37:33 averages used by traders around the
+37:36 world so you might as well align with
+37:38 them if there's gonna be a bunch of
+37:39 traders taking longs off the 200 period
+37:41 moving average
+37:42 that's gonna push the price up right so
+37:45 that's how i like to use moving averages
+37:47 as areas of value again not by
+37:49 themselves don't just buy because the
+37:51 market hits a moving average i got to
+37:53 combine that with things like structure
+37:55 support and resistance and candlestick
+37:56 patterns and other technical factors
+37:59 trend and other indicators in order to
+38:01 create that profitable edge the third
+38:03 way to use a moving average in your
+38:06 trading or the third most useful way
+38:09 that i personally have found is to use a
+38:11 moving average as a trailing stop the
+38:13 way that would work is maybe you decided
+38:15 you want to place a reversal trade after
+38:18 you saw something like this the market
+38:21 broke above
+38:22 a previous resistance right our trend
+38:24 continuation trade that we've talked
+38:26 about we got our higher high higher high
+38:28 higher low higher high now we're pulling
+38:30 back into that resistance let's say you
+38:32 place a trade there so your entry would
+38:35 be
+38:36 right here
+38:37 boom you enter the market and at this
+38:39 point
+38:40 you have a stop loss one atr right below
+38:44 the lows so let's say here's your stop
+38:46 i'm gonna color that red
+38:48 what you would do with the third way is
+38:51 use the moving average as a trailing
+38:53 stop so if you were just going for a
+38:55 regular two to one you'd probably be out
+38:56 of your trade right up here and that's
+38:59 great you know you got your two to one
+39:00 reward risk awesome but if you would
+39:02 have used the 20 period moving average
+39:04 as a trailing stop you could have got a
+39:07 little bit more out of this trade taking
+39:09 profits up here closer to a three or
+39:11 four to one reward to risk ratio so in a
+39:13 trending market using a moving average
+39:16 as a trailing stop can be highly
+39:18 beneficial to capture more of that trend
+39:21 and essentially capture more targets out
+39:23 of that particular
+39:25 trade so those by far my favorite two
+39:27 indicators the other indicator that we
+39:29 are going to go over although i barely
+39:32 use it is the rsi indicator because i do
+39:34 think there's a place for it when trying
+39:36 to trade reversals only
+39:39 when combined with other factors like
+39:41 structure higher time frame trend all of
+39:44 things that we're going to go over later
+39:45 in the video but we are going to discuss
+39:46 the rsi indicator right now the rsi
+39:49 indicator is considered by most traders
+39:51 as a reversal indicator when in fact
+39:53 it's actually a momentum indicator it
+39:56 tells you when price has been moving in
+39:58 a certain direction for a long period of
+40:01 time this is why we don't just
+40:04 sell when the market goes over ball and
+40:05 buy when the market goes oversold let me
+40:07 digress one more time
+40:09 with the rsi indicator most traders
+40:10 think that when the market uh price is
+40:13 above 70
+40:15 that that means it's time to sell in
+40:17 order to look for that possible reversal
+40:19 and when the price is below 30 on the
+40:22 rsi that means it's time to buy for a
+40:24 big reversal to the upside while this
+40:26 may work out sometimes without
+40:29 combining this with other technical
+40:30 factors it is a losing strategy other
+40:32 technical factors including major levels
+40:35 of structure trend on higher time frames
+40:37 things of that nature but as i said
+40:39 there is a place for the rsi indicator
+40:41 i'm going to go over this very briefly
+40:43 because i know how long this video is
+40:45 going to be already
+40:46 the place i see
+40:48 the rsi indicator is
+40:50 if we're at a previous level of major
+40:54 structure resistance when this market
+40:57 goes
+40:58 into an overbought scenario and if we
+41:01 have something called rsi divergence
+41:04 where price is making higher highs and
+41:06 the rsi is making lower highs
+41:09 then we get a candlestick pattern like
+41:11 an engulfing pattern that
+41:14 is an area where i believe the rsi is
+41:17 extremely useful
+41:19 outside of using this indicator as a
+41:22 confluence with multiple other technical
+41:24 factors i don't see it being as useful
+41:27 as things like the atr indicator and the
+41:29 moving average indicator but i did want
+41:31 to throw this on the screen here and
+41:32 throw it in with this video because i
+41:34 think it can be useful when used
+41:36 properly when used with divergence and
+41:38 higher time frame structure levels and
+41:40 trend but with that said that is going
+41:41 to do it for indicators next up we're
+41:43 moving on to how we actually enter the
+41:46 market we're talking candlestick
+41:48 patterns chart patterns breakout
+41:50 patterns the real nitty gritty i'll see
+41:52 you guys there
+41:56 candlestick patterns are candlesticks
+41:58 that form in a very specific way in
+42:01 order to help us determine
+42:02 what price is likely to do next you may
+42:05 have heard of some of these before
+42:07 candlestick patterns like the engulfing
+42:08 pattern are very popular
+42:11 hammer and shooting star candles are
+42:13 extremely popular and there are tons of
+42:15 candlestick patterns out there feel free
+42:17 to go study all of them but it's
+42:19 unnecessary because what i'm going to do
+42:21 right now is give you my favorite three
+42:24 candlestick patterns that i use in my
+42:26 own personal trading but before we do
+42:28 that let's talk about how we use these
+42:30 candlestick patterns candlestick
+42:31 patterns can be used to help us spot
+42:33 reversals they can be used to help
+42:35 provide clarity on market sentiment and
+42:38 they can be used for entry reasons and
+42:40 trend continuation and reversal trades
+42:43 that's what i normally use them for and
+42:46 now let me show you the three
+42:48 candlesticks that i use most often the
+42:50 first one is called the 382 candle or
+42:53 38.2 percent candle and you're gonna
+42:55 understand why in a second you may be
+42:57 looking at these going
+42:58 man steven that looks like a hammer or a
+43:00 tweezer top and that looks a lot like a
+43:02 shooting star why are you calling it a
+43:04 38.2 candle because the name of the
+43:07 candlestick pattern does not matter let
+43:10 me explain the reason i call this a 38.2
+43:13 candle is because the role that i have
+43:15 for this pattern and what it shows us is
+43:19 that
+43:20 price or buyers the market itself
+43:23 meaning all of their participants
+43:25 have pushed this market all the way down
+43:28 to the bottom of this wick remember when
+43:30 we talked about candlestick charts at
+43:32 the very beginning of the video
+43:33 price moved all the way down to here but
+43:36 what happened after price moved down
+43:38 there
+43:39 buyers came in and took control pushing
+43:42 us all the way back up
+43:44 near the highs this is a huge bullish
+43:48 sign for me and a reason to expect
+43:51 bullish pressure afterwards in any
+43:53 particular market the reason it's called
+43:54 a 38.2 candle is because in order to
+43:57 objectively identify these candles the
+44:00 only thing i do to make this extremely
+44:02 simple and let me talk about the reason
+44:04 i do this first if you ask people what a
+44:07 hammer candlestick is or you show them a
+44:09 chart i'll put a chart on the screen and
+44:11 ask is this a hammer
+44:13 or is
+44:14 this a hammer candlestick you may get
+44:16 two different answers what i'm trying to
+44:18 say is that candlestick patterns unless
+44:20 you have rules for them are subjective
+44:23 and in order to have consistency in our
+44:25 trading we have to be objective so an
+44:27 objective rule i have for the 38.2
+44:30 candle is that i pull
+44:33 a fibonacci retracement from the swing
+44:35 low of the candle itself to the high
+44:38 of the candle itself as long as the
+44:40 entire body of that candle is above the
+44:43 38.2 retracement then i count this as a
+44:47 valid 38.2 percent candle and i count
+44:50 this as a candle that's showing me
+44:51 buying pressure you guessed it it's the
+44:54 exact opposite for
+44:56 a bearish version of this pattern a
+44:58 bearish version of the 38.2 candle what
+45:01 do you think i'm gonna do to identify
+45:02 this pattern in an objective way i'm
+45:05 taking a fibonacci retracement from the
+45:07 top of that candle the high
+45:10 down to the low and as long as
+45:12 the entire body of that candle
+45:15 is below the 38.2 retracement then i
+45:19 know that selling pressure is likely to
+45:21 come into the market again the way we
+45:24 use these types of candles is if this
+45:26 was to occur at the top of an uptrend it
+45:29 might be a sign of a reversal if this
+45:31 was to occur in a downtrend on our
+45:34 pullback it might be a sign that we're
+45:36 about to continue in trend we're going
+45:37 to talk about that on a live chart after
+45:39 i go through the other two candlestick
+45:41 patterns so next after the 38.2 candle
+45:44 we have the engulfing candle this is a
+45:46 candle you've probably heard of and you
+45:48 may already know how to identify but in
+45:50 the forex market the way i identify an
+45:53 engulfing candle is a candle that has a
+45:56 larger body than the previous candle and
+45:59 that changes colors so for a bullish
+46:01 engulfing pattern i need to see that the
+46:03 previous candle was red that the next
+46:05 candle is green and that the green
+46:07 candle has a larger body
+46:10 than the previous candle that is a
+46:12 bullish engulfing candle for me we'll
+46:14 take a look at a bearish engulfing on a
+46:16 chart so i'm not going to have to do
+46:18 that right here so
+46:20 next up we have the close above and
+46:22 close below candle again all these
+46:24 candles are used in the same way they're
+46:27 all either going to be used to help you
+46:28 identify reversals market sentiment or
+46:31 help you
+46:32 enter on trend continuation trades here
+46:35 we have close above and close below
+46:36 candle pretty self-explanatory but a
+46:39 close below candle would be a candle in
+46:41 which the close
+46:43 of that candle is below the low
+46:47 of the previous candle as long as that
+46:50 happens that to me is showing selling
+46:52 pressure and the opposite would be true
+46:55 in the bullish direction we would have
+46:56 it close above again we'll take a look
+46:58 at that down on the chart but right now
+46:60 let's go take a look at a few live
+47:01 examples of the 38.2 candle first so
+47:05 here we have a good example of a 382
+47:07 candle or 38.2 percent candle and what i
+47:10 want to do is explain to you how all of
+47:12 these things are already coming together
+47:14 and we haven't even hit the end of the
+47:15 video yet what have we learned about
+47:16 trend trend is when the market is making
+47:20 new higher lows and higher highs what
+47:24 have we learned about indicators when
+47:26 the market's above the 20 period moving
+47:27 average we are in a highly volatile up
+47:30 trend what have we learned about support
+47:32 and resistance the previous level of
+47:35 resistance
+47:36 is likely to become support right
+47:39 now with all of that in mind what did we
+47:41 just learn
+47:43 a specific candlestick formation called
+47:46 the 38.2
+47:47 candle look right here does this candle
+47:49 have a long wick let's talk about the
+47:51 psychology behind it really really
+47:53 quickly the candle opened here
+47:56 sellers pushed it all the way down to
+47:58 the bottom of the wick but buyers took
+47:60 back over as soon as they happened as
+48:02 soon as that happened as soon as the
+48:03 sellers said we're pushing this market
+48:05 down buyer said hell nah we're pushing
+48:08 it back up and they did we close up here
+48:11 closer to the highs this happened while
+48:13 in an uptrend and
+48:15 at our area of value being this previous
+48:18 resistance level now
+48:20 let's make sure this is a 38.2 percent
+48:23 candle we have to use a fibonacci
+48:25 retracement we're pulling it from the
+48:26 low of the candle
+48:28 to the high of the candle
+48:29 and once we do that is this candle the
+48:32 entire body of it above the 38.2
+48:36 retracement it is therefore objectively
+48:40 we have a reason to enter this market
+48:41 that's what i was talking about when i
+48:43 said these can be used for entries into
+48:47 a long-term trend so in this case we
+48:50 have a long-term uptrend we have a
+48:51 market at an area of value and we get
+48:53 our specific entry reason showing us
+48:55 buying pressure now again we're
+48:57 combining everything so let's put on our
+48:59 position tool what if we say okay one
+49:02 atr how do we play stops with the
+49:04 volatility of the market that we're
+49:06 trading right now in the aussie canada
+49:08 daily chart the atr or average true
+49:11 range is 66. so let's go down to our
+49:14 swing low to our swing low is right at
+49:17 47 pips that plus 66 is 113 pips so we
+49:21 have a 113 pip stop loss on this
+49:24 specific trade and let's say we want to
+49:27 use two times that atr as our target 66
+49:30 times 2 is 132. so move that up to 132
+49:35 and we now have our trade setup let's
+49:38 click play and see what happened
+49:41 boom hit targets no problem for about a
+49:43 1.2 to 1 reward to risk ratio i wanted
+49:46 to do that entire scenario just to show
+49:48 you how everything is coming together if
+49:50 you liked that
+49:51 then make sure to go ahead and smash
+49:54 that like button you've been watching
+49:55 this bad boy for like 45 minutes now i
+49:57 know you've gotten at least some value
+49:58 out of it so go ahead and click that
+50:00 like button for me go ahead and comment
+50:02 as well if you're still here because
+50:03 that is amazing all right so that is our
+50:05 382 candlestick pattern let's talk about
+50:08 how we can use it for reversals and just
+50:10 to show you that it doesn't always work
+50:13 i have no idea i've not looked at this
+50:14 data yet this might work as a reversal
+50:17 and it may not but right here what do we
+50:19 have
+50:20 we have a 382 candle at the top
+50:23 of an uptrend if this market happened to
+50:25 be overbought on the rsi check it out it
+50:28 is
+50:29 combining other technical factors
+50:31 looking left for resistance we're not
+50:32 quite at a level of resistance right now
+50:34 but this would be an example of the 382
+50:36 candle and why would it be an example of
+50:38 that candle because if i pull a
+50:39 fibonacci retracement from the top of
+50:42 this candle down to the low of this
+50:44 candle
+50:45 is the entire body below the 38.2
+50:48 retracement yes this is showing a
+50:50 selling pressure in the same way we
+50:51 would just set our stop loss one atr
+50:53 above this candle here and then have a
+50:56 target somewhere near these levels of
+50:58 support may not work out or then again
+51:01 if we had our targets down at this level
+51:03 of support then it would have worked out
+51:05 we would have hit those targets right
+51:06 here so this is how we can use the 38.2
+51:10 percent candle to help us with entries
+51:12 on
+51:13 trend continuation trades and to help us
+51:16 identify possible reversals let's take a
+51:18 look at a couple of live examples of the
+51:20 engulfing candle as well as the clothes
+51:22 above close below candle but essentially
+51:25 they all have the same use they're all
+51:27 going to be used either to spot
+51:28 reversals or as possible entries and
+51:30 trend continuation trades to ride the
+51:32 trend up even further let's go ahead and
+51:34 look at the engulfing candle on live
+51:36 charts right now while we were on the
+51:38 whiteboard we looked at a bullish
+51:40 example of the engulfing candle so here
+51:42 we're going to look at a bearish example
+51:43 and again i want to i want you to see
+51:45 the things that are coming together on
+51:46 this trade it is a winning trade yes
+51:48 it's cherry picked but it has a very
+51:50 good merit behind it because of the fact
+51:53 that let's do this one more time what
+51:54 kind of trend are we in
+51:56 right now
+51:57 well according to the 20 period moving
+51:59 average we're definitely in a downtrend
+52:00 price is below it are we making new lows
+52:03 and new lower highs below the 20 period
+52:05 moving average yes we are here's our
+52:06 last low new lower low here's our last
+52:08 high lower high this could be our next
+52:11 lower high we are at what
+52:14 the 20 period moving average is that an
+52:15 area of value or possible area of
+52:18 resistance yes it is all of those coming
+52:21 together and then
+52:23 the entry pattern we can try to use in
+52:25 trend continuation type trades is what
+52:28 this engulfing candle as you can see
+52:29 here an engulfing candle as i explained
+52:32 earlier is just a candle in the forex
+52:34 market at least whose body is larger
+52:37 than the previous candle and i need a
+52:39 color change green to red that's a color
+52:41 change is the red body
+52:43 larger than the green body it is
+52:45 therefore we have a valid bearish
+52:47 engulfing candle here for possible entry
+52:50 into this trend continuation setup
+52:52 pushing the market further down and
+52:55 showing us selling pressure next up
+52:57 we're gonna take a look at the example
+52:59 of the clothes above candle let's take a
+53:01 look at that now
+53:02 here is a good example of a close below
+53:04 candle this big red candle what happens
+53:07 here we close below the low of the
+53:09 previous candle and we do so the wear is
+53:13 very important like i said you want to
+53:14 do it in areas of value right we don't
+53:17 want to just trade random clothes above
+53:19 and close below candles that's not a
+53:20 profitable strategy we have to combine a
+53:22 number of technical factors in order to
+53:25 create a profitable strategy so in this
+53:27 case what we have is the top
+53:29 of an uptrend this market's been heading
+53:31 higher what you can't see yet we know
+53:34 this is a valid close below right you
+53:35 understand that i hope that a close
+53:37 below is nothing more than a candle that
+53:39 closes below the low of the previous
+53:41 candle the opposite's true for a close
+53:43 above but i want to show you how
+53:45 everything comes together yet again
+53:46 because this happening in the middle of
+53:49 nowhere like it did right here is
+53:51 irrelevant i'm not trading this just
+53:53 because we have a close below candle no
+53:55 i want to trade these in
+53:59 areas of values such as previous
+54:02 levels of resistance as you can see my
+54:05 green or not green sorry my gray box
+54:07 here is showing that this was a level of
+54:10 previous resistance that pushed the
+54:11 market around a ton now that we're back
+54:14 to this level i have an area of value
+54:17 this is another good example of how to
+54:19 use the rsi indicator here we have
+54:23 a overbought situation
+54:25 and what do we have we have higher highs
+54:27 on price but what's the rsi doing if you
+54:30 remember from the indicators portion of
+54:31 the lesson what we were talking about in
+54:33 terms of divergence is higher highs on
+54:35 price and lower highs on the
+54:37 is that what we get here yes it is so
+54:40 with all of these factors coming
+54:41 together it's a pretty good opportunity
+54:43 to try to use our close below candle as
+54:46 an entry on this trade doing so would
+54:48 look something like this
+54:51 we have an entry at the close of that
+54:52 candle the atr is 77 so we have 98 plus
+54:56 77 we're going to go 177 to make this
+54:58 easy math 177 for our stop loss
+55:04 we're going to put a target down at the
+55:05 previous level of support which is right
+55:08 here
+55:10 and we're going to click play to see
+55:11 what happens here on this specific trade
+55:14 as you can see the market pushes down
+55:16 now here's a good reason why we use that
+55:19 atr for our stop loss if we used a 10
+55:21 pip stop
+55:22 above our swing high do you see how
+55:25 easily we would have been stopped out by
+55:27 this wick instead we used the atr
+55:29 indicator combining all of our good
+55:31 technical factors to help us have a
+55:34 positive trade here so with that said
+55:37 that's going to do it for the
+55:38 candlestick patterns portion and next up
+55:41 something i like even more than
+55:43 candlestick patterns and that is
+55:45 chart patterns so stick around i'll show
+55:47 you my favorites and how i use them in
+55:49 the market to help you better understand
+55:51 the entirety of technical analysis even
+55:54 more so than you already do i'll see you
+55:56 in just a second
+56:01 unlike candlestick patterns that form
+56:03 with between one to maybe a few candles
+56:06 a chart pattern is going to form with
+56:08 between 10 to maybe 50 candles and what
+56:11 they are are identifiable patterns that
+56:14 like candlestick patterns can give us an
+56:16 indication of possible reversals can
+56:18 give us an indication of market
+56:20 sentiment and can help us identify
+56:23 possible entries in the market
+56:26 chart patterns are by far my favorite
+56:28 way to enter trades and luckily
+56:31 even though there are hundreds of chart
+56:33 patterns and feel free to go study as
+56:35 many of them as you would like to find
+56:37 the ones that fit your trading style
+56:38 best i personally
+56:40 use one type of chart pattern more often
+56:44 than any others and for the most part
+56:45 only utilize this one chart pattern in
+56:48 my own trading and they are double
+56:50 bottoms and double tops i said they're
+56:52 one i know that's two but they're
+56:53 essentially the same thing just flipped
+56:56 upside down so before we go through the
+56:58 way i utilize double bottoms and double
+56:59 tops in my trading we need objective
+57:02 rules for this the same way we had
+57:03 objective rules for candlestick patterns
+57:05 we have to have objective rules for
+57:08 chart patterns as well so these double
+57:09 tops and double bottoms are going to
+57:12 have objective rules and that's what
+57:13 we're gonna discuss right now is the
+57:15 objective rules for these patterns for a
+57:17 double bottom that's what we're looking
+57:19 at right now here on the euro yen for
+57:21 this pattern what i'm looking for and
+57:23 the way it looks on a chart sorry i
+57:25 didn't do that before the way it looks
+57:26 on a chart is a market that comes down
+57:29 creates a level of support
+57:31 then bounces up to a level of resistance
+57:34 but instead of continuing down in this
+57:37 downtrend we come down we re-test this
+57:39 level of support
+57:40 and we're supported yet again so much so
+57:43 that we push up enough to
+57:46 break and close above what is called the
+57:49 neckline so this is bottom number one of
+57:51 a double bottom bottom number two of a
+57:53 double bottom this is referred to as the
+57:56 neckline and that is the
+57:58 initial pullback from the first bottom
+58:00 that we need to break in order to
+58:02 classify this as an actual double bottom
+58:05 so a way that most traders enter this is
+58:08 either by
+58:09 entering exactly
+58:11 as the market breaks that neckline or
+58:14 one of my favorite ways to enter and the
+58:16 way we're going to talk about and
+58:17 discuss entering today is waiting for
+58:20 the market to break and close above that
+58:21 neckline and then getting a pull back
+58:24 into that neckline the reason i trade
+58:26 double bottoms like this is because i
+58:28 can get smaller stops therefore having a
+58:30 larger reward to risk ratio on these
+58:32 types of trades so that is how we spot
+58:35 double bottoms let's go over how we spot
+58:37 double tops first and then i'm gonna
+58:39 talk about how i actually use these
+58:41 patterns to consistently make badass
+58:44 trades in my own trading let's check out
+58:46 a double top though so a double top
+58:49 is going to be when the market pushes up
+58:51 to a level of resistance
+58:54 then pushes down in our initial pullback
+58:57 but instead of continuing this uptrend
+58:59 we now test that level of resistance
+59:01 once more and find resistance yet again
+59:04 the market then
+59:05 breaks through
+59:07 the neckline so on a double top we have
+59:09 top number one right here we have top
+59:12 number two right here and the support
+59:15 level that was created after top number
+59:17 one is known as our neck line we need
+59:21 that neckline to break to validate that
+59:23 this is actually a double top and the
+59:25 way i said we're going to be trading
+59:26 these today is by waiting on a pullback
+59:29 after that validation after that break
+59:31 we want to see a pull back
+59:33 into
+59:35 our level of support and that's where
+59:37 we're going to be placing possible
+59:38 trades and looking for the continuation
+59:40 down now before we get into how i use it
+59:43 i know i said we're going to right after
+59:44 this i want to talk about those
+59:45 objective rules so the objective rules i
+59:48 have for a double bottom let's actually
+59:49 start there
+59:50 is
+59:52 i need to see
+59:54 the first bottom
+59:55 and the pullback at the point that i see
+59:59 this first bottom
+60:01 and a pullback what i do is place a box
+60:04 my box
+60:06 is going to be let me make this way way
+60:08 more easy hold on here we go okay so at
+60:11 this point it doesn't look like a double
+60:12 bottom right but i need an objective
+60:14 rule for how i'm going to enter a double
+60:15 bottom so what i do
+60:17 at this point whenever i see a bounce
+60:18 like this is i place a box
+60:21 from
+60:22 the lowest bodies of this first low to
+60:25 the lowest low of this first low that is
+60:28 what i call my termination point what i
+60:30 want to see is the market re-test this
+60:32 point
+60:34 a candle can close inside of this area
+60:37 a wick can go past this area we could
+60:39 see
+60:40 nothing but the wick of a candle touch
+60:43 this area all of that i would consider a
+60:46 valid double bottom what i would not
+60:48 consider a valid double bottom is if we
+60:50 get a candle but the wick doesn't touch
+60:53 my area or if we get a pullback and we
+60:57 see a candle that closes all the way
+60:59 below my zone those two situations are
+61:02 no longer a valid double bottom for me
+61:05 so those are my objective rules for a
+61:06 double bottom we'll click play here and
+61:09 see what the market does as you can see
+61:10 we've now entered into my termination
+61:12 zone we have not closed below it
+61:14 therefore we have a valid double bottom
+61:16 so far still is this valid yes
+61:19 no candles closed below my zone
+61:21 therefore i'm still in considering this
+61:24 a valid double bottom the next thing i
+61:26 need to see is a break of this neckline
+61:30 once i see that like we do right there
+61:32 i'm then waiting
+61:34 for this market to pull back to that
+61:36 neckline to place my possible entry once
+61:40 we do that
+61:41 and pull back to the neckline i want to
+61:43 see buying pressure for me buying
+61:45 pressure is nothing more
+61:47 than a green candle
+61:49 once i see buying pressure here's i'm
+61:51 just explaining to you exactly how i
+61:53 trade these double bottoms or exactly
+61:55 how a lot of people trade them i trade
+61:57 them slightly differently but for the
+61:58 purpose of this video this is what we're
+61:59 going to talk about so
+62:01 i would place an entry there we have a
+62:02 17 pip
+62:04 atr right now so 17 plus 30 is 47
+62:08 47 pips and i want to target my next
+62:11 level of resistance which is right up
+62:13 here in this area so at this point we
+62:16 have our trade setup we've had buying
+62:18 pressure after a double bottom has been
+62:21 confirmed by the breakout and a pullback
+62:23 to the neckline plus buying pressure
+62:25 okay cool we're in the trade let's see
+62:27 what happens
+62:31 eventually pushing up down up down this
+62:34 is the reality of trading guys you will
+62:36 be
+62:37 tortured emotionally during situations
+62:40 like this but it's just what happens
+62:41 sometimes while we're trading and there
+62:43 we go
+62:44 finally hitting
+62:46 targets you have to have emotional
+62:48 fortitude that's something unfortunately
+62:49 we're not gonna have time to discuss in
+62:51 this video because it is going to be
+62:52 well over an hour long i already know
+62:54 that but
+62:55 that is how i would trade the double
+62:57 bottom the double top would be the exact
+62:59 opposite of that we'll go over that
+63:01 really quickly you should have a pretty
+63:02 good idea by now but here on the double
+63:04 top the only difference is i am putting
+63:07 a box
+63:08 let's actually does it sound like i'm
+63:09 saying pudding
+63:11 it does to me let's put a
+63:13 box right there so now what i'm waiting
+63:15 for for a double top is the market to
+63:17 push up into an area of resistance and
+63:19 have a pullback once i have that
+63:21 pullback i'm placing a box from the
+63:24 highest bodies of the first top to the
+63:28 highest wick of the first top this is
+63:30 what i call my terminations on i want to
+63:32 see a candle that at least touches that
+63:34 zone but what i cannot see is a candle
+63:37 that closes above this zone a candle can
+63:40 close inside of the zone a wick can go
+63:42 past the zone the only thing i cannot
+63:44 see is either a candle not touching it
+63:46 at all or a candle closing above it so
+63:48 with that said click play you already
+63:49 know what this turns out like yes we
+63:51 have a valid double top and yes we broke
+63:53 the neckline the way i would trade this
+63:55 is by waiting on selling pressure at the
+63:58 neckline as the market pulls back up
+64:00 clicking play yet again
+64:02 selling pressure would be this red
+64:03 candle
+64:04 stop loss at that point would only need
+64:06 to go above our swing high and then we
+64:08 could target whatever we needed to
+64:10 pushing lower
+64:11 and that my friends is how i use the
+64:14 double top and double bottom strategy so
+64:17 now
+64:18 you have the rules based approach i take
+64:20 to spot these patterns the way i enter
+64:22 them is with buying pressure at the
+64:23 neckline after the break
+64:26 the other thing you need to know about
+64:27 these patterns is they work best
+64:28 whenever you're aligning yourself with
+64:30 higher time frame trends so let's say
+64:32 you're trading these patterns on an
+64:35 hourly chart if you're trading a double
+64:37 bottom on the hourly chart and what i
+64:38 mean by that is you actually see the
+64:40 double bottom itself on an hourly chart
+64:43 you want to make sure that the daily
+64:44 chart is in an uptrend so that way you
+64:47 are aligned with a daily chart uptrend
+64:50 while trading a double bottom on a one
+64:52 hour chart the opposite is true for a
+64:55 downtrend and a double top if you're
+64:57 trading a double top on let's say the
+64:58 one hour chart you want to make sure
+65:01 that you are aligned with the daily
+65:03 chart trend you want to make sure the
+65:04 daily chart is actually in a downtrend
+65:07 while you're trading that double top on
+65:09 a lower time frame this is going to add
+65:11 an amazing amount of accuracy to your
+65:13 double top and double bottoms trade
+65:15 double bottom trades it'll also add
+65:17 accuracy to any other chart patterns
+65:19 that you decide you want to add to your
+65:21 trading arsenal
+65:23 so that's gonna do it for the chart
+65:24 patterns portion of this lesson next up
+65:28 we got breakout patterns so we're gonna
+65:30 go ahead take a look at some breakout
+65:31 patterns and how i like to use them in
+65:32 my own trading to make the best trading
+65:35 decisions possible
+65:36 i'll see you there
+65:41 breakout patterns are when the market
+65:43 goes from a low period of volatility to
+65:46 a much higher period of volatility we
+65:48 see that a lot on uptrends and
+65:50 downtrends what we see is impulsive
+65:52 moves the market makes a large move to
+65:54 the upside and then we see a small
+65:56 period of consolidation before the next
+65:58 large move to the upside we call these
+65:60 flag patterns we're going to talk about
+66:01 those in just a second we also see this
+66:03 in the form of what i trade and call and
+66:06 what is called i guess you could say
+66:08 ascending and descending wedges what
+66:10 this means an ascending wedge is when
+66:12 price has a level of resistance that it
+66:14 cannot get above but as it's testing
+66:17 that level of resistance the support
+66:20 level is rising so that means that
+66:22 buyers are coming in sooner and sooner
+66:24 at higher and higher prices until
+66:26 eventually that pattern breaks out to
+66:28 the upside and a descending wedge is the
+66:30 opposite we have a level of support we
+66:32 have lower highs coming in showing that
+66:35 sellers are stepping in sooner and
+66:36 sooner at lower and lower prices and
+66:39 eventually
+66:40 that breakout level gives way to what we
+66:43 call an ascending and descending wedge
+66:45 breakout pattern those are the two
+66:47 breakout patterns i personally use the
+66:49 most there are many more breakout
+66:51 patterns that you are free like
+66:52 everything else in this video to go
+66:54 study on your own but i want to talk
+66:56 about the ones i'm actually familiar
+66:57 with and the ones that i personally use
+66:59 so let's take a look first off
+67:01 at flag patterns let's talk first how do
+67:03 we use flag patterns we now know what
+67:05 flag patterns are how do you use them
+67:08 well i use them to capitalize on
+67:11 volatile trends what did we talk about
+67:13 earlier a volatile trend
+67:15 oftentimes stays above the 20-period
+67:18 moving average as you can see on the
+67:19 chart here we have price staying above
+67:21 the 20-period moving average so the way
+67:23 i like to use
+67:25 a flag pattern is if we are staying
+67:27 above the 20-period moving average and
+67:30 we've just had an impulsive move to the
+67:32 upside then i want to draw out a flag
+67:35 pattern on my period of consolidation
+67:38 after that period of consolidation we
+67:40 get what is known as a breakout candle
+67:43 this breakout candle breaks the top
+67:45 trend line of that period of
+67:46 consolidation and this is when most
+67:48 traders decide to enter on a flag
+67:51 pattern trade i'm going to give you some
+67:52 specific rules in just a second but
+67:54 let's take a look at one more example we
+67:56 have another situation here where the
+67:58 market's continuing in trend we make an
+67:60 impulsive move that breaks above
+68:01 previous resistance we then see this
+68:04 market have a period of consolidation
+68:08 this pullback that as you can see looks
+68:10 like a flag right we have the poll which
+68:13 is normally the amount of price the
+68:15 impulsive leg before the period of
+68:16 consolidation we have a small period of
+68:19 consolidation then we have our breakout
+68:21 candle and the market continues in that
+68:24 uptrend this happens time and time again
+68:26 in volatile trends and that's how we can
+68:28 take advantage of flag patterns and
+68:30 volatile trends now
+68:32 just as with everything in our trading
+68:34 we need to have some objective rules
+68:36 here so for me one of the best objective
+68:39 rules i have found when trading flag
+68:41 patterns is that i want to only trade
+68:44 these patterns
+68:45 when they happen
+68:47 above
+68:48 or near
+68:50 the 20 period moving average that's the
+68:52 only time i can actually place trades
+68:55 based on flag patterns because the 20
+68:57 period moving average acts as my filter
+68:60 for highly volatile trends and i only
+69:02 want to take flag pattern breakout
+69:04 trades if the trend is highly volatile
+69:06 because that's my best chances of having
+69:09 a move higher and for stops and targets
+69:12 we'll go and discuss those you should
+69:13 have a pretty good idea where do you
+69:14 think i would put stops and targets if
+69:16 my entry candle is this breakout candle
+69:19 right here what do you think i would do
+69:20 for stops
+69:22 i would have my stop loss below the
+69:24 previous low by what
+69:27 one atr as we discussed earlier so let's
+69:29 go ahead and set this trade up it would
+69:31 look something like this
+69:33 and a target up here at the previous
+69:37 level of resistance right here so at
+69:40 this point you know exactly how i trade
+69:43 bullish flags this video has gotten well
+69:46 over an hour long so i'm not going to do
+69:47 an example of a bearish version of this
+69:49 just flip it upside down it's literally
+69:51 the same exact thing in the opposite
+69:53 direction in terms of a bearish flag
+69:56 pattern we'd be waiting on the market to
+69:57 head down with an impulsive move head
+69:59 down with an impulsive move we would be
+70:01 trading this small period of
+70:02 consolidation on a breakout
+70:05 of that period of consolidation to the
+70:07 downside we'd be selling or going short
+70:10 so that is
+70:12 again how i trade flag patterns let's
+70:15 take a look now at another breakout
+70:16 pattern that i really enjoy using which
+70:18 is the ascending and descending wedge
+70:22 here is an ascending wedge and unlike
+70:24 flag patterns that take just a few
+70:26 candles to set up these types of
+70:28 patterns normally take anywhere between
+70:31 20 and 50 maybe even 100 candles to
+70:33 actually set up their larger patterns
+70:35 but essentially what we're looking for
+70:37 with a wedge pattern is a level of
+70:40 resistance
+70:41 that the market is having trouble
+70:43 getting past but at the same time we're
+70:46 having trouble getting past this level
+70:47 of resistance we want to see sellers
+70:50 stepping in at higher prices what this
+70:52 is showing us is that excuse me i said
+70:55 sellers i've met buyers we don't see
+70:57 buyers stepping in at higher prices what
+70:59 this is showing us is that buyers are
+71:01 more and more interested in this
+71:03 currency pair stock crypto whatever it
+71:05 may be they're more interested in higher
+71:08 prices and as we continue to make these
+71:09 higher lows the not inevitable but
+71:12 likely scenario is that eventually we
+71:15 bust through this level of resistance
+71:18 because sellers eventually give up
+71:21 trying to push the market down from this
+71:24 level of resistance as their pushes down
+71:26 gets smaller and smaller and we get
+71:28 higher and higher lows they eventually
+71:30 give up and when they do it looks
+71:33 something like this we get a breakout of
+71:36 that level now one of my favorite ways
+71:38 to trade this is on the pullback almost
+71:41 like the double top and double bottom we
+71:43 were looking at earlier but a lot of
+71:45 traders trade on the breakout candle
+71:47 that we can see right here the way i
+71:49 like to trade them is after this
+71:51 breakout i like to wait for a pullback
+71:53 back into my zone
+71:55 of resistance when i get that pullback i
+71:58 look for buying pressure what do i
+71:59 define as buying pressure a green candle
+72:02 so once i pull back to that zone and get
+72:04 a green candle that is when i
+72:06 personally we'll enter the trade so now
+72:09 we have a pull back into the zone
+72:10 waiting for a green candle boom
+72:12 personally i would be entering into the
+72:14 trade here we'll go ahead and do the
+72:15 trade setup we've had all of our rules
+72:17 met for an ascending wedge we have a
+72:19 level of resistance that is acted as
+72:21 resistance multiple times we have rising
+72:24 support levels coming into that level of
+72:27 resistance we now have a breakout of
+72:29 that level and a pullback to
+72:32 that level of resistance at this point
+72:34 yet again whenever i find buying
+72:35 pressure here that is when i want to
+72:37 place a trade because of the fact that i
+72:40 waited for the pullback i can now have a
+72:42 much smaller stop loss based on this
+72:44 previous swing low
+72:47 so i have an atr of 36 pips on my entry
+72:50 candle i want to be 36 below
+72:53 my swing low so 39 let's go 40 plus 36
+72:56 is 76 pips
+72:58 76 pips would be about right here
+73:01 with that being the case where is my
+73:03 target going to go if i
+73:04 place targets based on structure the
+73:06 next level that looks to be
+73:10 a major level of structure support or
+73:12 resistance is right there so let's see
+73:14 what that would look like do i get more
+73:16 than a one to one reward risk i get
+73:18 about a one-to-one reward to risk ratio
+73:20 maybe move stops at break even when the
+73:22 market hits that price right and then
+73:23 continue with the position let's see
+73:25 what happens
+73:26 we push up
+73:27 we push back down stopped out for break
+73:29 even or
+73:30 we watch the market continue and
+73:31 eventually push higher but that
+73:34 regardless of how that trade worked out
+73:36 is how i would be trading ascending
+73:39 wedges and the exact opposite is true
+73:41 again this video is getting very long so
+73:43 just flip that over what we're looking
+73:45 for for a
+73:47 bearish version a descending triangle is
+73:50 nothing more than a level of support
+73:51 that's hit multiple times while we have
+73:54 falling resistance levels or falling
+73:56 swing highs falling swing highs plus the
+73:58 same level of support is going to give
+74:01 us a descending triangle descending
+74:03 triangles once broken to the downside
+74:06 are likely to continue in that direction
+74:08 personally i wait on this pullback to
+74:10 come back into that level sometimes it
+74:12 doesn't happen and i miss out on some
+74:14 trades but it gives me a better reward
+74:16 to risk setup so i like to wait on that
+74:18 pullback in terms of getting a better
+74:20 reward to risk on these trades so
+74:25 i would love to be able to tell you that
+74:28 this is all you need and now you can go
+74:31 out there and trade and make money quit
+74:33 your day job and you'll be good to go
+74:35 from here on out
+74:36 unfortunately
+74:38 that is not the case unfortunately
+74:41 just understanding technical analysis
+74:43 isn't enough although in this video i
+74:45 did share everything you need to know
+74:47 about technical analysis i did not and
+74:49 was not able to in one video share
+74:52 everything you need in order to be a
+74:54 consistently profitable trader but
+74:56 luckily we do have some space available
+74:60 in our mentorship program so if you
+75:02 would like to learn
+75:04 the exact combination of technical
+75:05 factors i use that i call a strategy the
+75:07 exact strategies that i use every single
+75:09 day in the market if you would like
+75:11 mentorship from me personally with any
+75:13 questions you have about the course that
+75:15 we have that we offer or about forex in
+75:18 general if you would like to receive a
+75:19 video every single week of the trade
+75:21 setups that i'm looking to take
+75:23 throughout that week along with much
+75:26 much more including an entire course
+75:28 that goes over the other two huge
+75:30 aspects of trading outside of technical
+75:32 analysis which are trading psychology
+75:35 and risk management if you want access
+75:37 to all of that and you want to speed up
+75:39 your journey to becoming a consistently
+75:41 profitable trader then there's a link
+75:43 below to a very discounted price on the
+75:46 eap training program we're actually
+75:48 running the black friday sale again and
+75:50 the reason is because well mostly i'm
+75:53 just too lazy to create a new sales page
+75:54 and i want to give you a discount for
+75:56 watching this entire over an hour long
+75:58 video so if you're interested in that
+75:60 you get everything that i've ever made
+76:02 in terms of paid content for 697
+76:05 or for like three payments of 297 if you
+76:08 can't afford the whole 697 we do have a
+76:11 payment option you can learn all about
+76:12 the program what it includes and how you
+76:15 can get access to it by clicking the
+76:17 link in the description labeled eap
+76:18 training program if not that is totally
+76:21 fine too you now have everything you
+76:22 need to know about technical analysis
+76:24 combine some of these technical factors
+76:26 to create your own strategy take that
+76:28 strategy back test it create risk
+76:30 management plan around it and
+76:33 work on your trading psychology demo
+76:34 trade for a while so that you get
+76:36 confident and consistent
+76:38 probably you need to look up some videos
+76:39 on this if i was you i would literally
+76:41 go
+76:41 on youtube look up risk management if
+76:43 you only know technical analysis now and
+76:45 you're a complete beginner go on youtube
+76:46 look up risk management look up trading
+76:48 psychology try to implement those into
+76:51 all everything that you've already
+76:52 learned then create a strategy out of
+76:54 everything you've already learned by
+76:55 combining a bunch of these technical
+76:56 factors and try demo trading that for a
+76:59 while to see if you can actually create
+77:01 a profitable three months with a
+77:03 rules-based strategy if you can hats off
+77:06 to you you're doing better than 95 of
+77:08 traders and then you can choose when you
+77:10 would like to take your trading live as
+77:12 i said we do have the eap training
+77:14 program at a major discount right now
+77:16 check that out if you want some more
+77:17 advanced training and some more help
+77:19 with your trading personally from me if
+77:22 not totally fine too make sure you click
+77:23 that like button make sure you're
+77:25 subscribed i am so tired
+77:28 right now because i've been doing this
+77:29 video for like eight and a half hours
+77:30 that i am out
+77:32 and i'll see you guys in the next video
+77:33 talk soon

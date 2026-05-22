@@ -134,7 +134,8 @@ async def build_status_payload(db: AsyncSession) -> CommandStatusPayload:
             .where(BacktestRun.status == "complete")
         )
     ).scalar_one()
-    strategies_available = max(1, int(strat_count or 0) + 1)
+    completed_backtests = int(strat_count or 0)
+    strategies_available = max(1, completed_backtests + 1)
 
     balance = None
     equity = None
@@ -164,13 +165,31 @@ async def build_status_payload(db: AsyncSession) -> CommandStatusPayload:
         )
     ).scalar_one_or_none()
 
+    current_task = None
+    if latest_workflow is not None and latest_workflow.status == "running":
+        # Prefer the workflow's own current task field when available.
+        current_task = getattr(latest_workflow, "current_task", None)
+        if current_task is None:
+            from app.models.workflow_log import WorkflowLog
+
+            latest_log = (
+                await db.execute(
+                    select(WorkflowLog)
+                    .where(WorkflowLog.job_id == latest_workflow.id)
+                    .order_by(WorkflowLog.created_at.desc())
+                    .limit(1)
+                )
+            ).scalar_one_or_none()
+            current_task = latest_log.message if latest_log else None
+
     return CommandStatusPayload(
         operational_mode=str(prefs.get("operational_mode", "idle")),
         account_type_preference=str(prefs.get("account_type_preference", "demo")),
         selected_symbols=[str(s).upper() for s in sel] if sel else _parse_symbols(cfg.strategy_symbols),
         knowledge_documents=int(doc_count or 0),
         github_repos_analyzed=int(repo_count or 0),
-        strategies_available=max(1, min(int(strat_count) + 1, 50)),
+        strategies_available=strategies_available,
+        backtests_completed=completed_backtests,
         signals_generated=int(sig_count or 0),
         trades_executed=int(trade_count or 0),
         closed_trades=int(closed_count or 0),
@@ -184,7 +203,7 @@ async def build_status_payload(db: AsyncSession) -> CommandStatusPayload:
         workflow_job_id=latest_workflow.id if latest_workflow else None,
         workflow_status=latest_workflow.status if latest_workflow else None,
         workflow_progress=int(latest_workflow.progress_percent or 0) if latest_workflow else 0,
-        workflow_current_task=None,
+        workflow_current_task=current_task,
     )
 
 
@@ -199,11 +218,68 @@ def _write_learning_report(report: ResearchReport) -> str:
     filename = f"{report.report_type}_{report.id}.md"
     file_path = reports_dir / filename
     file_path.write_text(report.content, encoding="utf-8")
-    return str(file_path)
+    return file_path.as_posix()
 
 
 async def build_activity_feed(db: AsyncSession, limit: int = 40) -> list[ActivityItem]:
     items: list[ActivityItem] = []
+
+    r_jobs = await db.execute(
+        select(WorkflowJob).order_by(WorkflowJob.created_at.desc()).limit(8)
+    )
+    workflow_jobs = list(r_jobs.scalars())
+    for job in workflow_jobs:
+        subtitle = job.result_summary or job.error_message
+        if subtitle is None and isinstance(job.parameters, dict):
+            subtitle = str(job.parameters.get("folder") or job.parameters.get("symbol") or "") or None
+        items.append(
+            ActivityItem(
+                id=f"workflow-job-{job.id}",
+                kind="workflow",
+                title=f"{job.workflow_type.replace('_', ' ').title()} · {job.status}",
+                subtitle=subtitle,
+                created_at=job.created_at.isoformat(),
+            )
+        )
+
+    # Pull the latest workflow logs separately so the timeline surfaces real step-by-step events.
+    log_rows = await db.execute(
+        select(WorkflowJob.id).order_by(WorkflowJob.created_at.desc()).limit(1)
+    )
+    latest_job_id = log_rows.scalar_one_or_none()
+    if latest_job_id is not None:
+        from app.models.workflow_log import WorkflowLog
+
+        latest_logs = await db.execute(
+            select(WorkflowLog)
+            .where(WorkflowLog.job_id == latest_job_id)
+            .order_by(WorkflowLog.created_at.desc())
+            .limit(10)
+        )
+        for log in latest_logs.scalars():
+            items.append(
+                ActivityItem(
+                    id=f"workflow-log-{log.id}",
+                    kind=f"workflow-{log.level}",
+                    title=log.message,
+                    subtitle=log.event_type,
+                    created_at=log.created_at.isoformat(),
+                )
+            )
+
+    reports_q = await db.execute(
+        select(ResearchReport).order_by(ResearchReport.created_at.desc()).limit(8)
+    )
+    for report in reports_q.scalars():
+        items.append(
+            ActivityItem(
+                id=f"report-{report.id}",
+                kind="report",
+                title=f"Report saved: {report.title}",
+                subtitle=report.report_type,
+                created_at=report.created_at.isoformat(),
+            )
+        )
 
     r_docs = await db.execute(
         select(KnowledgeDocument).order_by(KnowledgeDocument.created_at.desc()).limit(12)

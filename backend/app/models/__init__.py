@@ -11,6 +11,11 @@ from .repo_ingestion import RepoIngestion
 from .research_action import ResearchAction
 from .research_report import ResearchReport
 from .signal import Signal
+from .skill import Skill
+from .trade_reflection import TradeReflection
+from .ai_memory import AIMemory
+from .strategy_performance import StrategyPerformance
+from .confidence_history import ConfidenceHistory
 from .role import Role, user_roles_table
 from .trade import Trade
 from .user import User
@@ -30,6 +35,11 @@ __all__ = [
 	"ResearchAction",
 	"ResearchReport",
 	"Signal",
+	"Skill",
+	"TradeReflection",
+	"AIMemory",
+	"StrategyPerformance",
+	"ConfidenceHistory",
 	"RiskState",
 	"Role",
 	"Trade",

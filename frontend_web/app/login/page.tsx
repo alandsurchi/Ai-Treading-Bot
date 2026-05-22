@@ -19,7 +19,7 @@ export default function LoginPage() {
     try {
       const token = await login(email, password);
       window.localStorage.setItem("apex_token", token.access_token);
-      router.push("/overview");
+      router.push("/command-center");
     } catch (err) {
       setError((err as Error).message);
     } finally {

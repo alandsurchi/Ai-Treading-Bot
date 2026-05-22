@@ -7,6 +7,7 @@ export type CommandStatus = {
   knowledge_documents: number;
   github_repos_analyzed: number;
   strategies_available: number;
+  backtests_completed: number;
   signals_generated: number;
   trades_executed: number;
   closed_trades: number;

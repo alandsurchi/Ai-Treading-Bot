@@ -29,11 +29,12 @@ class Settings(BaseSettings):
 
     ollama_url: str = "http://localhost:11434"
     ollama_model: str = "qwen3:14b"
+    ollama_temperature: float = 0.2
+    ollama_timeout_seconds: int = 120
 
     mt5_login: int | None = None
     mt5_password: str | None = None
     mt5_server: str | None = None
-    mt5_path: str | None = None
 
     jwt_secret_key: str = "change_me"
     jwt_algorithm: str = "HS256"
@@ -70,6 +71,7 @@ class Settings(BaseSettings):
     knowledge_chunk_size: int = 800
     knowledge_chunk_overlap: int = 100
     knowledge_embedding_dim: int = 128
+    knowledge_embedding_model: str = "nomic-embed-text"
 
     qdrant_url: str = "http://qdrant:6333"
     qdrant_api_key: str | None = None

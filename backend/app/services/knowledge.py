@@ -34,7 +34,7 @@ def _write_report_file(report: ResearchReport) -> str:
     filename = f"{report.report_type}_{report.id}.md"
     file_path = reports_dir / filename
     file_path.write_text(report.content, encoding="utf-8")
-    return str(file_path)
+    return file_path.as_posix()
 
 
 async def create_document(

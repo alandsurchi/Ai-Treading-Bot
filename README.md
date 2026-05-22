@@ -44,8 +44,16 @@ Frontend (manual):
 2. npm install
 3. Copy frontend_web/.env.example to frontend_web/.env.local
 4. npm run dev
+Frontend (manual):
+1. cd frontend_web
+2. npm install
+3. Copy frontend_web/.env.example to frontend_web/.env.local and set `NEXT_PUBLIC_API_URL` to your backend URL (e.g. http://localhost:8000)
+4. npm run dev
 
 Docker (compose):
+
+Minimal dashboard:
+- The project includes a minimal dashboard page at `frontend_web/app/(dashboard)/overview` which fetches recent trades from the backend public endpoint `/api/public/trades`. Configure `NEXT_PUBLIC_API_URL` in the frontend env to point to the backend.
 1. Copy .env.example to .env
 2. Copy backend/.env.example to backend/.env
 3. docker compose up --build
