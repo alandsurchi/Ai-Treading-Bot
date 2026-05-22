@@ -21,3 +21,7 @@ logs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Large books/resources (>100MB)
+knowledge/books/All Core Content Months.zip
+knowledge/books/714915269-Part-1-Ict-Trading-Bible-Final.pdf
